@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T12:09+09:00",
+ "generated_at": "2026-11-29T10:55+09:00",
  "repo": "jaebin06/yonsei-calendar",
  "health": {
   "dev-event": {
@@ -8,7 +8,7 @@
   },
   "wevity": {
    "ok": true,
-   "count": 47
+   "count": 49
   },
   "yonsei-notice": {
    "ok": true,
@@ -442,40 +442,6 @@
    "first_seen": "2026-11-27T12:33:15.685652"
   },
   {
-   "id": "yonsei-notice-338b6ced",
-   "category": "scholarship",
-   "title": "2027년도 제35기 세아해암장학생 추천(신촌캠퍼스)",
-   "source": "yonsei-notice",
-   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
-   "organizer": "학생지원팀",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "연세대 공지"
-   ],
-   "eligibility": "2. 지원 조건 / 가. 2027-1학기 기준 3학년 이과대학, 공과대학, 인공지능융합대학, 생명시스템대학 학부 재학생 / 다. 2026-2학기 기준 소득분위 8분위 이하인 학생 / 4. 진학 시 아래의 재단 동문 장학생 자격 우선 선정 혜택 / -교수 및 연구원: 연구프로젝트 연 5,000만원(3년 계속지원), 세아해암학술상 대상자 선정 시 3,000만원 상금 등 / 6. 학교 추천 대상자 선정:",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 65,
-   "score_reasons": [
-    "장학금 기본 +20",
-    "전공 관련('인공지능') +25",
-    "학부 재학생 대상 +10",
-    "'3학년' 대상 +10"
-   ],
-   "status": "recommended",
-   "warnings": [
-    "소득 기준 확인",
-    "마감일 확인 필요"
-   ],
-   "ask": false,
-   "first_seen": "2026-11-25T14:24:21.989527"
-  },
-  {
    "id": "devevent-e8ebc84d",
    "category": "event",
    "title": "DevFest GDG Daejeon 2026",
@@ -601,40 +567,12 @@
    "first_seen": "2026-11-21T22:41:22.809219"
   },
   {
-   "id": "wevity-be0b84b5",
-   "category": "contest",
-   "title": "2027 지역 창업 솔버톤 - AI가 깨우는 지역의 불씨",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112402",
-   "organizer": "서울대학교 대학연대 지역인재양성사업단(IITD)",
-   "apply_start": null,
-   "deadline": "2026-11-28T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "취업/창업"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
-  },
-  {
-   "id": "yonsei-notice-d43c1bd1",
-   "category": "event",
-   "title": "Treasure Island Ideathon & Demo Day Application",
+   "id": "yonsei-notice-338b6ced",
+   "category": "scholarship",
+   "title": "2027년도 제35기 세아해암장학생 추천(신촌캠퍼스)",
    "source": "yonsei-notice",
-   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944744/artclView.do",
-   "organizer": "ANCHOR PROGRAM OPERATIONS CENTER",
+   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+   "organizer": "학생지원팀",
    "apply_start": null,
    "deadline": null,
    "event_start": null,
@@ -642,105 +580,25 @@
    "tags": [
     "연세대 공지"
    ],
-   "eligibility": "",
+   "eligibility": "2. 지원 조건 / 가. 2027-1학기 기준 3학년 이과대학, 공과대학, 인공지능융합대학, 생명시스템대학 학부 재학생 / 다. 2026-2학기 기준 소득분위 8분위 이하인 학생 / 4. 진학 시 아래의 재단 동문 장학생 자격 우선 선정 혜택 / -교수 및 연구원: 연구프로젝트 연 5,000만원(3년 계속지원), 세아해암학술상 대상자 선정 시 3,000만원 상금 등 / 6. 학교 추천 대상자 선정:",
    "location": "",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 0,
+   "score": 65,
    "score_reasons": [
-    "제외: 날짜 확인 필요"
+    "장학금 기본 +20",
+    "전공 관련('인공지능') +25",
+    "학부 재학생 대상 +10",
+    "'3학년' 대상 +10"
    ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-27T12:33:15.685652"
-  },
-  {
-   "id": "yonsei-notice-eeed370f",
-   "category": "contest",
-   "title": "국제캠퍼스 앵커사업단 2026 보물섬 아이디어톤 & 데모데이 참가 신청",
-   "source": "yonsei-notice",
-   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944743/artclView.do",
-   "organizer": "앵커사업단",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "연세대 공지"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 날짜 확인 필요"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-27T12:33:15.685652"
-  },
-  {
-   "id": "yonsei-notice-d9c15840",
-   "category": "event",
-   "title": "2026 연세노벨위크 문학 심포지엄",
-   "source": "yonsei-notice",
-   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944597/artclView.do",
-   "organizer": "인문예술발전기획사업단",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "연세대 공지"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 날짜 확인 필요"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
-  },
-  {
-   "id": "yonsei-notice-bbfce028",
-   "category": "contest",
-   "title": "[교수학습혁신센터] 「AI 리터러시」 학습 경험 공모전 참여 안내",
-   "source": "yonsei-notice",
-   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944596/artclView.do",
-   "organizer": "교수학습혁신센터",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "연세대 공지"
-   ],
-   "eligibility": "재학생",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제목에 'AI' 있음, 마감일을 못 찾음 → 원문 확인"
-   ],
-   "status": "maybe",
+   "status": "recommended",
    "warnings": [
+    "소득 기준 확인",
     "마감일 확인 필요"
    ],
    "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
+   "first_seen": "2026-11-25T14:24:21.989527"
   },
   {
    "id": "devevent-fd9a27a7",
@@ -990,18 +848,18 @@
    "first_seen": "2026-11-25T14:24:21.989527"
   },
   {
-   "id": "wevity-ca5b612a",
-   "category": "contest",
-   "title": "은평구시설관리공단 2026년 고객 혁신 아이디어 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112506",
-   "organizer": "은평구시설관리공단",
+   "id": "yonsei-notice-d43c1bd1",
+   "category": "event",
+   "title": "Treasure Island Ideathon & Demo Day Application",
+   "source": "yonsei-notice",
+   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944744/artclView.do",
+   "organizer": "ANCHOR PROGRAM OPERATIONS CENTER",
    "apply_start": null,
-   "deadline": "2026-11-29T23:59:00",
+   "deadline": null,
    "event_start": null,
    "event_end": null,
    "tags": [
-    "기획/아이디어"
+    "연세대 공지"
    ],
    "eligibility": "",
    "location": "",
@@ -1010,26 +868,26 @@
    "work_end": null,
    "score": 0,
    "score_reasons": [
-    "제외: 마감 임박·지남"
+    "제외: 날짜 확인 필요"
    ],
    "status": "hidden",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-11-26T12:25:31.703789"
+   "first_seen": "2026-11-27T12:33:15.685652"
   },
   {
-   "id": "wevity-97b5fae1",
+   "id": "yonsei-notice-eeed370f",
    "category": "contest",
-   "title": "대전지역 대학생과 함께하는 시민체감 교통 아이디어 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112147",
-   "organizer": "대전교통공사",
+   "title": "국제캠퍼스 앵커사업단 2026 보물섬 아이디어톤 & 데모데이 참가 신청",
+   "source": "yonsei-notice",
+   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944743/artclView.do",
+   "organizer": "앵커사업단",
    "apply_start": null,
-   "deadline": "2026-11-29T23:59:00",
+   "deadline": null,
    "event_start": null,
    "event_end": null,
    "tags": [
-    "기획/아이디어"
+    "연세대 공지"
    ],
    "eligibility": "",
    "location": "",
@@ -1038,26 +896,26 @@
    "work_end": null,
    "score": 0,
    "score_reasons": [
-    "제외: 마감 임박·지남"
+    "제외: 날짜 확인 필요"
    ],
    "status": "hidden",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
+   "first_seen": "2026-11-27T12:33:15.685652"
   },
   {
-   "id": "wevity-1952160e",
-   "category": "contest",
-   "title": "제6회 인천공항 여행 공모전 (내가 만드는 한국여행)",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111863",
-   "organizer": "인천국제공항공사",
+   "id": "yonsei-notice-d9c15840",
+   "category": "event",
+   "title": "2026 연세노벨위크 문학 심포지엄",
+   "source": "yonsei-notice",
+   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944597/artclView.do",
+   "organizer": "인문예술발전기획사업단",
    "apply_start": null,
-   "deadline": "2026-11-29T23:59:00",
+   "deadline": null,
    "event_start": null,
    "event_end": null,
    "tags": [
-    "기획/아이디어"
+    "연세대 공지"
    ],
    "eligibility": "",
    "location": "",
@@ -1066,175 +924,42 @@
    "work_end": null,
    "score": 0,
    "score_reasons": [
-    "제외: 마감 임박·지남"
+    "제외: 날짜 확인 필요"
    ],
    "status": "hidden",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-11-23T10:28:12.861778"
-  },
-  {
-   "id": "wevity-dfe1e21a",
-   "category": "contest",
-   "title": "제1회 통합데이터플랫폼(원-윈도우) 활용 아이디어 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112449",
-   "organizer": "과학기술정보통신부",
-   "apply_start": null,
-   "deadline": "2026-11-30T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 84,
-   "score_reasons": [
-    "제목에 '데이터' +40",
-    "공모전 +14",
-    "대기업·공공·대학 주최 +15",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "recommended",
-   "warnings": [],
-   "ask": false,
    "first_seen": "2026-11-21T23:49:32.186546"
   },
   {
-   "id": "devevent-ee7076c3",
+   "id": "yonsei-notice-bbfce028",
    "category": "contest",
-   "title": "ForwardThon 2026 — 기업의 숫자를 바꾸는 FDE 해커톤",
-   "source": "dev-event",
-   "url": "https://forwardthon.com/",
-   "organizer": "위시켓 · AIDP × 요즘IT",
-   "apply_start": "2026-10-22",
-   "deadline": "2026-11-30T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "오프라인(서울 광진구)",
-    "무료",
-    "대회",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울 광진구)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 78,
-   "score_reasons": [
-    "제목에 '해커톤' +40",
-    "해커톤·개발 대회 +20",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "recommended",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-24T13:10:01.012860"
-  },
-  {
-   "id": "wevity-ac388d92",
-   "category": "contest",
-   "title": "2026 대구 로컬AI그라운드 - 지역문제 해결형 AI활용 경진대회",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112236",
-   "organizer": "대구광역시,대구창조경제혁신센터",
+   "title": "[교수학습혁신센터] 「AI 리터러시」 학습 경험 공모전 참여 안내",
+   "source": "yonsei-notice",
+   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944596/artclView.do",
+   "organizer": "교수학습혁신센터",
    "apply_start": null,
-   "deadline": "2026-11-30T23:59:00",
+   "deadline": null,
    "event_start": null,
    "event_end": null,
    "tags": [
-    "웹/모바일/IT"
+    "연세대 공지"
    ],
-   "eligibility": "",
+   "eligibility": "재학생",
    "location": "",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 75,
+   "score": 0,
    "score_reasons": [
-    "제목에 'AI' +40",
-    "해커톤·개발 대회 +20",
-    "대기업·공공·대학 주최 +15",
-    "제목에 '대구' → 지방 행사일 수 있음 -15",
-    "시험기간과 안 겹침 +15"
+    "제목에 'AI' 있음, 마감일을 못 찾음 → 원문 확인"
    ],
-   "status": "recommended",
-   "warnings": [],
+   "status": "maybe",
+   "warnings": [
+    "마감일 확인 필요"
+   ],
    "ask": false,
    "first_seen": "2026-11-21T23:49:32.186546"
-  },
-  {
-   "id": "wevity-91b1d430",
-   "category": "contest",
-   "title": "[제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112073",
-   "organizer": "매경미디어",
-   "apply_start": null,
-   "deadline": "2026-11-30T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어",
-    "광고/마케팅",
-    "영상/UCC/사진",
-    "웹/모바일/IT",
-    "예체능/미술/음악"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 72,
-   "score_reasons": [
-    "제목에 'AI' +40",
-    "공모전 +14",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "recommended",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
-  },
-  {
-   "id": "wevity-1dbc5a3e",
-   "category": "contest",
-   "title": "2026 AI·데이터 기반 융복합 기업가정신 아이디어 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112493",
-   "organizer": "포스텍 산업경영공학과",
-   "apply_start": null,
-   "deadline": "2026-11-30T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 72,
-   "score_reasons": [
-    "제목에 'AI' +40",
-    "공모전 +14",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "recommended",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-25T13:00:04.384436"
   },
   {
    "id": "devevent-2d386486",
@@ -1258,452 +983,9 @@
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 61,
+   "score": 0,
    "score_reasons": [
-    "태그·주최에 'AI' +25",
-    "세미나·모임 +6",
-    "대기업·공공·대학 주최 +15",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T22:41:22.809219"
-  },
-  {
-   "id": "devevent-8aff8c1d",
-   "category": "event",
-   "title": "2026 오픈소스 페스티벌",
-   "source": "dev-event",
-   "url": "https://event-us.kr/SWTECH/event/140603",
-   "organizer": "과학기술정보통신부 · 정보통신산업진흥원(NIPA)",
-   "apply_start": "2026-11-19",
-   "deadline": "2026-11-30T18:00:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "오프라인(서울 강남구)",
-    "무료",
-    "세미나",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울 강남구)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 61,
-   "score_reasons": [
-    "태그·주최에 'AI' +25",
-    "세미나·모임 +6",
-    "대기업·공공·대학 주최 +15",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T22:41:22.809219"
-  },
-  {
-   "id": "linkareer-74e0cada",
-   "category": "internship",
-   "title": "[PFCT] (인턴십 연계) AI 신용평가 아카데미 5기",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/367506",
-   "organizer": "피에프씨테크놀로지스",
-   "apply_start": null,
-   "deadline": "2026-11-30T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 55,
-   "score_reasons": [
-    "AI·데이터 직무 +25",
-    "근무 기간 미상 +10",
-    "기타 주최 +5",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-28T12:09:59.642719"
-  },
-  {
-   "id": "wevity-15a594e9",
-   "category": "contest",
-   "title": "부천도시공사 2026 ESG 아이디어 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112308",
-   "organizer": "부천도시공사",
-   "apply_start": null,
-   "deadline": "2026-11-30T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 54,
-   "score_reasons": [
-    "주변 키워드 '아이디어' +10",
-    "공모전 +14",
-    "대기업·공공·대학 주최 +15",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
-  },
-  {
-   "id": "wevity-d4a872ab",
-   "category": "contest",
-   "title": "2026년 산림복지 국민제안 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112363",
-   "organizer": "한국산림복지진흥원",
-   "apply_start": null,
-   "deadline": "2026-11-30T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 44,
-   "score_reasons": [
-    "공모전 +14",
-    "대기업·공공·대학 주최 +15",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
-  },
-  {
-   "id": "wevity-9a153929",
-   "category": "contest",
-   "title": "2026년 지속가능한 기본소득 추진을 위한 제안 아이디어 공모",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112326",
-   "organizer": "철원군",
-   "apply_start": null,
-   "deadline": "2026-11-30T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 42,
-   "score_reasons": [
-    "주변 키워드 '아이디어' +10",
-    "공모전 +14",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
-  },
-  {
-   "id": "wevity-13aa683b",
-   "category": "contest",
-   "title": "제1회  하나증권 청년 금융 아이디어 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112195",
-   "organizer": "하나증권",
-   "apply_start": null,
-   "deadline": "2026-11-30T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 42,
-   "score_reasons": [
-    "주변 키워드 '아이디어' +10",
-    "공모전 +14",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
-  },
-  {
-   "id": "linkareer-e1aa3be3",
-   "category": "internship",
-   "title": "마케팅 오퍼레이션 인턴(1개월, 단기계약직)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/367387",
-   "organizer": "주식회사 레브잇",
-   "apply_start": null,
-   "deadline": "2026-11-30T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 40,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-27T12:33:15.685652"
-  },
-  {
-   "id": "wevity-df25f5ea",
-   "category": "contest",
-   "title": "2027년 울산광역시 중구 고향사랑기부제 고향사랑기금 사업 아이디어 공모",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112407",
-   "organizer": "울산광역시 중구",
-   "apply_start": null,
-   "deadline": "2026-11-30T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 39,
-   "score_reasons": [
-    "주변 키워드 '아이디어' +10",
-    "공모전 +14",
-    "대기업·공공·대학 주최 +15",
-    "제목에 '울산' → 지방 행사일 수 있음 -15",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
-  },
-  {
-   "id": "wevity-d9b12084",
-   "category": "contest",
-   "title": "제2회 Nitto Open Innovation Challenge",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112082",
-   "organizer": "Nitto",
-   "apply_start": null,
-   "deadline": "2026-11-30T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 38,
-   "score_reasons": [
-    "해커톤·개발 대회 +20",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
-  },
-  {
-   "id": "wevity-d6e3d594",
-   "category": "contest",
-   "title": "제1회 한아전 게임 시나리오·그래픽 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=110305",
-   "organizer": "한국IT전문학교",
-   "apply_start": null,
-   "deadline": "2026-11-30T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "게임/소프트웨어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 32,
-   "score_reasons": [
-    "공모전 +14",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
-  },
-  {
-   "id": "wevity-1aa5a168",
-   "category": "contest",
-   "title": "2026 한전KPS 국민안전제안 공모",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112516",
-   "organizer": "한전KPS",
-   "apply_start": null,
-   "deadline": "2026-11-30T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 32,
-   "score_reasons": [
-    "공모전 +14",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-26T12:25:31.703789"
-  },
-  {
-   "id": "linkareer-549924a7",
-   "category": "internship",
-   "title": "[뱅크샐러드금융서비스] 금융 솔루션 전문가 - 채용연계형 인턴십",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/364133",
-   "organizer": "뱅크샐러드금융서비스",
-   "apply_start": null,
-   "deadline": "2026-11-30T10:00:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "영업관리/기획",
-    "고객상담/CS",
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 25,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-22T00:09:44.527946"
-  },
-  {
-   "id": "linkareer-bf0e4008",
-   "category": "internship",
-   "title": "[한화모멘텀] 2026년 하반기 채용전제형 신입사원(인턴) 채용",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/364527",
-   "organizer": "한화모멘텀",
-   "apply_start": null,
-   "deadline": "2026-11-30T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "해외영업",
-    "환경/안전관리",
-    "설비/기계유지보수",
-    "기계설계/CAD",
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(경기), 오프라인(경남), 오프라인(경상), 오프라인(충남), 오프라인(충청)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 25,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-25T13:00:04.384436"
-  },
-  {
-   "id": "devevent-e7e81be3",
-   "category": "event",
-   "title": "루프플레이 | 개발자를 위한 실전 스터디 & 네트워킹",
-   "source": "dev-event",
-   "url": "https://event-us.kr/loopers/event/138756",
-   "organizer": "루퍼스",
-   "apply_start": "2026-10-28",
-   "deadline": "2026-11-30T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "온라인",
-    "무료",
-    "동아리",
-    "기술일반"
-   ],
-   "eligibility": "",
-   "location": "온라인",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 24,
-   "score_reasons": [
-    "세미나·모임 +6",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
+    "제외: 마감 임박·지남"
    ],
    "status": "hidden",
    "warnings": [],
@@ -1734,7 +1016,7 @@
    "work_end": null,
    "score": 0,
    "score_reasons": [
-    "제외: 허용 지역 아님"
+    "제외: 마감 임박·지남"
    ],
    "status": "hidden",
    "warnings": [],
@@ -1765,12 +1047,223 @@
    "work_end": null,
    "score": 0,
    "score_reasons": [
-    "제외: 허용 지역 아님"
+    "제외: 마감 임박·지남"
    ],
    "status": "hidden",
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-21T22:41:22.809219"
+  },
+  {
+   "id": "devevent-8aff8c1d",
+   "category": "event",
+   "title": "2026 오픈소스 페스티벌",
+   "source": "dev-event",
+   "url": "https://event-us.kr/SWTECH/event/140603",
+   "organizer": "과학기술정보통신부 · 정보통신산업진흥원(NIPA)",
+   "apply_start": "2026-11-19",
+   "deadline": "2026-11-30T18:00:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "오프라인(서울 강남구)",
+    "무료",
+    "세미나",
+    "AI"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울 강남구)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T22:41:22.809219"
+  },
+  {
+   "id": "devevent-e7e81be3",
+   "category": "event",
+   "title": "루프플레이 | 개발자를 위한 실전 스터디 & 네트워킹",
+   "source": "dev-event",
+   "url": "https://event-us.kr/loopers/event/138756",
+   "organizer": "루퍼스",
+   "apply_start": "2026-10-28",
+   "deadline": "2026-11-30T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "온라인",
+    "무료",
+    "동아리",
+    "기술일반"
+   ],
+   "eligibility": "",
+   "location": "온라인",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T22:41:22.809219"
+  },
+  {
+   "id": "devevent-ee7076c3",
+   "category": "contest",
+   "title": "ForwardThon 2026 — 기업의 숫자를 바꾸는 FDE 해커톤",
+   "source": "dev-event",
+   "url": "https://forwardthon.com/",
+   "organizer": "위시켓 · AIDP × 요즘IT",
+   "apply_start": "2026-10-22",
+   "deadline": "2026-11-30T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "오프라인(서울 광진구)",
+    "무료",
+    "대회",
+    "AI"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울 광진구)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-24T13:10:01.012860"
+  },
+  {
+   "id": "linkareer-74e0cada",
+   "category": "internship",
+   "title": "[PFCT] (인턴십 연계) AI 신용평가 아카데미 5기",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/367506",
+   "organizer": "피에프씨테크놀로지스",
+   "apply_start": null,
+   "deadline": "2026-11-30T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-28T12:09:59.642719"
+  },
+  {
+   "id": "linkareer-549924a7",
+   "category": "internship",
+   "title": "[뱅크샐러드금융서비스] 금융 솔루션 전문가 - 채용연계형 인턴십",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/364133",
+   "organizer": "뱅크샐러드금융서비스",
+   "apply_start": null,
+   "deadline": "2026-11-30T10:00:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "영업관리/기획",
+    "고객상담/CS",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-22T00:09:44.527946"
+  },
+  {
+   "id": "linkareer-bf0e4008",
+   "category": "internship",
+   "title": "[한화모멘텀] 2026년 하반기 채용전제형 신입사원(인턴) 채용",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/364527",
+   "organizer": "한화모멘텀",
+   "apply_start": null,
+   "deadline": "2026-11-30T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "해외영업",
+    "환경/안전관리",
+    "설비/기계유지보수",
+    "기계설계/CAD",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(경기), 오프라인(경남), 오프라인(경상), 오프라인(충남), 오프라인(충청)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-25T13:00:04.384436"
+  },
+  {
+   "id": "linkareer-e1aa3be3",
+   "category": "internship",
+   "title": "마케팅 오퍼레이션 인턴(1개월, 단기계약직)",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/367387",
+   "organizer": "주식회사 레브잇",
+   "apply_start": null,
+   "deadline": "2026-11-30T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-27T12:33:15.685652"
   },
   {
    "id": "dorm-0ca91b5c",
@@ -1797,6 +1290,233 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-22T00:34:09.539795"
+  },
+  {
+   "id": "wevity-0cec89a8",
+   "category": "contest",
+   "title": "Build with Qwen: AutoRAG Hackathon 2026",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112518",
+   "organizer": "알리바바 클라우드, Markr, 브레인크루",
+   "apply_start": null,
+   "deadline": "2026-11-30T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "웹/모바일/IT"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-29T10:55:18.272983"
+  },
+  {
+   "id": "wevity-f4254a87",
+   "category": "contest",
+   "title": "2026 서울관광 프롬프톤",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112294",
+   "organizer": "서울관광재단",
+   "apply_start": null,
+   "deadline": "2026-11-30T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "웹/모바일/IT"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-29T10:55:18.272983"
+  },
+  {
+   "id": "wevity-f6935283",
+   "category": "contest",
+   "title": "일상 속 아이디어를 AI로 웹·앱 서비스로! INNO-CODER AI HACKATHON 참가팀 모집",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112474",
+   "organizer": "(재)운당나눔재단, (재)울산창조경제혁신센터",
+   "apply_start": null,
+   "deadline": "2026-11-30T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "게임/소프트웨어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-29T10:55:18.272983"
+  },
+  {
+   "id": "wevity-2cf0eb0a",
+   "category": "contest",
+   "title": "2026년 제2회 충청권 SW중심대학 인공지능 활용 아이디어 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112562",
+   "organizer": "한국과학기술정보연구원 외",
+   "apply_start": null,
+   "deadline": "2026-11-30T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-29T10:55:18.272983"
+  },
+  {
+   "id": "wevity-ca5b612a",
+   "category": "contest",
+   "title": "은평구시설관리공단 2026년 고객 혁신 아이디어 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112506",
+   "organizer": "은평구시설관리공단",
+   "apply_start": null,
+   "deadline": "2026-11-30T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-26T12:25:31.703789"
+  },
+  {
+   "id": "wevity-97b5fae1",
+   "category": "contest",
+   "title": "대전지역 대학생과 함께하는 시민체감 교통 아이디어 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112147",
+   "organizer": "대전교통공사",
+   "apply_start": null,
+   "deadline": "2026-11-30T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
+  },
+  {
+   "id": "wevity-1952160e",
+   "category": "contest",
+   "title": "제6회 인천공항 여행 공모전 (내가 만드는 한국여행)",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111863",
+   "organizer": "인천국제공항공사",
+   "apply_start": null,
+   "deadline": "2026-11-30T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-23T10:28:12.861778"
+  },
+  {
+   "id": "wevity-dfe1e21a",
+   "category": "contest",
+   "title": "제1회 통합데이터플랫폼(원-윈도우) 활용 아이디어 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112449",
+   "organizer": "과학기술정보통신부",
+   "apply_start": null,
+   "deadline": "2026-12-01T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 84,
+   "score_reasons": [
+    "제목에 '데이터' +40",
+    "공모전 +14",
+    "대기업·공공·대학 주최 +15",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "recommended",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
   },
   {
    "id": "devevent-26847d4f",
@@ -1868,12 +1588,12 @@
    "first_seen": "2026-11-24T13:10:01.012860"
   },
   {
-   "id": "wevity-5d09d721",
+   "id": "wevity-ac388d92",
    "category": "contest",
-   "title": "[한국체육산업개발(주)] 공공데이터 활용 경진대회",
+   "title": "2026 대구 로컬AI그라운드 - 지역문제 해결형 AI활용 경진대회",
    "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112160",
-   "organizer": "한국체육산업개발(주)",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112236",
+   "organizer": "대구광역시,대구창조경제혁신센터",
    "apply_start": null,
    "deadline": "2026-12-01T23:59:00",
    "event_start": null,
@@ -1886,10 +1606,46 @@
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 78,
+   "score": 75,
    "score_reasons": [
-    "제목에 '데이터' +40",
+    "제목에 'AI' +40",
     "해커톤·개발 대회 +20",
+    "대기업·공공·대학 주최 +15",
+    "제목에 '대구' → 지방 행사일 수 있음 -15",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "recommended",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
+  },
+  {
+   "id": "wevity-91b1d430",
+   "category": "contest",
+   "title": "[제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112073",
+   "organizer": "매경미디어",
+   "apply_start": null,
+   "deadline": "2026-12-01T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어",
+    "광고/마케팅",
+    "영상/UCC/사진",
+    "웹/모바일/IT",
+    "예체능/미술/음악"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 72,
+   "score_reasons": [
+    "제목에 'AI' +40",
+    "공모전 +14",
     "기타 주최 +3",
     "시험기간과 안 겹침 +15"
    ],
@@ -1897,6 +1653,37 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-21T23:49:32.186546"
+  },
+  {
+   "id": "wevity-1dbc5a3e",
+   "category": "contest",
+   "title": "2026 AI·데이터 기반 융복합 기업가정신 아이디어 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112493",
+   "organizer": "포스텍 산업경영공학과",
+   "apply_start": null,
+   "deadline": "2026-12-01T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 72,
+   "score_reasons": [
+    "제목에 'AI' +40",
+    "공모전 +14",
+    "기타 주최 +3",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "recommended",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-25T13:00:04.384436"
   },
   {
    "id": "linkareer-27924980",
@@ -1928,6 +1715,37 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-26T12:25:31.703789"
+  },
+  {
+   "id": "wevity-15a594e9",
+   "category": "contest",
+   "title": "부천도시공사 2026 ESG 아이디어 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112308",
+   "organizer": "부천도시공사",
+   "apply_start": null,
+   "deadline": "2026-12-01T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 54,
+   "score_reasons": [
+    "주변 키워드 '아이디어' +10",
+    "공모전 +14",
+    "대기업·공공·대학 주최 +15",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
   },
   {
    "id": "devevent-2f1254ef",
@@ -1964,6 +1782,98 @@
    "first_seen": "2026-11-21T22:41:22.809219"
   },
   {
+   "id": "wevity-d4a872ab",
+   "category": "contest",
+   "title": "2026년 산림복지 국민제안 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112363",
+   "organizer": "한국산림복지진흥원",
+   "apply_start": null,
+   "deadline": "2026-12-01T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 44,
+   "score_reasons": [
+    "공모전 +14",
+    "대기업·공공·대학 주최 +15",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
+  },
+  {
+   "id": "wevity-9a153929",
+   "category": "contest",
+   "title": "2026년 지속가능한 기본소득 추진을 위한 제안 아이디어 공모",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112326",
+   "organizer": "철원군",
+   "apply_start": null,
+   "deadline": "2026-12-01T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 42,
+   "score_reasons": [
+    "주변 키워드 '아이디어' +10",
+    "공모전 +14",
+    "기타 주최 +3",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
+  },
+  {
+   "id": "wevity-13aa683b",
+   "category": "contest",
+   "title": "제1회  하나증권 청년 금융 아이디어 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112195",
+   "organizer": "하나증권",
+   "apply_start": null,
+   "deadline": "2026-12-01T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 42,
+   "score_reasons": [
+    "주변 키워드 '아이디어' +10",
+    "공모전 +14",
+    "기타 주최 +3",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
+  },
+  {
    "id": "linkareer-baa73c9c",
    "category": "internship",
    "title": "[NH아문디자산운용] 채권운용부문 LDI/리서치본부 채권리서치실 인턴사원 채용공고",
@@ -1991,6 +1901,128 @@
     "재학생 지원 가능(체험형) +15"
    ],
    "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-26T12:25:31.703789"
+  },
+  {
+   "id": "wevity-df25f5ea",
+   "category": "contest",
+   "title": "2027년 울산광역시 중구 고향사랑기부제 고향사랑기금 사업 아이디어 공모",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112407",
+   "organizer": "울산광역시 중구",
+   "apply_start": null,
+   "deadline": "2026-12-01T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 39,
+   "score_reasons": [
+    "주변 키워드 '아이디어' +10",
+    "공모전 +14",
+    "대기업·공공·대학 주최 +15",
+    "제목에 '울산' → 지방 행사일 수 있음 -15",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
+  },
+  {
+   "id": "wevity-d9b12084",
+   "category": "contest",
+   "title": "제2회 Nitto Open Innovation Challenge",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112082",
+   "organizer": "Nitto",
+   "apply_start": null,
+   "deadline": "2026-12-01T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 38,
+   "score_reasons": [
+    "해커톤·개발 대회 +20",
+    "기타 주최 +3",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
+  },
+  {
+   "id": "wevity-d6e3d594",
+   "category": "contest",
+   "title": "제1회 한아전 게임 시나리오·그래픽 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=110305",
+   "organizer": "한국IT전문학교",
+   "apply_start": null,
+   "deadline": "2026-12-01T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "게임/소프트웨어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 32,
+   "score_reasons": [
+    "공모전 +14",
+    "기타 주최 +3",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
+  },
+  {
+   "id": "wevity-1aa5a168",
+   "category": "contest",
+   "title": "2026 한전KPS 국민안전제안 공모",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112516",
+   "organizer": "한전KPS",
+   "apply_start": null,
+   "deadline": "2026-12-01T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 32,
+   "score_reasons": [
+    "공모전 +14",
+    "기타 주최 +3",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "hidden",
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-26T12:25:31.703789"
@@ -2055,6 +2087,37 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-26T12:25:31.703789"
+  },
+  {
+   "id": "wevity-5d09d721",
+   "category": "contest",
+   "title": "[한국체육산업개발(주)] 공공데이터 활용 경진대회",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112160",
+   "organizer": "한국체육산업개발(주)",
+   "apply_start": null,
+   "deadline": "2026-12-02T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "웹/모바일/IT"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 78,
+   "score_reasons": [
+    "제목에 '데이터' +40",
+    "해커톤·개발 대회 +20",
+    "기타 주최 +3",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "recommended",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
   },
   {
    "id": "devevent-f3af6402",
@@ -2484,37 +2547,6 @@
    "first_seen": "2026-11-21T22:41:22.809219"
   },
   {
-   "id": "wevity-a43e09a5",
-   "category": "contest",
-   "title": "한국어촌어항공단 2026년 FiPA 3S 아이디어 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112433",
-   "organizer": "한국어촌어항공단",
-   "apply_start": null,
-   "deadline": "2026-12-03T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 54,
-   "score_reasons": [
-    "주변 키워드 '아이디어' +10",
-    "공모전 +14",
-    "대기업·공공·대학 주최 +15",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
-  },
-  {
    "id": "devevent-b6d78717",
    "category": "event",
    "title": "Become a self-driving company + workshop",
@@ -2751,6 +2783,37 @@
    "first_seen": "2026-11-21T22:41:22.809219"
   },
   {
+   "id": "wevity-a43e09a5",
+   "category": "contest",
+   "title": "한국어촌어항공단 2026년 FiPA 3S 아이디어 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112433",
+   "organizer": "한국어촌어항공단",
+   "apply_start": null,
+   "deadline": "2026-12-04T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 54,
+   "score_reasons": [
+    "주변 키워드 '아이디어' +10",
+    "공모전 +14",
+    "대기업·공공·대학 주최 +15",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
+  },
+  {
    "id": "devevent-a7f836cc",
    "category": "contest",
    "title": "2027 MOBIS Robotics Challenge",
@@ -2852,37 +2915,6 @@
    "first_seen": "2026-11-21T22:41:22.809219"
   },
   {
-   "id": "wevity-cc4ef616",
-   "category": "contest",
-   "title": "한전KPS 대국민 교육기부 프로그램 아이디어 공모",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112517",
-   "organizer": "한전KPS",
-   "apply_start": null,
-   "deadline": "2026-12-04T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 42,
-   "score_reasons": [
-    "주변 키워드 '아이디어' +10",
-    "공모전 +14",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-26T12:25:31.703789"
-  },
-  {
    "id": "linkareer-04d04bd4",
    "category": "internship",
    "title": "[펄어비스] [인턴십] QA Beginner 인턴십 모집",
@@ -2944,38 +2976,6 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-26T12:25:31.703789"
-  },
-  {
-   "id": "wevity-cd6092b0",
-   "category": "contest",
-   "title": "2026 힐링충남 관광 정책 아이디어 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112387",
-   "organizer": "충청남도",
-   "apply_start": null,
-   "deadline": "2026-12-04T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 39,
-   "score_reasons": [
-    "주변 키워드 '아이디어' +10",
-    "공모전 +14",
-    "대기업·공공·대학 주최 +15",
-    "제목에 '충남' → 지방 행사일 수 있음 -15",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
   },
   {
    "id": "devevent-9ca0eeec",
@@ -3141,6 +3141,37 @@
    "first_seen": "2026-11-27T12:33:15.685652"
   },
   {
+   "id": "wevity-cc4ef616",
+   "category": "contest",
+   "title": "한전KPS 대국민 교육기부 프로그램 아이디어 공모",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112517",
+   "organizer": "한전KPS",
+   "apply_start": null,
+   "deadline": "2026-12-05T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 42,
+   "score_reasons": [
+    "주변 키워드 '아이디어' +10",
+    "공모전 +14",
+    "기타 주최 +3",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-26T12:25:31.703789"
+  },
+  {
    "id": "linkareer-ec908800",
    "category": "internship",
    "title": "[서울도시가스] 2027년 서울도시가스 채용연계형 인턴 채용 공고(학사이상)",
@@ -3171,6 +3202,70 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-27T12:33:15.685652"
+  },
+  {
+   "id": "wevity-425ec945",
+   "category": "contest",
+   "title": "2026 학생과 함께하는 충북교육(WITH STUDENTS) 학생 정책 아이디어 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112570",
+   "organizer": "충청북도교육청",
+   "apply_start": null,
+   "deadline": "2026-12-05T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 39,
+   "score_reasons": [
+    "주변 키워드 '아이디어' +10",
+    "공모전 +14",
+    "대기업·공공·대학 주최 +15",
+    "제목에 '충북' → 지방 행사일 수 있음 -15",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-29T10:55:18.272983"
+  },
+  {
+   "id": "wevity-cd6092b0",
+   "category": "contest",
+   "title": "2026 힐링충남 관광 정책 아이디어 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112387",
+   "organizer": "충청남도",
+   "apply_start": null,
+   "deadline": "2026-12-05T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 39,
+   "score_reasons": [
+    "주변 키워드 '아이디어' +10",
+    "공모전 +14",
+    "대기업·공공·대학 주최 +15",
+    "제목에 '충남' → 지방 행사일 수 있음 -15",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
   },
   {
    "id": "linkareer-934e1d90",
@@ -3270,37 +3365,6 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-27T12:33:15.685652"
-  },
-  {
-   "id": "wevity-53a4eef0",
-   "category": "contest",
-   "title": "한전KPS AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112519",
-   "organizer": "한전KPS",
-   "apply_start": null,
-   "deadline": "2026-12-06T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 72,
-   "score_reasons": [
-    "제목에 'AI' +40",
-    "공모전 +14",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "recommended",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-26T12:25:31.703789"
   },
   {
    "id": "devevent-65a5a29d",
@@ -3436,40 +3500,6 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-24T13:10:01.012860"
-  },
-  {
-   "id": "wevity-fe6cca33",
-   "category": "contest",
-   "title": "2027 Sunny Scholar 6기 모집 - Deep Dive into Social Problems",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112374",
-   "organizer": "SK행복나눔재단",
-   "apply_start": null,
-   "deadline": "2026-12-06T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어",
-    "광고/마케팅",
-    "예체능/미술/음악",
-    "대외활동/서포터즈",
-    "봉사활동"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 44,
-   "score_reasons": [
-    "공모전 +14",
-    "대기업·공공·대학 주최 +15",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
   },
   {
    "id": "linkareer-78fe71a2",
@@ -3628,6 +3658,68 @@
    "first_seen": "2026-11-24T13:10:01.012860"
   },
   {
+   "id": "wevity-ef8c37f1",
+   "category": "contest",
+   "title": "2026 제5회 대국민 K-water AI 경진대회",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112565",
+   "organizer": "한국수자원공사",
+   "apply_start": null,
+   "deadline": "2026-12-07T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "웹/모바일/IT"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 90,
+   "score_reasons": [
+    "제목에 'AI' +40",
+    "해커톤·개발 대회 +20",
+    "대기업·공공·대학 주최 +15",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "recommended",
+   "warnings": [],
+   "ask": true,
+   "first_seen": "2026-11-29T10:55:18.272983"
+  },
+  {
+   "id": "wevity-53a4eef0",
+   "category": "contest",
+   "title": "한전KPS AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112519",
+   "organizer": "한전KPS",
+   "apply_start": null,
+   "deadline": "2026-12-07T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 72,
+   "score_reasons": [
+    "제목에 'AI' +40",
+    "공모전 +14",
+    "기타 주최 +3",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "recommended",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-26T12:25:31.703789"
+  },
+  {
    "id": "linkareer-fee06868",
    "category": "internship",
    "title": "[와디즈] 그로스 프로덕트 운영 인턴(채용 시 마감/3개월)",
@@ -3658,38 +3750,6 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-28T12:09:59.642719"
-  },
-  {
-   "id": "wevity-00ebe1c6",
-   "category": "contest",
-   "title": "[전남대학교 창업중심대학사업단] 2026 지역사회 아이디어 문제해결 경진대회 참가자 모집",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112592",
-   "organizer": "전남대 창업중심대학사업",
-   "apply_start": null,
-   "deadline": "2026-12-07T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 65,
-   "score_reasons": [
-    "제목에 '창업' +30",
-    "해커톤·개발 대회 +20",
-    "대기업·공공·대학 주최 +15",
-    "제목에 '전남' → 지방 행사일 수 있음 -15",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "recommended",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-27T12:33:15.685652"
   },
   {
    "id": "devevent-857d6f9f",
@@ -3862,6 +3922,40 @@
    "first_seen": "2026-11-25T13:00:04.384436"
   },
   {
+   "id": "wevity-fe6cca33",
+   "category": "contest",
+   "title": "2027 Sunny Scholar 6기 모집 - Deep Dive into Social Problems",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112374",
+   "organizer": "SK행복나눔재단",
+   "apply_start": null,
+   "deadline": "2026-12-07T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어",
+    "광고/마케팅",
+    "예체능/미술/음악",
+    "대외활동/서포터즈",
+    "봉사활동"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 44,
+   "score_reasons": [
+    "공모전 +14",
+    "대기업·공공·대학 주최 +15",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
+  },
+  {
    "id": "linkareer-b311b0fa",
    "category": "internship",
    "title": "[건설기술교육원] 2026년 5차 기간제 근로자 채용 공고",
@@ -3926,32 +4020,36 @@
    "first_seen": "2026-11-24T13:10:01.012860"
   },
   {
-   "id": "wevity-90e351a2",
+   "id": "wevity-00ebe1c6",
    "category": "contest",
-   "title": "2026 제천시장배 전국 e-스포츠 대회",
+   "title": "[전남대학교 창업중심대학사업단] 2026 지역사회 아이디어 문제해결 경진대회 참가자 모집",
    "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112329",
-   "organizer": "제천시",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112592",
+   "organizer": "전남대 창업중심대학사업",
    "apply_start": null,
-   "deadline": "2026-12-07T23:59:00",
+   "deadline": "2026-12-08T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
-    "게임/소프트웨어"
+    "기획/아이디어"
    ],
    "eligibility": "",
    "location": "",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 0,
+   "score": 65,
    "score_reasons": [
-    "제외: 제외 키워드(e-스포츠)"
+    "제목에 '창업' +30",
+    "해커톤·개발 대회 +20",
+    "대기업·공공·대학 주최 +15",
+    "제목에 '전남' → 지방 행사일 수 있음 -15",
+    "시험기간과 안 겹침 +15"
    ],
-   "status": "hidden",
+   "status": "recommended",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
+   "first_seen": "2026-11-27T12:33:15.685652"
   },
   {
    "id": "linkareer-d6170606",
@@ -4136,6 +4234,34 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-25T13:00:04.384436"
+  },
+  {
+   "id": "wevity-90e351a2",
+   "category": "contest",
+   "title": "2026 제천시장배 전국 e-스포츠 대회",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112329",
+   "organizer": "제천시",
+   "apply_start": null,
+   "deadline": "2026-12-08T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "게임/소프트웨어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 제외 키워드(e-스포츠)"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
   },
   {
    "id": "linkareer-a70b2907",
@@ -4434,35 +4560,36 @@
    "first_seen": "2026-11-27T12:33:15.685652"
   },
   {
-   "id": "wevity-f5f021ea",
+   "id": "wevity-e8fcc079",
    "category": "contest",
-   "title": "2027 농촌창업 경진대회",
+   "title": "대구광역시 남구 AI 행정혁신 경진대회",
    "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112472",
-   "organizer": "농림축산식품부",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112549",
+   "organizer": "대구광역시 남구청, 계명대학교 창업지원단",
    "apply_start": null,
    "deadline": "2026-12-10T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
-    "취업/창업"
+    "웹/모바일/IT"
    ],
    "eligibility": "",
    "location": "",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 80,
+   "score": 75,
    "score_reasons": [
-    "제목에 '창업' +30",
+    "제목에 'AI' +40",
     "해커톤·개발 대회 +20",
     "대기업·공공·대학 주최 +15",
+    "제목에 '대구' → 지방 행사일 수 있음 -15",
     "시험기간과 안 겹침 +15"
    ],
    "status": "recommended",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-11-24T13:10:01.012860"
+   "first_seen": "2026-11-29T10:55:18.272983"
   },
   {
    "id": "devevent-42551a74",
@@ -4727,35 +4854,35 @@
    "first_seen": "2026-11-24T13:10:01.012860"
   },
   {
-   "id": "wevity-b609e53c",
+   "id": "wevity-f5f021ea",
    "category": "contest",
-   "title": "2026년 서울교육 AI 활용 공모전",
+   "title": "2027 농촌창업 경진대회",
    "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112438",
-   "organizer": "서울특별시동부교육지원청",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112472",
+   "organizer": "농림축산식품부",
    "apply_start": null,
    "deadline": "2026-12-11T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
-    "웹/모바일/IT"
+    "취업/창업"
    ],
    "eligibility": "",
    "location": "",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 84,
+   "score": 80,
    "score_reasons": [
-    "제목에 'AI' +40",
-    "공모전 +14",
+    "제목에 '창업' +30",
+    "해커톤·개발 대회 +20",
     "대기업·공공·대학 주최 +15",
     "시험기간과 안 겹침 +15"
    ],
    "status": "recommended",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
+   "first_seen": "2026-11-24T13:10:01.012860"
   },
   {
    "id": "devevent-f91deef8",
@@ -4790,6 +4917,37 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-21T22:41:22.809219"
+  },
+  {
+   "id": "wevity-865d35f4",
+   "category": "contest",
+   "title": "AI·공공데이터·정보공개 대국민 혁신 아이디어 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112568",
+   "organizer": "국토안전관리원",
+   "apply_start": null,
+   "deadline": "2026-12-11T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "웹/모바일/IT"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 72,
+   "score_reasons": [
+    "제목에 'AI' +40",
+    "공모전 +14",
+    "기타 주최 +3",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "recommended",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-29T10:55:18.272983"
   },
   {
    "id": "devevent-73cff8b5",
@@ -5085,6 +5243,37 @@
    "first_seen": "2026-11-21T23:49:32.186546"
   },
   {
+   "id": "wevity-b609e53c",
+   "category": "contest",
+   "title": "2026년 서울교육 AI 활용 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112438",
+   "organizer": "서울특별시동부교육지원청",
+   "apply_start": null,
+   "deadline": "2026-12-12T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "웹/모바일/IT"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 84,
+   "score_reasons": [
+    "제목에 'AI' +40",
+    "공모전 +14",
+    "대기업·공공·대학 주최 +15",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "recommended",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
+  },
+  {
    "id": "devevent-925741a2",
    "category": "event",
    "title": "Vibe Coders Jam Session: feat. Base44",
@@ -5117,6 +5306,38 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-21T22:41:22.809219"
+  },
+  {
+   "id": "wevity-cd63d829",
+   "category": "contest",
+   "title": "[울산항만공사] 울산항 해상 벙커링 솔루션 아이디어 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112567",
+   "organizer": "울산항만공사",
+   "apply_start": null,
+   "deadline": "2026-12-12T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 39,
+   "score_reasons": [
+    "주변 키워드 '아이디어' +10",
+    "공모전 +14",
+    "대기업·공공·대학 주최 +15",
+    "제목에 '울산' → 지방 행사일 수 있음 -15",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-29T10:55:18.272983"
   },
   {
    "id": "devevent-46712e4d",
@@ -5181,41 +5402,6 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-21T22:41:22.809219"
-  },
-  {
-   "id": "wevity-5fc4ec72",
-   "category": "contest",
-   "title": "VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112343",
-   "organizer": "(주)아캐인",
-   "apply_start": null,
-   "deadline": "2026-12-13T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "광고/마케팅",
-    "영상/UCC/사진",
-    "웹/모바일/IT",
-    "예체능/미술/음악",
-    "기타"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 72,
-   "score_reasons": [
-    "제목에 'AI' +40",
-    "공모전 +14",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "recommended",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
   },
   {
    "id": "devevent-fc4b798f",
@@ -5314,36 +5500,6 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-25T13:00:04.384436"
-  },
-  {
-   "id": "wevity-8920df48",
-   "category": "contest",
-   "title": "한국세라믹기술원 대국민 안전제안 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112451",
-   "organizer": "한국세라믹기술원",
-   "apply_start": null,
-   "deadline": "2026-12-13T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 32,
-   "score_reasons": [
-    "공모전 +14",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
   },
   {
    "id": "yonsei-notice-acbcdfb0",
@@ -5468,6 +5624,41 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-24T13:10:01.012860"
+  },
+  {
+   "id": "wevity-5fc4ec72",
+   "category": "contest",
+   "title": "VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112343",
+   "organizer": "(주)아캐인",
+   "apply_start": null,
+   "deadline": "2026-12-14T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "광고/마케팅",
+    "영상/UCC/사진",
+    "웹/모바일/IT",
+    "예체능/미술/음악",
+    "기타"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 72,
+   "score_reasons": [
+    "제목에 'AI' +40",
+    "공모전 +14",
+    "기타 주최 +3",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "recommended",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
   },
   {
    "id": "linkareer-9b834c28",
@@ -5599,6 +5790,36 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-24T13:10:01.012860"
+  },
+  {
+   "id": "wevity-8920df48",
+   "category": "contest",
+   "title": "한국세라믹기술원 대국민 안전제안 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112451",
+   "organizer": "한국세라믹기술원",
+   "apply_start": null,
+   "deadline": "2026-12-14T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 32,
+   "score_reasons": [
+    "공모전 +14",
+    "기타 주최 +3",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
   },
   {
    "id": "linkareer-8375d9eb",
@@ -5919,7 +6140,7 @@
    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112277",
    "organizer": "saaskr",
    "apply_start": null,
-   "deadline": "2026-12-20T23:59:00",
+   "deadline": "2026-12-21T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
@@ -5939,40 +6160,6 @@
     "학기말 시험과 겹침 +0"
    ],
    "status": "recommended",
-   "warnings": [
-    "학기말 시험 기간과 겹침"
-   ],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
-  },
-  {
-   "id": "wevity-e5e5f52a",
-   "category": "contest",
-   "title": "세종사이버대학교 전국민 AI 공모전 (AI 불씨)",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112285",
-   "organizer": "세종사이버대학교",
-   "apply_start": null,
-   "deadline": "2026-12-20T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "웹/모바일/IT"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 54,
-   "score_reasons": [
-    "제목에 'AI' +40",
-    "공모전 +14",
-    "대기업·공공·대학 주최 +15",
-    "제목에 '세종' → 지방 행사일 수 있음 -15",
-    "학기말 시험과 겹침 +0"
-   ],
-   "status": "maybe",
    "warnings": [
     "학기말 시험 기간과 겹침"
    ],
@@ -6017,6 +6204,40 @@
    "first_seen": "2026-11-21T22:41:22.809219"
   },
   {
+   "id": "wevity-e5e5f52a",
+   "category": "contest",
+   "title": "세종사이버대학교 전국민 AI 공모전 (AI 불씨)",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112285",
+   "organizer": "세종사이버대학교",
+   "apply_start": null,
+   "deadline": "2026-12-21T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "웹/모바일/IT"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 54,
+   "score_reasons": [
+    "제목에 'AI' +40",
+    "공모전 +14",
+    "대기업·공공·대학 주최 +15",
+    "제목에 '세종' → 지방 행사일 수 있음 -15",
+    "학기말 시험과 겹침 +0"
+   ],
+   "status": "maybe",
+   "warnings": [
+    "학기말 시험 기간과 겹침"
+   ],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
+  },
+  {
    "id": "linkareer-615859e7",
    "category": "internship",
    "title": "[ANUA] 전략 RA (Research Assistant) 단기 인턴",
@@ -6047,37 +6268,6 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-28T12:09:59.642719"
-  },
-  {
-   "id": "wevity-f7acc1fa",
-   "category": "contest",
-   "title": "제 3회 스마트그리드 아이디어 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112445",
-   "organizer": "한국스마트그리드협회",
-   "apply_start": null,
-   "deadline": "2026-12-24T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 47,
-   "score_reasons": [
-    "주변 키워드 '아이디어' +10",
-    "공모전 +14",
-    "협회·커뮤니티 주최 +8",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
   },
   {
    "id": "linkareer-613b44a0",
@@ -6112,6 +6302,37 @@
    "first_seen": "2026-11-26T12:25:31.703789"
   },
   {
+   "id": "wevity-f7acc1fa",
+   "category": "contest",
+   "title": "제 3회 스마트그리드 아이디어 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112445",
+   "organizer": "한국스마트그리드협회",
+   "apply_start": null,
+   "deadline": "2026-12-25T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 47,
+   "score_reasons": [
+    "주변 키워드 '아이디어' +10",
+    "공모전 +14",
+    "협회·커뮤니티 주최 +8",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
+  },
+  {
    "id": "dorm-3b312b94",
    "category": "dorm",
    "title": "2026학년도 신촌캠퍼스 겨울방학 연장 신청 안내  (Sinchon Winter Extension) — 겨울방학 신규 입사 2026. 12. 26.( 토 )",
@@ -6136,100 +6357,6 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-26T12:25:31.703789"
-  },
-  {
-   "id": "wevity-112894a6",
-   "category": "contest",
-   "title": "2026 슈만 챌린지: EU-한 파트너십 강화를 위한 정책 아이디어 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112488",
-   "organizer": "주한유럽연합대표부 (EU 공공·문화외교 프로젝트)",
-   "apply_start": null,
-   "deadline": "2026-12-30T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 60,
-   "score_reasons": [
-    "주변 키워드 '아이디어' +10",
-    "해커톤·개발 대회 +20",
-    "대기업·공공·대학 주최 +15",
-    "시험기간과 안 겹침 +15",
-    "핵심 키워드 없음 → 검토"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-25T13:00:04.384436"
-  },
-  {
-   "id": "wevity-dddfecbf",
-   "category": "contest",
-   "title": "2026 AI 플레이 콘텐츠 제작 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111800",
-   "organizer": "중앙대학교",
-   "apply_start": null,
-   "deadline": "2026-12-31T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "웹/모바일/IT"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 84,
-   "score_reasons": [
-    "제목에 'AI' +40",
-    "공모전 +14",
-    "대기업·공공·대학 주최 +15",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "recommended",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
-  },
-  {
-   "id": "wevity-e80f5bd4",
-   "category": "contest",
-   "title": "창업천재를 찾습니다. 3억원의 주인공이 되세요",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112588",
-   "organizer": "창업천재단 주식회사",
-   "apply_start": null,
-   "deadline": "2026-12-31T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "취업/창업"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 74,
-   "score_reasons": [
-    "제목에 '창업' +30",
-    "공모전 +14",
-    "대기업·공공·대학 주최 +15",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "recommended",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-27T12:33:15.685652"
   },
   {
    "id": "devevent-70576936",
@@ -6265,6 +6392,38 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-21T22:41:22.809219"
+  },
+  {
+   "id": "wevity-112894a6",
+   "category": "contest",
+   "title": "2026 슈만 챌린지: EU-한 파트너십 강화를 위한 정책 아이디어 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112488",
+   "organizer": "주한유럽연합대표부 (EU 공공·문화외교 프로젝트)",
+   "apply_start": null,
+   "deadline": "2026-12-31T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 60,
+   "score_reasons": [
+    "주변 키워드 '아이디어' +10",
+    "해커톤·개발 대회 +20",
+    "대기업·공공·대학 주최 +15",
+    "시험기간과 안 겹침 +15",
+    "핵심 키워드 없음 → 검토"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-25T13:00:04.384436"
   },
   {
    "id": "linkareer-a1b62e18",
@@ -6518,6 +6677,68 @@
    "first_seen": "2026-11-27T12:33:15.685652"
   },
   {
+   "id": "wevity-dddfecbf",
+   "category": "contest",
+   "title": "2026 AI 플레이 콘텐츠 제작 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111800",
+   "organizer": "중앙대학교",
+   "apply_start": null,
+   "deadline": "2027-01-01T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "웹/모바일/IT"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 84,
+   "score_reasons": [
+    "제목에 'AI' +40",
+    "공모전 +14",
+    "대기업·공공·대학 주최 +15",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "recommended",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
+  },
+  {
+   "id": "wevity-e80f5bd4",
+   "category": "contest",
+   "title": "창업천재를 찾습니다. 3억원의 주인공이 되세요",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112588",
+   "organizer": "창업천재단 주식회사",
+   "apply_start": null,
+   "deadline": "2027-01-01T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "취업/창업"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 74,
+   "score_reasons": [
+    "제목에 '창업' +30",
+    "공모전 +14",
+    "대기업·공공·대학 주최 +15",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "recommended",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-27T12:33:15.685652"
+  },
+  {
    "id": "wevity-82cf74ef",
    "category": "contest",
    "title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
@@ -6525,7 +6746,7 @@
    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111812",
    "organizer": "교정의 신",
    "apply_start": null,
-   "deadline": "2026-12-31T23:59:00",
+   "deadline": "2027-01-01T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
@@ -6558,7 +6779,7 @@
    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112487",
    "organizer": "(주)해냄에듀",
    "apply_start": null,
-   "deadline": "2026-12-31T23:59:00",
+   "deadline": "2027-01-01T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
@@ -6577,42 +6798,6 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-21T23:49:32.186546"
-  },
-  {
-   "id": "wevity-b743e735",
-   "category": "contest",
-   "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112589",
-   "organizer": "뉴테이크",
-   "apply_start": null,
-   "deadline": "2027-01-05T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "광고/마케팅",
-    "논문/리포트",
-    "웹/모바일/IT",
-    "게임/소프트웨어",
-    "예체능/미술/음악",
-    "대외활동/서포터즈"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 72,
-   "score_reasons": [
-    "제목에 'AI' +40",
-    "공모전 +14",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "recommended",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-27T12:33:15.685652"
   },
   {
    "id": "yonsei-notice-806ddd2a",
@@ -6673,6 +6858,42 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-25T14:24:21.989527"
+  },
+  {
+   "id": "wevity-b743e735",
+   "category": "contest",
+   "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112589",
+   "organizer": "뉴테이크",
+   "apply_start": null,
+   "deadline": "2027-01-06T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "광고/마케팅",
+    "논문/리포트",
+    "웹/모바일/IT",
+    "게임/소프트웨어",
+    "예체능/미술/음악",
+    "대외활동/서포터즈"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 72,
+   "score_reasons": [
+    "제목에 'AI' +40",
+    "공모전 +14",
+    "기타 주최 +3",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "recommended",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-27T12:33:15.685652"
   },
   {
    "id": "yonsei-notice-cae1bd82",
@@ -6746,7 +6967,7 @@
    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=110750",
    "organizer": "상주시",
    "apply_start": null,
-   "deadline": "2027-01-15T23:59:00",
+   "deadline": "2027-01-16T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
@@ -6777,7 +6998,7 @@
    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=110179",
    "organizer": "Da-Ho Construction Co., Ltd.",
    "apply_start": null,
-   "deadline": "2027-01-15T23:59:00",
+   "deadline": "2027-01-16T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
@@ -6812,7 +7033,7 @@
    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112151",
    "organizer": "동성케미컬",
    "apply_start": null,
-   "deadline": "2027-01-18T23:59:00",
+   "deadline": "2027-01-19T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
@@ -7993,7 +8214,7 @@
    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111899",
    "organizer": "농업협동조합중앙회",
    "apply_start": null,
-   "deadline": "2027-02-26T23:59:00",
+   "deadline": "2027-02-27T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
