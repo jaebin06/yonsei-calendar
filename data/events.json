@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T11:49+09:00",
+ "generated_at": "2026-12-06T11:10+09:00",
  "repo": "jaebin06/yonsei-calendar",
  "health": {
   "dev-event": {
@@ -8,7 +8,7 @@
   },
   "wevity": {
    "ok": true,
-   "count": 40
+   "count": 41
   },
   "yonsei-notice": {
    "ok": true,
@@ -16,12 +16,11 @@
   },
   "linkareer": {
    "ok": true,
-   "count": 101
+   "count": 102
   },
   "dorm": {
    "ok": false,
-   "count": 0,
-   "error": "ConnectError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
+   "count": 0
   }
  },
  "events": [
@@ -738,22 +737,24 @@
    "first_seen": "2026-12-03T01:38:15.568345"
   },
   {
-   "id": "linkareer-4522ee84",
-   "category": "internship",
-   "title": "[EY한영] 전략·재무자문부문 Deal1팀 단기 인턴",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/368634",
-   "organizer": "EY한영",
-   "apply_start": null,
-   "deadline": "2026-12-05T23:59:00",
+   "id": "devevent-960df02c",
+   "category": "event",
+   "title": "Microsoft Ignite 2026 Recap :: 전문가와 함께 최신 기술 짚어보기",
+   "source": "dev-event",
+   "url": "https://event-us.kr/msmvp/event/139823",
+   "organizer": "Microsoft MVP 커뮤니티",
+   "apply_start": "2026-11-10",
+   "deadline": "2026-12-06T10:00:00",
    "event_start": null,
    "event_end": null,
    "tags": [
-    "재무/회계/세무",
-    "체험형 인턴"
+    "오프라인(서울 종로구)",
+    "무료",
+    "세미나",
+    "AI"
    ],
    "eligibility": "",
-   "location": "오프라인(서울)",
+   "location": "오프라인(서울 종로구)",
    "prize": "",
    "work_start": null,
    "work_end": null,
@@ -764,7 +765,132 @@
    "status": "hidden",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-12-03T01:38:15.568345"
+   "first_seen": "2026-11-21T22:41:22.809219"
+  },
+  {
+   "id": "devevent-cdb80d8a",
+   "category": "event",
+   "title": "DevFest Seoul 2026",
+   "source": "dev-event",
+   "url": "https://event-us.kr/gdgseoul/event/140782",
+   "organizer": "GDG Seoul",
+   "apply_start": "2026-11-22",
+   "deadline": "2026-12-06T12:00:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "오프라인(서울 강남구)",
+    "유료",
+    "세미나",
+    "AI"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울 강남구)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-24T13:10:01.012860"
+  },
+  {
+   "id": "devevent-65a5a29d",
+   "category": "event",
+   "title": "AI와 함께 앱 출시부터 운영·수익화까지! 6주 만에 팀으로 완성하는 프로젝트 [스위프 앱 8기]",
+   "source": "dev-event",
+   "url": "https://event-us.kr/swypim/event/140684",
+   "organizer": "스위프 (SWYP)",
+   "apply_start": "2026-11-20",
+   "deadline": "2026-12-06T23:30:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "오프라인",
+    "온라인",
+    "유료",
+    "모임",
+    "AI"
+   ],
+   "eligibility": "",
+   "location": "오프라인, 온라인",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T22:41:22.809219"
+  },
+  {
+   "id": "devevent-3aa71edc",
+   "category": "contest",
+   "title": "2026 제5회 대국민 K-water AI 경진대회",
+   "source": "dev-event",
+   "url": "https://hackathon.imaginationgroup.co.kr/kwater/",
+   "organizer": "한국수자원공사(K-water연구원) · 운영 상상력집단",
+   "apply_start": "2026-11-20",
+   "deadline": "2026-12-06T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "온라인",
+    "무료",
+    "대회",
+    "AI"
+   ],
+   "eligibility": "",
+   "location": "온라인",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-27T12:33:15.685652"
+  },
+  {
+   "id": "devevent-edddf143",
+   "category": "contest",
+   "title": "AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전 (한전KPS)",
+   "source": "dev-event",
+   "url": "https://form.naver.com/response/C0grjmTXx4W",
+   "organizer": "한전KPS",
+   "apply_start": "2026-11-23",
+   "deadline": "2026-12-06T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "온라인",
+    "무료",
+    "대회",
+    "AI"
+   ],
+   "eligibility": "",
+   "location": "온라인",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-27T12:33:15.685652"
   },
   {
    "id": "yonsei-notice-a607933a",
@@ -937,162 +1063,6 @@
    "first_seen": "2026-11-21T23:49:32.186546"
   },
   {
-   "id": "devevent-960df02c",
-   "category": "event",
-   "title": "Microsoft Ignite 2026 Recap :: 전문가와 함께 최신 기술 짚어보기",
-   "source": "dev-event",
-   "url": "https://event-us.kr/msmvp/event/139823",
-   "organizer": "Microsoft MVP 커뮤니티",
-   "apply_start": "2026-11-10",
-   "deadline": "2026-12-06T10:00:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "오프라인(서울 종로구)",
-    "무료",
-    "세미나",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울 종로구)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T22:41:22.809219"
-  },
-  {
-   "id": "devevent-cdb80d8a",
-   "category": "event",
-   "title": "DevFest Seoul 2026",
-   "source": "dev-event",
-   "url": "https://event-us.kr/gdgseoul/event/140782",
-   "organizer": "GDG Seoul",
-   "apply_start": "2026-11-22",
-   "deadline": "2026-12-06T12:00:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "오프라인(서울 강남구)",
-    "유료",
-    "세미나",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울 강남구)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-24T13:10:01.012860"
-  },
-  {
-   "id": "devevent-65a5a29d",
-   "category": "event",
-   "title": "AI와 함께 앱 출시부터 운영·수익화까지! 6주 만에 팀으로 완성하는 프로젝트 [스위프 앱 8기]",
-   "source": "dev-event",
-   "url": "https://event-us.kr/swypim/event/140684",
-   "organizer": "스위프 (SWYP)",
-   "apply_start": "2026-11-20",
-   "deadline": "2026-12-06T23:30:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "오프라인",
-    "온라인",
-    "유료",
-    "모임",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "오프라인, 온라인",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T22:41:22.809219"
-  },
-  {
-   "id": "devevent-3aa71edc",
-   "category": "contest",
-   "title": "2026 제5회 대국민 K-water AI 경진대회",
-   "source": "dev-event",
-   "url": "https://hackathon.imaginationgroup.co.kr/kwater/",
-   "organizer": "한국수자원공사(K-water연구원) · 운영 상상력집단",
-   "apply_start": "2026-11-20",
-   "deadline": "2026-12-06T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "온라인",
-    "무료",
-    "대회",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "온라인",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-27T12:33:15.685652"
-  },
-  {
-   "id": "devevent-edddf143",
-   "category": "contest",
-   "title": "AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전 (한전KPS)",
-   "source": "dev-event",
-   "url": "https://form.naver.com/response/C0grjmTXx4W",
-   "organizer": "한전KPS",
-   "apply_start": "2026-11-23",
-   "deadline": "2026-12-06T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "온라인",
-    "무료",
-    "대회",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "온라인",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-27T12:33:15.685652"
-  },
-  {
    "id": "yonsei-notice-338b6ced",
    "category": "scholarship",
    "title": "2027년도 제35기 세아해암장학생 추천(신촌캠퍼스, ~12/6까지)",
@@ -1122,103 +1092,6 @@
    "first_seen": "2026-11-25T14:24:21.989527"
   },
   {
-   "id": "devevent-94e5e44b",
-   "category": "contest",
-   "title": "2026 서울 야간경제 활성화 해커톤 (Dopamine Seoul 24)",
-   "source": "dev-event",
-   "url": "https://aifactory.space/ko/competitions/9320",
-   "organizer": "서울특별시 · 서울창업허브 · 서울경제진흥원(SBA)",
-   "apply_start": "2026-11-18",
-   "deadline": "2026-12-07T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "온라인",
-    "오프라인(서울 성동구)",
-    "무료",
-    "대회",
-    "기술일반"
-   ],
-   "eligibility": "",
-   "location": "온라인, 오프라인(서울 성동구)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 90,
-   "score_reasons": [
-    "제목에 '해커톤' +40",
-    "해커톤·개발 대회 +20",
-    "대기업·공공·대학 주최 +15",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "recommended",
-   "warnings": [],
-   "ask": true,
-   "first_seen": "2026-11-24T13:10:01.012860"
-  },
-  {
-   "id": "wevity-ef8c37f1",
-   "category": "contest",
-   "title": "2026 제5회 대국민 K-water AI 경진대회",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112565",
-   "organizer": "한국수자원공사",
-   "apply_start": null,
-   "deadline": "2026-12-07T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "웹/모바일/IT"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 90,
-   "score_reasons": [
-    "제목에 'AI' +40",
-    "해커톤·개발 대회 +20",
-    "대기업·공공·대학 주최 +15",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "recommended",
-   "warnings": [],
-   "ask": true,
-   "first_seen": "2026-12-05T11:49:09.628018"
-  },
-  {
-   "id": "wevity-53a4eef0",
-   "category": "contest",
-   "title": "한전KPS AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112519",
-   "organizer": "한전KPS",
-   "apply_start": null,
-   "deadline": "2026-12-07T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 72,
-   "score_reasons": [
-    "제목에 'AI' +40",
-    "공모전 +14",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "recommended",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-26T12:25:31.703789"
-  },
-  {
    "id": "devevent-857d6f9f",
    "category": "event",
    "title": "모두콘 2026: Deeper in AI",
@@ -1240,14 +1113,11 @@
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 64,
+   "score": 0,
    "score_reasons": [
-    "제목에 'AI' +40",
-    "세미나·모임 +6",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
+    "제외: 마감 임박·지남"
    ],
-   "status": "maybe",
+   "status": "hidden",
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-21T22:41:22.809219"
@@ -1275,14 +1145,11 @@
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 64,
+   "score": 0,
    "score_reasons": [
-    "제목에 'AI' +40",
-    "세미나·모임 +6",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
+    "제외: 마감 임박·지남"
    ],
-   "status": "maybe",
+   "status": "hidden",
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-27T12:33:15.685652"
@@ -1309,113 +1176,46 @@
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 64,
+   "score": 0,
    "score_reasons": [
-    "제목에 'AI' +40",
-    "세미나·모임 +6",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
+    "제외: 마감 임박·지남"
    ],
-   "status": "maybe",
+   "status": "hidden",
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-21T22:41:22.809219"
   },
   {
-   "id": "wevity-fe6cca33",
+   "id": "devevent-94e5e44b",
    "category": "contest",
-   "title": "2027 Sunny Scholar 6기 모집 - Deep Dive into Social Problems",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112374",
-   "organizer": "SK행복나눔재단",
-   "apply_start": null,
+   "title": "2026 서울 야간경제 활성화 해커톤 (Dopamine Seoul 24)",
+   "source": "dev-event",
+   "url": "https://aifactory.space/ko/competitions/9320",
+   "organizer": "서울특별시 · 서울창업허브 · 서울경제진흥원(SBA)",
+   "apply_start": "2026-11-18",
    "deadline": "2026-12-07T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
-    "기획/아이디어",
-    "광고/마케팅",
-    "예체능/미술/음악",
-    "대외활동/서포터즈",
-    "봉사활동"
+    "온라인",
+    "오프라인(서울 성동구)",
+    "무료",
+    "대회",
+    "기술일반"
    ],
    "eligibility": "",
-   "location": "",
+   "location": "온라인, 오프라인(서울 성동구)",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 44,
+   "score": 0,
    "score_reasons": [
-    "공모전 +14",
-    "대기업·공공·대학 주최 +15",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
-  },
-  {
-   "id": "linkareer-985a8c73",
-   "category": "internship",
-   "title": "[유진자산운용] 대체투자운용본부 부동산투자2팀 인턴직원 채용 공고",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/368632",
-   "organizer": "유진자산운용",
-   "apply_start": null,
-   "deadline": "2026-12-07T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "자산운용/펀드",
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 40,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-03T01:38:15.568345"
-  },
-  {
-   "id": "wevity-360c737e",
-   "category": "contest",
-   "title": "2027 레벨업 공모전 - 나만의 다짐 쓰고, 지원금 받자!",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112740",
-   "organizer": "RESSO",
-   "apply_start": null,
-   "deadline": "2026-12-07T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 32,
-   "score_reasons": [
-    "공모전 +14",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
+    "제외: 마감 임박·지남"
    ],
    "status": "hidden",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-12-04T19:34:49.812026"
+   "first_seen": "2026-11-24T13:10:01.012860"
   },
   {
    "id": "devevent-a78fac2b",
@@ -1441,12 +1241,157 @@
    "work_end": null,
    "score": 0,
    "score_reasons": [
-    "제외: 허용 지역 아님"
+    "제외: 마감 임박·지남"
    ],
    "status": "hidden",
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-24T13:10:01.012860"
+  },
+  {
+   "id": "linkareer-985a8c73",
+   "category": "internship",
+   "title": "[유진자산운용] 대체투자운용본부 부동산투자2팀 인턴직원 채용 공고",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/368632",
+   "organizer": "유진자산운용",
+   "apply_start": null,
+   "deadline": "2026-12-07T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "자산운용/펀드",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-03T01:38:15.568345"
+  },
+  {
+   "id": "wevity-ef8c37f1",
+   "category": "contest",
+   "title": "2026 제5회 대국민 K-water AI 경진대회",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112565",
+   "organizer": "한국수자원공사",
+   "apply_start": null,
+   "deadline": "2026-12-07T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "웹/모바일/IT"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-05T11:49:09.628018"
+  },
+  {
+   "id": "wevity-fe6cca33",
+   "category": "contest",
+   "title": "2027 Sunny Scholar 6기 모집 - Deep Dive into Social Problems",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112374",
+   "organizer": "SK행복나눔재단",
+   "apply_start": null,
+   "deadline": "2026-12-07T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어",
+    "광고/마케팅",
+    "예체능/미술/음악",
+    "대외활동/서포터즈",
+    "봉사활동"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
+  },
+  {
+   "id": "wevity-360c737e",
+   "category": "contest",
+   "title": "2027 레벨업 공모전 - 나만의 다짐 쓰고, 지원금 받자!",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112740",
+   "organizer": "RESSO",
+   "apply_start": null,
+   "deadline": "2026-12-07T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-04T19:34:49.812026"
+  },
+  {
+   "id": "wevity-53a4eef0",
+   "category": "contest",
+   "title": "한전KPS AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112519",
+   "organizer": "한전KPS",
+   "apply_start": null,
+   "deadline": "2026-12-07T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-26T12:25:31.703789"
   },
   {
    "id": "wevity-00ebe1c6",
@@ -2065,12 +2010,12 @@
    "first_seen": "2026-12-04T05:56:11.178793"
   },
   {
-   "id": "linkareer-e0551a37",
+   "id": "linkareer-fd273b32",
    "category": "internship",
-   "title": "[신한은행] 2027년 신한은행 동계 체험형 청년인턴 채용",
+   "title": "신세계인터내셔날 패션 마케팅 인턴 모집공고",
    "source": "linkareer",
-   "url": "https://linkareer.com/activity/369109",
-   "organizer": "신한은행",
+   "url": "https://linkareer.com/activity/369154",
+   "organizer": "(주)삼구아이앤씨",
    "apply_start": null,
    "deadline": "2026-12-10T23:59:00",
    "event_start": null,
@@ -2079,7 +2024,7 @@
     "체험형 인턴"
    ],
    "eligibility": "",
-   "location": "오프라인(강원), 오프라인(강원특별자치도), 오프라인(대전), 오프라인(부산), 오프라인(서울), 오프라인(전남광주통합특별시)",
+   "location": "오프라인(서울)",
    "prize": "",
    "work_start": null,
    "work_end": null,
@@ -2096,12 +2041,12 @@
    "first_seen": "2026-12-04T19:34:49.812026"
   },
   {
-   "id": "linkareer-fd273b32",
+   "id": "linkareer-e0551a37",
    "category": "internship",
-   "title": "신세계인터내셔날 패션 마케팅 인턴 모집공고",
+   "title": "[신한은행] 2027년 신한은행 동계 체험형 청년인턴 채용",
    "source": "linkareer",
-   "url": "https://linkareer.com/activity/369154",
-   "organizer": "(주)삼구아이앤씨",
+   "url": "https://linkareer.com/activity/369109",
+   "organizer": "신한은행",
    "apply_start": null,
    "deadline": "2026-12-10T23:59:00",
    "event_start": null,
@@ -2110,7 +2055,7 @@
     "체험형 인턴"
    ],
    "eligibility": "",
-   "location": "오프라인(서울)",
+   "location": "오프라인(강원), 오프라인(강원특별자치도), 오프라인(대전), 오프라인(부산), 오프라인(서울), 오프라인(전남광주통합특별시)",
    "prize": "",
    "work_start": null,
    "work_end": null,
@@ -2189,6 +2134,36 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-04T05:56:11.178793"
+  },
+  {
+   "id": "wevity-582317a5",
+   "category": "contest",
+   "title": "2026 한전KPS 환경사랑 실천 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112706",
+   "organizer": "한전KPS",
+   "apply_start": null,
+   "deadline": "2026-12-10T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 32,
+   "score_reasons": [
+    "공모전 +14",
+    "기타 주최 +3",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-06T11:10:07.339905"
   },
   {
    "id": "linkareer-d03c32c8",
@@ -3027,6 +3002,38 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-03T01:38:15.568345"
+  },
+  {
+   "id": "linkareer-18e5fa9b",
+   "category": "internship",
+   "title": "Government Relations Manager (인턴) - 경영지원 (대외협력)",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/368471",
+   "organizer": "주식회사 당근마켓",
+   "apply_start": null,
+   "deadline": "2026-12-13T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "총무/법무/비서",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 40,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5",
+    "재학생 지원 가능(체험형) +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-06T11:10:07.339905"
   },
   {
    "id": "linkareer-22be9850",
@@ -4910,6 +4917,39 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-04T19:34:49.812026"
+  },
+  {
+   "id": "linkareer-760c1650",
+   "category": "internship",
+   "title": "[PTKOREA] 2027년 상반기 대기업 신제품 글로벌 프로젝트 대규모 인턴 채용",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/356995",
+   "organizer": "PTKOREA",
+   "apply_start": null,
+   "deadline": "2026-12-31T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "IT기획/PM/PO",
+    "QA/기술지원",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 55,
+   "score_reasons": [
+    "AI·데이터 직무 +25",
+    "근무 기간 미상 +10",
+    "기타 주최 +5",
+    "재학생 지원 가능(체험형) +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-06T11:10:07.339905"
   },
   {
    "id": "linkareer-5aada76c",
