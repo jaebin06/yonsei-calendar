@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-08T16:01+09:00",
+ "generated_at": "2026-12-09T14:24+09:00",
  "repo": "jaebin06/yonsei-calendar",
  "health": {
   "dev-event": {
    "ok": true,
-   "count": 69
+   "count": 62
   },
   "wevity": {
    "ok": true,
-   "count": 39
+   "count": 40
   },
   "yonsei-notice": {
    "ok": true,
@@ -20,7 +20,7 @@
   },
   "dorm": {
    "ok": true,
-   "count": 2
+   "count": 1
   }
  },
  "events": [
@@ -79,673 +79,6 @@
    ],
    "status": "hidden",
    "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
-  },
-  {
-   "id": "devevent-7f283048",
-   "category": "event",
-   "title": "Yellow Korea Meetup #4: AI 에이전트 & 24/7 통합 마켓 커피챗",
-   "source": "dev-event",
-   "url": "https://luma.com/yellowkr4",
-   "organizer": "Yellow Korea · 코인이지(CoinEasy)",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": "2026-12-05T13:00:00",
-   "event_end": "2026-12-05T15:00:00",
-   "tags": [
-    "오프라인(서울 강남구)",
-    "무료",
-    "모임",
-    "블록체인",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울 강남구)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-04T05:56:11.178793"
-  },
-  {
-   "id": "devevent-19f6e234",
-   "category": "event",
-   "title": "Dify Studio 서울 워크숍: Dify New Agent로 나만의 AI 에이전트 직접 만들기",
-   "source": "dev-event",
-   "url": "https://luma.com/9nt6qguj",
-   "organizer": "Dify (LangGenius)",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": "2026-12-05T13:30:00",
-   "event_end": "2026-12-05T17:00:00",
-   "tags": [
-    "오프라인(서울 강남구)",
-    "무료",
-    "세미나",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울 강남구)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-27T12:33:15.685652"
-  },
-  {
-   "id": "devevent-2c3f7399",
-   "category": "contest",
-   "title": "Hack the Audience 2026: Creator-to-CEO Hackathon",
-   "source": "dev-event",
-   "url": "https://extriver.com/event1",
-   "organizer": "Extriver Partners",
-   "apply_start": "2026-11-09",
-   "deadline": "2026-12-05T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "온라인",
-    "무료",
-    "대회",
-    "기술일반"
-   ],
-   "eligibility": "",
-   "location": "온라인",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T22:41:22.809219"
-  },
-  {
-   "id": "devevent-9b7aff0d",
-   "category": "contest",
-   "title": "YAPP × goorm 해커톤 2026 (얍커톤)",
-   "source": "dev-event",
-   "url": "https://www.yapp.co.kr/hackathon",
-   "organizer": "YAPP · goorm",
-   "apply_start": "2026-11-28",
-   "deadline": "2026-12-05T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "오프라인(서울 성동구)",
-    "무료",
-    "대회",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울 성동구)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-03T01:38:15.568345"
-  },
-  {
-   "id": "devevent-854d3815",
-   "category": "contest",
-   "title": "Physical AI Hackathon Korea 2026",
-   "source": "dev-event",
-   "url": "https://luma.com/wjdcuwk4",
-   "organizer": "Agora · Rokid",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": "2026-12-06T09:30:00",
-   "event_end": "2026-12-06T17:30:00",
-   "tags": [
-    "오프라인(서울)",
-    "무료",
-    "대회",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-07T11:21:08.489189"
-  },
-  {
-   "id": "devevent-960df02c",
-   "category": "event",
-   "title": "Microsoft Ignite 2026 Recap :: 전문가와 함께 최신 기술 짚어보기",
-   "source": "dev-event",
-   "url": "https://event-us.kr/msmvp/event/139823",
-   "organizer": "Microsoft MVP 커뮤니티",
-   "apply_start": "2026-11-10",
-   "deadline": "2026-12-06T10:00:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "오프라인(서울 종로구)",
-    "무료",
-    "세미나",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울 종로구)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T22:41:22.809219"
-  },
-  {
-   "id": "devevent-cdb80d8a",
-   "category": "event",
-   "title": "DevFest Seoul 2026",
-   "source": "dev-event",
-   "url": "https://event-us.kr/gdgseoul/event/140782",
-   "organizer": "GDG Seoul",
-   "apply_start": "2026-11-22",
-   "deadline": "2026-12-06T12:00:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "오프라인(서울 강남구)",
-    "유료",
-    "세미나",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울 강남구)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-24T13:10:01.012860"
-  },
-  {
-   "id": "devevent-65a5a29d",
-   "category": "event",
-   "title": "AI와 함께 앱 출시부터 운영·수익화까지! 6주 만에 팀으로 완성하는 프로젝트 [스위프 앱 8기]",
-   "source": "dev-event",
-   "url": "https://event-us.kr/swypim/event/140684",
-   "organizer": "스위프 (SWYP)",
-   "apply_start": "2026-11-20",
-   "deadline": "2026-12-06T23:30:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "오프라인",
-    "온라인",
-    "유료",
-    "모임",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "오프라인, 온라인",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T22:41:22.809219"
-  },
-  {
-   "id": "devevent-3aa71edc",
-   "category": "contest",
-   "title": "2026 제5회 대국민 K-water AI 경진대회",
-   "source": "dev-event",
-   "url": "https://hackathon.imaginationgroup.co.kr/kwater/",
-   "organizer": "한국수자원공사(K-water연구원) · 운영 상상력집단",
-   "apply_start": "2026-11-20",
-   "deadline": "2026-12-06T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "온라인",
-    "무료",
-    "대회",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "온라인",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-27T12:33:15.685652"
-  },
-  {
-   "id": "devevent-edddf143",
-   "category": "contest",
-   "title": "AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전 (한전KPS)",
-   "source": "dev-event",
-   "url": "https://form.naver.com/response/C0grjmTXx4W",
-   "organizer": "한전KPS",
-   "apply_start": "2026-11-23",
-   "deadline": "2026-12-06T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "온라인",
-    "무료",
-    "대회",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "온라인",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-27T12:33:15.685652"
-  },
-  {
-   "id": "devevent-857d6f9f",
-   "category": "event",
-   "title": "모두콘 2026: Deeper in AI",
-   "source": "dev-event",
-   "url": "https://service.modulabs.co.kr/r/moducon-github",
-   "organizer": "모두의연구소",
-   "apply_start": "2026-11-06",
-   "deadline": "2026-12-07T12:00:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "오프라인(서울 서대문구)",
-    "무료",
-    "세미나",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울 서대문구)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T22:41:22.809219"
-  },
-  {
-   "id": "devevent-120ae235",
-   "category": "event",
-   "title": "Google Cloud Fundamentals: Vertex AI for Machine Learning Practitioners",
-   "source": "dev-event",
-   "url": "https://www.megazonesoft.com/gcp-fundamentals_20261208/",
-   "organizer": "메가존소프트",
-   "apply_start": "2026-11-26",
-   "deadline": "2026-12-07T18:00:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "온라인",
-    "무료",
-    "세미나",
-    "AI",
-    "클라우드"
-   ],
-   "eligibility": "",
-   "location": "온라인",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-27T12:33:15.685652"
-  },
-  {
-   "id": "devevent-66685314",
-   "category": "event",
-   "title": "우리 회사 AI 에이전트, 도입 전에 직접 만들어보세요 | Agent in a Day",
-   "source": "dev-event",
-   "url": "https://event-us.kr/hso/event/138582",
-   "organizer": "HSO",
-   "apply_start": "2026-10-26",
-   "deadline": "2026-12-07T23:30:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "온라인",
-    "무료",
-    "세미나",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "온라인",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T22:41:22.809219"
-  },
-  {
-   "id": "devevent-94e5e44b",
-   "category": "contest",
-   "title": "2026 서울 야간경제 활성화 해커톤 (Dopamine Seoul 24)",
-   "source": "dev-event",
-   "url": "https://aifactory.space/ko/competitions/9320",
-   "organizer": "서울특별시 · 서울창업허브 · 서울경제진흥원(SBA)",
-   "apply_start": "2026-11-18",
-   "deadline": "2026-12-07T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "온라인",
-    "오프라인(서울 성동구)",
-    "무료",
-    "대회",
-    "기술일반"
-   ],
-   "eligibility": "",
-   "location": "온라인, 오프라인(서울 성동구)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-24T13:10:01.012860"
-  },
-  {
-   "id": "devevent-a78fac2b",
-   "category": "contest",
-   "title": "2026 강원 AI 창업아이디어 경진대회",
-   "source": "dev-event",
-   "url": "https://sangji-ai-startup-2026.workspace-700806.chatgpt.site/",
-   "organizer": "상지대학교 앵커사업단 · 상상력집단",
-   "apply_start": "2026-11-23",
-   "deadline": "2026-12-07T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "오프라인(강원 원주)",
-    "무료",
-    "대회",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "오프라인(강원 원주)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-24T13:10:01.012860"
-  },
-  {
-   "id": "wevity-e80db008",
-   "category": "contest",
-   "title": "2026년 전북특별자치도 도민정책 아이디어 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112633",
-   "organizer": "전북연구원",
-   "apply_start": null,
-   "deadline": "2026-12-08T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-03T01:38:15.568345"
-  },
-  {
-   "id": "yonsei-notice-a607933a",
-   "category": "event",
-   "title": "[Recruitment] Incheon Citizen Volunteers for the Island Life Academy",
-   "source": "yonsei-notice",
-   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944767/artclView.do",
-   "organizer": "융합과학기술원 앵커사업단",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "연세대 공지"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 날짜 확인 필요"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-01T18:47:08.001595"
-  },
-  {
-   "id": "yonsei-notice-e0d529f7",
-   "category": "event",
-   "title": "[융합과학기술원 앵커사업단] 4-2. 보물섬 라이프 아카데미 참가자 모집(문갑도 2박 3일)",
-   "source": "yonsei-notice",
-   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944766/artclView.do",
-   "organizer": "융합과학기술원 앵커사업단",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "연세대 공지"
-   ],
-   "eligibility": "재학생",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 날짜 확인 필요"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-01T18:47:08.001595"
-  },
-  {
-   "id": "yonsei-notice-d43c1bd1",
-   "category": "event",
-   "title": "Treasure Island Ideathon & Demo Day Application",
-   "source": "yonsei-notice",
-   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944744/artclView.do",
-   "organizer": "ANCHOR PROGRAM OPERATIONS CENTER",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "연세대 공지"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 날짜 확인 필요"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-27T12:33:15.685652"
-  },
-  {
-   "id": "yonsei-notice-eeed370f",
-   "category": "contest",
-   "title": "국제캠퍼스 앵커사업단 2026 보물섬 아이디어톤 & 데모데이 참가 신청",
-   "source": "yonsei-notice",
-   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944743/artclView.do",
-   "organizer": "앵커사업단",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "연세대 공지"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 날짜 확인 필요"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-27T12:33:15.685652"
-  },
-  {
-   "id": "yonsei-notice-d9c15840",
-   "category": "event",
-   "title": "2026 연세노벨위크 문학 심포지엄",
-   "source": "yonsei-notice",
-   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944597/artclView.do",
-   "organizer": "인문예술발전기획사업단",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "연세대 공지"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 날짜 확인 필요"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
-  },
-  {
-   "id": "yonsei-notice-bbfce028",
-   "category": "contest",
-   "title": "[교수학습혁신센터] 「AI 리터러시」 학습 경험 공모전 참여 안내",
-   "source": "yonsei-notice",
-   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944596/artclView.do",
-   "organizer": "교수학습혁신센터",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "연세대 공지"
-   ],
-   "eligibility": "재학생",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제목에 'AI' 있음, 마감일을 못 찾음 → 원문 확인"
-   ],
-   "status": "maybe",
-   "warnings": [
-    "마감일 확인 필요"
-   ],
    "ask": false,
    "first_seen": "2026-11-21T23:49:32.186546"
   },
@@ -996,63 +329,6 @@
    "first_seen": "2026-12-08T16:01:08.872555"
   },
   {
-   "id": "linkareer-84abef08",
-   "category": "internship",
-   "title": "[삼일회계법인] General Affair(총무) Busy Season 메일룸 인턴 채용",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369239",
-   "organizer": "삼일회계법인",
-   "apply_start": null,
-   "deadline": "2026-12-09T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "총무/법무/비서",
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-05T11:49:09.628018"
-  },
-  {
-   "id": "linkareer-360bd216",
-   "category": "internship",
-   "title": "[크림(KREAM)] CRM 마케팅 체험형 인턴",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369204",
-   "organizer": "크림(KREAM)",
-   "apply_start": null,
-   "deadline": "2026-12-09T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(경기)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-04T19:34:49.812026"
-  },
-  {
    "id": "wevity-757841bb",
    "category": "contest",
    "title": "2026년 생성형 AI를 활용한 사학연금 ESG경영 콘텐츠 공모전",
@@ -1109,32 +385,296 @@
    "first_seen": "2026-12-06T11:10:07.339905"
   },
   {
-   "id": "wevity-f5f021ea",
-   "category": "contest",
-   "title": "2027 농촌창업 경진대회",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112472",
-   "organizer": "농림축산식품부",
+   "id": "yonsei-notice-a607933a",
+   "category": "event",
+   "title": "[Recruitment] Incheon Citizen Volunteers for the Island Life Academy",
+   "source": "yonsei-notice",
+   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944767/artclView.do",
+   "organizer": "융합과학기술원 앵커사업단",
    "apply_start": null,
-   "deadline": "2026-12-10T23:59:00",
+   "deadline": null,
    "event_start": null,
    "event_end": null,
    "tags": [
-    "취업/창업"
+    "연세대 공지"
    ],
    "eligibility": "",
    "location": "",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 80,
+   "score": 0,
    "score_reasons": [
-    "제목에 '창업' +30",
-    "해커톤·개발 대회 +20",
-    "대기업·공공·대학 주최 +15",
-    "시험기간과 안 겹침 +15"
+    "제외: 날짜 확인 필요"
    ],
-   "status": "recommended",
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-01T18:47:08.001595"
+  },
+  {
+   "id": "yonsei-notice-e0d529f7",
+   "category": "event",
+   "title": "[융합과학기술원 앵커사업단] 4-2. 보물섬 라이프 아카데미 참가자 모집(문갑도 2박 3일)",
+   "source": "yonsei-notice",
+   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944766/artclView.do",
+   "organizer": "융합과학기술원 앵커사업단",
+   "apply_start": null,
+   "deadline": null,
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "연세대 공지"
+   ],
+   "eligibility": "재학생",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 날짜 확인 필요"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-01T18:47:08.001595"
+  },
+  {
+   "id": "yonsei-notice-d43c1bd1",
+   "category": "event",
+   "title": "Treasure Island Ideathon & Demo Day Application",
+   "source": "yonsei-notice",
+   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944744/artclView.do",
+   "organizer": "ANCHOR PROGRAM OPERATIONS CENTER",
+   "apply_start": null,
+   "deadline": null,
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "연세대 공지"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 날짜 확인 필요"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-27T12:33:15.685652"
+  },
+  {
+   "id": "yonsei-notice-eeed370f",
+   "category": "contest",
+   "title": "국제캠퍼스 앵커사업단 2026 보물섬 아이디어톤 & 데모데이 참가 신청",
+   "source": "yonsei-notice",
+   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944743/artclView.do",
+   "organizer": "앵커사업단",
+   "apply_start": null,
+   "deadline": null,
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "연세대 공지"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 날짜 확인 필요"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-27T12:33:15.685652"
+  },
+  {
+   "id": "yonsei-notice-d9c15840",
+   "category": "event",
+   "title": "2026 연세노벨위크 문학 심포지엄",
+   "source": "yonsei-notice",
+   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944597/artclView.do",
+   "organizer": "인문예술발전기획사업단",
+   "apply_start": null,
+   "deadline": null,
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "연세대 공지"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 날짜 확인 필요"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
+  },
+  {
+   "id": "yonsei-notice-bbfce028",
+   "category": "contest",
+   "title": "[교수학습혁신센터] 「AI 리터러시」 학습 경험 공모전 참여 안내",
+   "source": "yonsei-notice",
+   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944596/artclView.do",
+   "organizer": "교수학습혁신센터",
+   "apply_start": null,
+   "deadline": null,
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "연세대 공지"
+   ],
+   "eligibility": "재학생",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제목에 'AI' 있음, 마감일을 못 찾음 → 원문 확인"
+   ],
+   "status": "maybe",
+   "warnings": [
+    "마감일 확인 필요"
+   ],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
+  },
+  {
+   "id": "devevent-7657d477",
+   "category": "event",
+   "title": "AX Failure Con — 기업 AI 전환의 실패와 교훈",
+   "source": "dev-event",
+   "url": "https://day1ax.com/ax-failure-con/",
+   "organizer": "DAY1 AX (데이원컴퍼니)",
+   "apply_start": null,
+   "deadline": null,
+   "event_start": "2026-12-10T16:00:00",
+   "event_end": "2026-12-10T18:30:00",
+   "tags": [
+    "오프라인(서울 강남구)",
+    "무료",
+    "세미나",
+    "AI"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울 강남구)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-24T13:10:01.012860"
+  },
+  {
+   "id": "devevent-c1ff35ab",
+   "category": "event",
+   "title": "AWSKRUG 자격증 #Cert 소모임 - AI Business Strategist 취득 스터디 (12월 10일)",
+   "source": "dev-event",
+   "url": "https://www.meetup.com/awskrug/events/317578872/",
+   "organizer": "AWSKRUG",
+   "apply_start": null,
+   "deadline": null,
+   "event_start": "2026-12-10T19:00:00",
+   "event_end": "2026-12-10T21:00:00",
+   "tags": [
+    "오프라인(서울 강남구)",
+    "무료",
+    "모임",
+    "클라우드",
+    "AI"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울 강남구)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-27T12:33:15.685652"
+  },
+  {
+   "id": "devevent-fe5deebb",
+   "category": "event",
+   "title": "[잇츠맨 웨비나] 텔레메트리 기반 수집부터 AI 연계까지, 실제 구축 사례로 보는 인프라 장애 대응 전략",
+   "source": "dev-event",
+   "url": "https://onoffmix.com/event/353826",
+   "organizer": "잇츠맨 · 바이텍씨스템",
+   "apply_start": "2026-11-23",
+   "deadline": "2026-12-10T14:00:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "온라인",
+    "무료",
+    "세미나",
+    "기술일반"
+   ],
+   "eligibility": "",
+   "location": "온라인",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-24T13:10:01.012860"
+  },
+  {
+   "id": "devevent-bc0307a1",
+   "category": "event",
+   "title": "2026 정보접근성기술 컨퍼런스 (2026 IAT Conference)",
+   "source": "dev-event",
+   "url": "https://onoffmix.com/event/351274",
+   "organizer": "(사)한국시각장애인연합회 · 한국장애인소비자평가원",
+   "apply_start": "2026-11-23",
+   "deadline": "2026-12-10T23:30:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "오프라인(서울 마포구)",
+    "무료",
+    "세미나",
+    "기술일반"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울 마포구)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-24T13:10:01.012860"
@@ -1161,120 +701,14 @@
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 72,
+   "score": 0,
    "score_reasons": [
-    "제목에 'AI' +40",
-    "공모전 +14",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
+    "제외: 마감 임박·지남"
    ],
-   "status": "recommended",
+   "status": "hidden",
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-27T12:33:15.685652"
-  },
-  {
-   "id": "devevent-c1ff35ab",
-   "category": "event",
-   "title": "AWSKRUG 자격증 #Cert 소모임 - AI Business Strategist 취득 스터디 (12월 10일)",
-   "source": "dev-event",
-   "url": "https://www.meetup.com/awskrug/events/317578872/",
-   "organizer": "AWSKRUG",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": "2026-12-10T19:00:00",
-   "event_end": "2026-12-10T21:00:00",
-   "tags": [
-    "오프라인(서울 강남구)",
-    "무료",
-    "모임",
-    "클라우드",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울 강남구)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 69,
-   "score_reasons": [
-    "제목에 'AI' +40",
-    "세미나·모임 +6",
-    "협회·커뮤니티 주최 +8",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-27T12:33:15.685652"
-  },
-  {
-   "id": "devevent-7657d477",
-   "category": "event",
-   "title": "AX Failure Con — 기업 AI 전환의 실패와 교훈",
-   "source": "dev-event",
-   "url": "https://day1ax.com/ax-failure-con/",
-   "organizer": "DAY1 AX (데이원컴퍼니)",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": "2026-12-10T16:00:00",
-   "event_end": "2026-12-10T18:30:00",
-   "tags": [
-    "오프라인(서울 강남구)",
-    "무료",
-    "세미나",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울 강남구)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 64,
-   "score_reasons": [
-    "제목에 'AI' +40",
-    "세미나·모임 +6",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-24T13:10:01.012860"
-  },
-  {
-   "id": "devevent-fe5deebb",
-   "category": "event",
-   "title": "[잇츠맨 웨비나] 텔레메트리 기반 수집부터 AI 연계까지, 실제 구축 사례로 보는 인프라 장애 대응 전략",
-   "source": "dev-event",
-   "url": "https://onoffmix.com/event/353826",
-   "organizer": "잇츠맨 · 바이텍씨스템",
-   "apply_start": "2026-11-23",
-   "deadline": "2026-12-10T14:00:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "온라인",
-    "무료",
-    "세미나",
-    "기술일반"
-   ],
-   "eligibility": "",
-   "location": "온라인",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 64,
-   "score_reasons": [
-    "제목에 'AI' +40",
-    "세미나·모임 +6",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-24T13:10:01.012860"
   },
   {
    "id": "devevent-7e1de8d7",
@@ -1298,14 +732,11 @@
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 57,
+   "score": 0,
    "score_reasons": [
-    "태그·주최에 'AI' +25",
-    "공모전 +14",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
+    "제외: 마감 임박·지남"
    ],
-   "status": "maybe",
+   "status": "hidden",
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-03T01:38:15.568345"
@@ -1331,76 +762,37 @@
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 55,
+   "score": 0,
    "score_reasons": [
-    "AI·데이터 직무 +25",
-    "근무 기간 미상 +10",
-    "기타 주최 +5",
-    "재학생 지원 가능(체험형) +15"
+    "제외: 마감 임박·지남"
    ],
-   "status": "maybe",
+   "status": "hidden",
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-08T16:01:08.872555"
   },
   {
-   "id": "linkareer-fd273b32",
-   "category": "internship",
-   "title": "신세계인터내셔날 패션 마케팅 인턴 모집공고",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369154",
-   "organizer": "(주)삼구아이앤씨",
+   "id": "wevity-f5f021ea",
+   "category": "contest",
+   "title": "2027 농촌창업 경진대회",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112472",
+   "organizer": "농림축산식품부",
    "apply_start": null,
    "deadline": "2026-12-10T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
-    "체험형 인턴"
+    "취업/창업"
    ],
    "eligibility": "",
-   "location": "오프라인(서울)",
+   "location": "",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 40,
+   "score": 0,
    "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-04T19:34:49.812026"
-  },
-  {
-   "id": "devevent-bc0307a1",
-   "category": "event",
-   "title": "2026 정보접근성기술 컨퍼런스 (2026 IAT Conference)",
-   "source": "dev-event",
-   "url": "https://onoffmix.com/event/351274",
-   "organizer": "(사)한국시각장애인연합회 · 한국장애인소비자평가원",
-   "apply_start": "2026-11-23",
-   "deadline": "2026-12-10T23:30:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "오프라인(서울 마포구)",
-    "무료",
-    "세미나",
-    "기술일반"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울 마포구)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 24,
-   "score_reasons": [
-    "세미나·모임 +6",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
+    "제외: 마감 임박·지남"
    ],
    "status": "hidden",
    "warnings": [],
@@ -1805,35 +1197,38 @@
    "first_seen": "2026-11-29T10:55:18.272983"
   },
   {
-   "id": "yonsei-notice-ccad6a4f",
+   "id": "devevent-509cfad3",
    "category": "event",
-   "title": "제26회 윤동주 시문학상",
-   "source": "yonsei-notice",
-   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944542/artclView.do",
-   "organizer": "윤동주기념사업회",
+   "title": "AI로 만든 내 서비스, 운영은 어떻게 해야할까?",
+   "source": "dev-event",
+   "url": "https://monithub.io/news/server-monitoring-webinar-2026-12-12",
+   "organizer": "Monithub(모닛허브)",
    "apply_start": null,
-   "deadline": "2026-12-11T23:59:00",
-   "event_start": null,
-   "event_end": null,
+   "deadline": null,
+   "event_start": "2026-12-12T14:00:00",
+   "event_end": "2026-12-12T15:30:00",
    "tags": [
-    "연세대 공지",
-    "날짜:본문"
+    "온라인",
+    "무료",
+    "세미나",
+    "기술일반"
    ],
    "eligibility": "",
-   "location": "",
+   "location": "온라인",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 24,
+   "score": 64,
    "score_reasons": [
+    "제목에 'AI' +40",
     "세미나·모임 +6",
     "기타 주최 +3",
     "시험기간과 안 겹침 +15"
    ],
-   "status": "hidden",
+   "status": "maybe",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
+   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "devevent-925741a2",
@@ -2070,38 +1465,6 @@
    "first_seen": "2026-11-21T23:49:32.186546"
   },
   {
-   "id": "linkareer-d05ce692",
-   "category": "internship",
-   "title": "[플리토] 데이터 사업 프로젝트 매니저(PM) 인턴 채용",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369243",
-   "organizer": "플리토",
-   "apply_start": null,
-   "deadline": "2026-12-13T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "IT기획/PM/PO",
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 70,
-   "score_reasons": [
-    "PM·서비스 기획 직무 +40",
-    "근무 기간 미상 +10",
-    "기타 주최 +5",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "recommended",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-05T11:49:09.628018"
-  },
-  {
    "id": "devevent-fc4b798f",
    "category": "event",
    "title": "아이펠 AI 리서처 20기 (AI 논문 연구 심화 부트캠프)",
@@ -2198,6 +1561,40 @@
    "first_seen": "2026-12-08T16:01:08.872555"
   },
   {
+   "id": "devevent-636f891f",
+   "category": "event",
+   "title": "Beaver Dam Community Day : Season Finale",
+   "source": "dev-event",
+   "url": "https://event-us.kr/beaverdam/event/141294",
+   "organizer": "Beaver Dam",
+   "apply_start": "2026-11-30",
+   "deadline": "2026-12-13T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "오프라인(서울 강남구)",
+    "무료",
+    "모임",
+    "클라우드"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울 강남구)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 34,
+   "score_reasons": [
+    "주변 키워드 '클라우드' +10",
+    "세미나·모임 +6",
+    "기타 주최 +3",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
    "id": "wevity-8920df48",
    "category": "contest",
    "title": "한국세라믹기술원 대국민 안전제안 공모전",
@@ -2228,65 +1625,37 @@
    "first_seen": "2026-11-21T23:49:32.186546"
   },
   {
-   "id": "linkareer-420a06bb",
-   "category": "internship",
-   "title": "[우리자산신탁] 채용연계형 인턴 모집",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369371",
-   "organizer": "우리자산신탁",
-   "apply_start": null,
-   "deadline": "2026-12-13T23:00:00",
+   "id": "devevent-8230dc32",
+   "category": "event",
+   "title": "🌊 After Tech Club: vol 3. 꿈꾸는 메이커가 되었나요?",
+   "source": "dev-event",
+   "url": "https://ticketa.co/event/78okq2o8",
+   "organizer": "After Tech Club",
+   "apply_start": "2026-12-07",
+   "deadline": "2026-12-13T12:00:00",
    "event_start": null,
    "event_end": null,
    "tags": [
-    "채용연계형 인턴"
+    "오프라인(서울 강남구)",
+    "유료",
+    "모임",
+    "기술일반"
    ],
    "eligibility": "",
-   "location": "오프라인(서울)",
+   "location": "오프라인(서울 강남구)",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 25,
+   "score": 24,
    "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
+    "세미나·모임 +6",
+    "기타 주최 +3",
+    "시험기간과 안 겹침 +15"
    ],
    "status": "hidden",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-12-07T11:21:08.489189"
-  },
-  {
-   "id": "linkareer-22be9850",
-   "category": "internship",
-   "title": "[슈피겐코리아] 글로벌 퍼포먼스 마케팅 (채용연계형 인턴)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369253",
-   "organizer": "슈피겐코리아",
-   "apply_start": null,
-   "deadline": "2026-12-13T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "디지털/퍼포먼스마케팅",
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 25,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-05T11:49:09.628018"
+   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "devevent-90d4ecfa",
@@ -2318,6 +1687,35 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-07T11:21:08.489189"
+  },
+  {
+   "id": "linkareer-92f99b61",
+   "category": "internship",
+   "title": "[코오롱생명과학] 충주공장 의약생산(API) 직무 채용",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/370162",
+   "organizer": "코오롱생명과학",
+   "apply_start": null,
+   "deadline": "2026-12-13T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "생산/공정관리",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(충북), 오프라인(충청)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 허용 지역 아님"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "wevity-2c95a3d8",
@@ -2419,6 +1817,40 @@
    "first_seen": "2026-12-03T01:38:15.568345"
   },
   {
+   "id": "devevent-56a6a3a0",
+   "category": "event",
+   "title": "「The 우아한 게임 이야기 : Bridge to the Next」 — 글로벌게임허브센터 네트워킹데이",
+   "source": "dev-event",
+   "url": "https://event-us.kr/gghcs/event/141592",
+   "organizer": "한국콘텐츠진흥원 · 글로벌게임허브센터",
+   "apply_start": "2026-12-07",
+   "deadline": "2026-12-14T17:00:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "오프라인(경기 성남)",
+    "무료",
+    "세미나",
+    "AI"
+   ],
+   "eligibility": "",
+   "location": "오프라인(경기 성남)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 61,
+   "score_reasons": [
+    "태그·주최에 'AI' +25",
+    "세미나·모임 +6",
+    "대기업·공공·대학 주최 +15",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
    "id": "devevent-699b6a03",
    "category": "event",
    "title": "잇츠 스터디 5기 프로젝트 발표회",
@@ -2451,162 +1883,6 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-01T18:47:08.001595"
-  },
-  {
-   "id": "linkareer-e153f1cb",
-   "category": "internship",
-   "title": "[대학내일] 마케팅(AE)_익스피리언스플래닝6팀_인턴(체험형)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369148",
-   "organizer": "대학내일ES",
-   "apply_start": null,
-   "deadline": "2026-12-14T15:00:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울), 재택",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 55,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "대기업·공공·대학 주최 +20",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-04T19:34:49.812026"
-  },
-  {
-   "id": "linkareer-24e622cc",
-   "category": "internship",
-   "title": "[대학내일] 에디터(자사미디어)_캐릿콘텐츠팀_인턴(체험형)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369143",
-   "organizer": "대학내일ES",
-   "apply_start": null,
-   "deadline": "2026-12-14T15:00:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울), 재택",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 55,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "대기업·공공·대학 주최 +20",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-04T19:34:49.812026"
-  },
-  {
-   "id": "linkareer-4c860161",
-   "category": "internship",
-   "title": "[대학내일] STAFF(HRM)_인사팀_인턴(체험형)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369134",
-   "organizer": "대학내일ES",
-   "apply_start": null,
-   "deadline": "2026-12-14T15:00:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "인사/채용/노무",
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울), 재택",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 55,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "대기업·공공·대학 주최 +20",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-04T19:34:49.812026"
-  },
-  {
-   "id": "linkareer-d262578b",
-   "category": "internship",
-   "title": "[대학내일] 마케팅(AE)_비즈니스임팩트1팀_인턴(체험형)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369128",
-   "organizer": "대학내일ES",
-   "apply_start": null,
-   "deadline": "2026-12-14T15:00:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 55,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "대기업·공공·대학 주최 +20",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-04T19:34:49.812026"
-  },
-  {
-   "id": "linkareer-7f2db002",
-   "category": "internship",
-   "title": "[대학내일] 마케팅(AE)_비즈니스임팩트6본부_인턴(체험형)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369127",
-   "organizer": "대학내일ES",
-   "apply_start": null,
-   "deadline": "2026-12-14T15:00:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 55,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "대기업·공공·대학 주최 +20",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-04T19:34:49.812026"
   },
   {
    "id": "devevent-488a793e",
@@ -2674,6 +1950,38 @@
    "first_seen": "2026-12-08T16:01:08.872555"
   },
   {
+   "id": "linkareer-94e65b3d",
+   "category": "internship",
+   "title": "[CJ프레시웨이] 인사(채용) 체험형 인턴 모집",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/369991",
+   "organizer": "CJ프레시웨이",
+   "apply_start": null,
+   "deadline": "2026-12-14T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "인사/채용/노무",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 40,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5",
+    "재학생 지원 가능(체험형) +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
    "id": "linkareer-9a56c310",
    "category": "internship",
    "title": "[SK에코플랜트] SK머티리얼즈 HR 직무 전환형 인턴 선발",
@@ -2738,6 +2046,37 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-07T11:21:08.489189"
+  },
+  {
+   "id": "yonsei-notice-ba441eeb",
+   "category": "event",
+   "title": "2026학년도 동계방학 연세대학교 메이커스페이스 근로학생(진행요원) 모집",
+   "source": "yonsei-notice",
+   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944832/artclView.do",
+   "organizer": "앵커사업단 앵",
+   "apply_start": null,
+   "deadline": "2026-12-14T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "연세대 공지",
+    "날짜:본문"
+   ],
+   "eligibility": "재학생",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 24,
+   "score_reasons": [
+    "세미나·모임 +6",
+    "기타 주최 +3",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "wevity-3ea8240c",
@@ -2881,37 +2220,6 @@
    "first_seen": "2026-12-07T11:21:08.489189"
   },
   {
-   "id": "linkareer-33504149",
-   "category": "internship",
-   "title": "[크림(KREAM)] 콘텐츠 디자인 체험형 인턴",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369197",
-   "organizer": "크림(KREAM)",
-   "apply_start": null,
-   "deadline": "2026-12-15T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(경기)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 40,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-04T19:34:49.812026"
-  },
-  {
    "id": "devevent-178be9ef",
    "category": "event",
    "title": "MUG Seoul DEC 2026 - MongoDB 2026 Highlights",
@@ -2977,6 +2285,37 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-04T19:34:49.812026"
+  },
+  {
+   "id": "linkareer-584eba3c",
+   "category": "internship",
+   "title": "[포컴퍼니] 채용 코디네이터(Recruiting Cordinator) 채용 연계형 인턴",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/370111",
+   "organizer": "포컴퍼니",
+   "apply_start": null,
+   "deadline": "2026-12-15T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "인사/채용/노무",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 25,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "linkareer-b801e130",
@@ -3212,38 +2551,6 @@
    "first_seen": "2026-12-08T16:01:08.872555"
   },
   {
-   "id": "linkareer-851ebb55",
-   "category": "internship",
-   "title": "[SM엔터테인먼트] 디지털 크리에이티브 인턴십 모집",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369257",
-   "organizer": "SM엔터테인먼트",
-   "apply_start": null,
-   "deadline": "2026-12-16T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "그래픽/시각디자인",
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 40,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-05T11:49:09.628018"
-  },
-  {
    "id": "linkareer-097c2127",
    "category": "internship",
    "title": "[크라운제과] 채용연계형(인턴) 설비팀 사원모집",
@@ -3271,6 +2578,38 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-08T16:01:08.872555"
+  },
+  {
+   "id": "linkareer-f3076b52",
+   "category": "internship",
+   "title": "[DB증권] 2026년 업무직 신입 채용연계형 인턴사원 모집",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/370004",
+   "organizer": "DB증권",
+   "apply_start": null,
+   "deadline": "2026-12-17T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "사무/문서관리",
+    "영업관리/기획",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 25,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "linkareer-1319e3ce",
@@ -3374,61 +2713,40 @@
    "first_seen": "2026-11-24T13:10:01.012860"
   },
   {
-   "id": "dorm-49c48fe4",
-   "category": "dorm",
-   "title": "2026학년도 2학기 퇴사_짐보관 안내 — 2. 보관 기간 : 2026. 12. 17.( 목 ) ~ 12. 26.(",
-   "source": "dorm",
-   "url": "https://dorm.yonsei.ac.kr/board/?id=notice&mode=V&idx=9189",
-   "organizer": "생활관 · 공통",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": "2026-12-17T00:00:00",
-   "event_end": "2026-12-26T23:59:00",
-   "tags": [
-    "공통"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [],
-   "status": "always",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-08T16:01:08.872555"
-  },
-  {
-   "id": "linkareer-fdaa866f",
-   "category": "internship",
-   "title": "Product Designer (인턴) - 중고차",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369227",
-   "organizer": "주식회사 당근마켓",
-   "apply_start": null,
+   "id": "devevent-63f557c4",
+   "category": "event",
+   "title": "[AI허브 안심존] Hands-On 데이터분석 : 미개방 데이터 체험",
+   "source": "dev-event",
+   "url": "https://onoffmix.com/event/354817",
+   "organizer": "과학기술정보통신부 · 한국지능정보사회진흥원(NIA) AI허브 안심존",
+   "apply_start": "2026-12-07",
    "deadline": "2026-12-18T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
-    "체험형 인턴"
+    "오프라인(경기 성남)",
+    "무료",
+    "세미나",
+    "AI"
    ],
    "eligibility": "",
-   "location": "오프라인(서울)",
+   "location": "오프라인(경기 성남)",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 70,
+   "score": 61,
    "score_reasons": [
-    "PM·서비스 기획 직무 +40",
-    "근무 기간 미상 +10",
-    "기타 주최 +5",
-    "재학생 지원 가능(체험형) +15"
+    "제목에 'AI' +40",
+    "세미나·모임 +6",
+    "대기업·공공·대학 주최 +15",
+    "학기말 시험과 겹침 +0"
    ],
-   "status": "recommended",
-   "warnings": [],
+   "status": "maybe",
+   "warnings": [
+    "학기말 시험 기간과 겹침"
+   ],
    "ask": false,
-   "first_seen": "2026-12-04T19:34:49.812026"
+   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "wevity-e1e9d28b",
@@ -3498,34 +2816,6 @@
    "first_seen": "2026-11-27T12:33:15.685652"
   },
   {
-   "id": "linkareer-0ada4379",
-   "category": "internship",
-   "title": "[대외경제정책연구원] KIEP 청년인턴(학술정보팀) 채용 공고",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369173",
-   "organizer": "대외경제정책연구원",
-   "apply_start": null,
-   "deadline": "2026-12-18T13:00:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(세종), 오프라인(세종특별자치시)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 허용 지역 아님"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-04T19:34:49.812026"
-  },
-  {
    "id": "devevent-73a890f2",
    "category": "contest",
    "title": "생성형 AI 레드팀 챌린지 (2026 인공지능 안전주간)",
@@ -3560,6 +2850,78 @@
    ],
    "ask": false,
    "first_seen": "2026-12-07T11:21:08.489189"
+  },
+  {
+   "id": "devevent-c3a30d13",
+   "category": "contest",
+   "title": "Children in STEM · Online Hackathon",
+   "source": "dev-event",
+   "url": "https://www.craftora.tech/hackathons/children-in-stem/",
+   "organizer": "Teen Build (Craftora)",
+   "apply_start": "2026-12-05",
+   "deadline": "2026-12-19T09:30:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "온라인",
+    "무료",
+    "대회",
+    "기술일반"
+   ],
+   "eligibility": "",
+   "location": "온라인",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 63,
+   "score_reasons": [
+    "제목에 'Hackathon' +40",
+    "해커톤·개발 대회 +20",
+    "기타 주최 +3",
+    "학기말 시험과 겹침 +0"
+   ],
+   "status": "recommended",
+   "warnings": [
+    "학기말 시험 기간과 겹침"
+   ],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
+   "id": "devevent-a417d324",
+   "category": "event",
+   "title": "Codex Community Meetup: Seoul",
+   "source": "dev-event",
+   "url": "https://luma.com/fooao3dk",
+   "organizer": "Codex Community Korea",
+   "apply_start": null,
+   "deadline": null,
+   "event_start": "2026-12-19T12:00:00",
+   "event_end": "2026-12-19T16:00:00",
+   "tags": [
+    "오프라인(서울)",
+    "무료",
+    "모임",
+    "AI"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 34,
+   "score_reasons": [
+    "태그·주최에 'AI' +25",
+    "세미나·모임 +6",
+    "기타 주최 +3",
+    "학기말 시험과 겹침 +0"
+   ],
+   "status": "hidden",
+   "warnings": [
+    "학기말 시험 기간과 겹침"
+   ],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "devevent-3db80ea1",
@@ -3734,6 +3096,39 @@
    "first_seen": "2026-12-03T01:38:15.568345"
   },
   {
+   "id": "wevity-0735c805",
+   "category": "contest",
+   "title": "2026 호서대학교 지역문제 해결 청년창업 리빙랩 참여자 모집",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112791",
+   "organizer": "교육부, 중소벤처기업부, 충청남도, 한국연구재단, 충남앵커센터, 창업진흥원",
+   "apply_start": null,
+   "deadline": "2026-12-20T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "취업/창업"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 59,
+   "score_reasons": [
+    "제목에 '창업' +30",
+    "공모전 +14",
+    "대기업·공공·대학 주최 +15",
+    "학기말 시험과 겹침 +0"
+   ],
+   "status": "maybe",
+   "warnings": [
+    "학기말 시험 기간과 겹침"
+   ],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
    "id": "linkareer-92f797d1",
    "category": "internship",
    "title": "[카카오페이] [어시스턴트] 브랜드 마케팅 업무 지원",
@@ -3798,6 +3193,73 @@
    ],
    "ask": false,
    "first_seen": "2026-11-21T23:49:32.186546"
+  },
+  {
+   "id": "wevity-b0dc4cb0",
+   "category": "contest",
+   "title": "2026 호서대학교 충남 신성장동력산업 혁신스타트업 러닝랩 참여기업 모집",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112779",
+   "organizer": "교육부, 충청남도, 한국연구재단, 충남앵커센터",
+   "apply_start": null,
+   "deadline": "2026-12-20T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "취업/창업"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 44,
+   "score_reasons": [
+    "제목에 '스타트업' +30",
+    "공모전 +14",
+    "대기업·공공·대학 주최 +15",
+    "제목에 '충남' → 지방 행사일 수 있음 -15",
+    "학기말 시험과 겹침 +0"
+   ],
+   "status": "maybe",
+   "warnings": [
+    "학기말 시험 기간과 겹침"
+   ],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
+   "id": "linkareer-40194230",
+   "category": "internship",
+   "title": "[손해보험협회] 2027년 상반기 신입직원 채용",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/369982",
+   "organizer": "손해보험협회",
+   "apply_start": null,
+   "deadline": "2026-12-20T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "사무/문서관리",
+    "시스템/ERP개발",
+    "DevOps/클라우드/보안",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 32,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "협회·커뮤니티 주최 +12"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "linkareer-7aad7485",
@@ -3906,37 +3368,6 @@
    "first_seen": "2026-12-07T11:21:08.489189"
   },
   {
-   "id": "linkareer-02c4245b",
-   "category": "internship",
-   "title": "[하루7H근무/중식제공/남산] 신세계인터내셔날 수입브랜드3팀 면세/오퍼레이션 AMD 채용",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369373",
-   "organizer": "주식회사유니에스",
-   "apply_start": null,
-   "deadline": "2026-12-21T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "MD/상품기획",
-    "기타"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 25,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-07T11:21:08.489189"
-  },
-  {
    "id": "devevent-ec258f87",
    "category": "event",
    "title": "AWSKRUG #Busan지역 소모임 - LLM Gateway 결산 / AWS re:Invent 2026을 알면 트렌드가 보인다 (12월 21일)",
@@ -3966,6 +3397,37 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-07T11:21:08.489189"
+  },
+  {
+   "id": "linkareer-6cf7d3db",
+   "category": "internship",
+   "title": "[강원랜드] 2027년 하이원 글로벌 아카데미 체험형인턴 모집 공고",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/369978",
+   "organizer": "강원랜드",
+   "apply_start": null,
+   "deadline": "2026-12-22T09:00:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 40,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5",
+    "재학생 지원 가능(체험형) +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "linkareer-f42fd44c",
@@ -4001,6 +3463,67 @@
    "first_seen": "2026-12-08T16:01:08.872555"
   },
   {
+   "id": "linkareer-8eb03d2f",
+   "category": "internship",
+   "title": "[크몽] 2027 개발 인턴 채용(정규직 전환형)",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/370123",
+   "organizer": "크몽",
+   "apply_start": null,
+   "deadline": "2026-12-22T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "프론트엔드개발",
+    "백엔드/서버개발",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 25,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
+   "id": "linkareer-da724e76",
+   "category": "internship",
+   "title": "[한국환경연구원] 2026년 제19차 인턴직 채용공고",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/370001",
+   "organizer": "한국환경연구원",
+   "apply_start": null,
+   "deadline": "2026-12-22T10:00:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "사무/문서관리",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(세종), 오프라인(세종특별자치시)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 허용 지역 아님"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
    "id": "dorm-7de33993",
    "category": "dorm",
    "title": "2026학년도 2학기 생활관 퇴사 안내 (무악학사, 우정원, 법현학사) (2026 Fall Semester Dormitory Move-out Notice) — 퇴사 기한 : 2026. 12. 22.( 화 ) 12:00( 정오 ) 까",
@@ -4025,6 +3548,40 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-08T16:01:08.872555"
+  },
+  {
+   "id": "devevent-a631d9d9",
+   "category": "event",
+   "title": "AstraFlow 실습 워크숍: 미니 LLM 게이트웨이 만들기",
+   "source": "dev-event",
+   "url": "https://luma.com/wqsb0ggx",
+   "organizer": "AstraFlow × UCloud Global",
+   "apply_start": null,
+   "deadline": null,
+   "event_start": "2026-12-23T19:00:00",
+   "event_end": "2026-12-23T21:30:00",
+   "tags": [
+    "오프라인(서울 서초구)",
+    "무료",
+    "세미나",
+    "AI"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울 서초구)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 64,
+   "score_reasons": [
+    "제목에 'LLM' +40",
+    "세미나·모임 +6",
+    "기타 주최 +3",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "linkareer-0f7a2d19",
@@ -4092,40 +3649,66 @@
    "first_seen": "2026-12-08T16:01:08.872555"
   },
   {
-   "id": "linkareer-cefc6367",
+   "id": "linkareer-1847b029",
    "category": "internship",
-   "title": "[프롬랩스] 글로벌 인플루언서 마케팅 채용전환형 인턴",
+   "title": "[강원랜드] 2026년 2차 신입직 채용 공고",
    "source": "linkareer",
-   "url": "https://linkareer.com/activity/369216",
-   "organizer": "주식회사 더파운더즈",
+   "url": "https://linkareer.com/activity/369977",
+   "organizer": "강원랜드",
    "apply_start": null,
-   "deadline": "2026-12-23T23:59:00",
+   "deadline": "2026-12-23T16:00:00",
    "event_start": null,
    "event_end": null,
    "tags": [
-    "마케팅기획/전략",
-    "브랜드마케팅",
-    "디지털/퍼포먼스마케팅",
-    "SNS/콘텐츠마케팅",
-    "광고기획/AE",
-    "PR/홍보",
+    "재무/IR",
+    "사무/문서관리",
+    "기계/자동차/조선",
     "채용연계형 인턴"
    ],
    "eligibility": "",
-   "location": "오프라인(서울)",
+   "location": "오프라인(강원), 오프라인(강원특별자치도)",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 40,
+   "score": 0,
    "score_reasons": [
-    "AI·데이터 직무 +25",
+    "제외: 허용 지역 아님"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
+   "id": "linkareer-2c30e7fc",
+   "category": "internship",
+   "title": "[대한법률구조공단] 평택출장소 청년인턴 공개경쟁 채용",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/370131",
+   "organizer": "대한법률구조공단",
+   "apply_start": null,
+   "deadline": "2026-12-24T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(경기)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 55,
+   "score_reasons": [
+    "기타 직무 +10",
     "근무 기간 미상 +10",
-    "기타 주최 +5"
+    "대기업·공공·대학 주최 +20",
+    "재학생 지원 가능(체험형) +15"
    ],
    "status": "maybe",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-12-04T19:34:49.812026"
+   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "wevity-f7acc1fa",
@@ -4194,36 +3777,32 @@
    "first_seen": "2026-12-03T01:38:15.568345"
   },
   {
-   "id": "linkareer-b8d759cc",
+   "id": "linkareer-7e89a4db",
    "category": "internship",
-   "title": "[PTKOREA]  글로벌 브랜드 소셜 채널 운영 지원 및 검수 지원 업무(인턴)",
+   "title": "[부산/코스닥 상장사] 광고 마케터 모집 (채용연계형)",
    "source": "linkareer",
-   "url": "https://linkareer.com/activity/369409",
-   "organizer": "PTKOREA",
+   "url": "https://linkareer.com/activity/370059",
+   "organizer": "드림인사이트",
    "apply_start": null,
-   "deadline": "2026-12-27T23:55:00",
+   "deadline": "2026-12-27T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
-    "서비스기획/운영",
-    "체험형 인턴"
+    "채용연계형 인턴"
    ],
    "eligibility": "",
-   "location": "오프라인(서울)",
+   "location": "오프라인(부산)",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 55,
+   "score": 0,
    "score_reasons": [
-    "AI·데이터 직무 +25",
-    "근무 기간 미상 +10",
-    "기타 주최 +5",
-    "재학생 지원 가능(체험형) +15"
+    "제외: 허용 지역 아님"
    ],
-   "status": "maybe",
+   "status": "hidden",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-12-07T11:21:08.489189"
+   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "wevity-06514616",
@@ -4494,42 +4073,6 @@
    "first_seen": "2026-12-08T16:01:08.872555"
   },
   {
-   "id": "linkareer-3d07d660",
-   "category": "internship",
-   "title": "[베시리] 글로벌 콘텐츠 마케터 인턴 (영미권)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369212",
-   "organizer": "딥다이브",
-   "apply_start": null,
-   "deadline": "2026-12-31T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "마케팅기획/전략",
-    "브랜드마케팅",
-    "디지털/퍼포먼스마케팅",
-    "SNS/콘텐츠마케팅",
-    "PR/홍보",
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 55,
-   "score_reasons": [
-    "AI·데이터 직무 +25",
-    "근무 기간 미상 +10",
-    "기타 주최 +5",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-04T19:34:49.812026"
-  },
-  {
    "id": "linkareer-32e03077",
    "category": "internship",
    "title": "[조선일보사] 편집국 미래기획부 콘텐츠 디자인 인턴 모집",
@@ -4561,17 +4104,21 @@
    "first_seen": "2026-12-08T16:01:08.872555"
   },
   {
-   "id": "linkareer-90d61288",
+   "id": "linkareer-8154339f",
    "category": "internship",
-   "title": "[베시리] 글로벌 그로스 마케팅 인턴",
+   "title": "[조지피존슨코리아] 디자인 인턴 채용 (재학생, 졸업 예정자 가능)",
    "source": "linkareer",
-   "url": "https://linkareer.com/activity/369222",
-   "organizer": "딥다이브",
+   "url": "https://linkareer.com/activity/369865",
+   "organizer": "George P. Johnson Korea LLC.",
    "apply_start": null,
    "deadline": "2026-12-31T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
+    "브랜드마케팅",
+    "전시/컨벤션",
+    "그래픽/시각디자인",
+    "편집/출판디자인",
     "체험형 인턴"
    ],
    "eligibility": "",
@@ -4589,39 +4136,7 @@
    "status": "maybe",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-12-04T19:34:49.812026"
-  },
-  {
-   "id": "linkareer-597ffc7b",
-   "category": "internship",
-   "title": "[베시리] SCM 운영 지원 인턴",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369149",
-   "organizer": "딥다이브",
-   "apply_start": null,
-   "deadline": "2026-12-31T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "물류/SCM관리",
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 40,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-04T19:34:49.812026"
+   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "devevent-17594215",
@@ -4654,6 +4169,37 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-21T22:41:22.809219"
+  },
+  {
+   "id": "linkareer-05947689",
+   "category": "internship",
+   "title": "[미쓰이스미토모해상화재보험] IT팀 채용연계형 인턴사원 채용",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/369979",
+   "organizer": "미쓰이스미토모해상화재보험",
+   "apply_start": null,
+   "deadline": "2026-12-31T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "DevOps/클라우드/보안",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 25,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "linkareer-6752e8f9",
@@ -4717,37 +4263,6 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-08T16:01:08.872555"
-  },
-  {
-   "id": "linkareer-911d694d",
-   "category": "internship",
-   "title": "[딥다이브] [베리시] 글로벌 그로스 마케팅 인턴",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369231",
-   "organizer": "딥다이브",
-   "apply_start": null,
-   "deadline": "2026-12-31T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "디지털/퍼포먼스마케팅",
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 25,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-05T11:49:09.628018"
   },
   {
    "id": "wevity-82cf74ef",
@@ -5004,6 +4519,37 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-08T16:01:08.872555"
+  },
+  {
+   "id": "linkareer-60f5db7d",
+   "category": "internship",
+   "title": "[케이시크릿] 피플팀 채용 담당자 (정규직 전환형 인턴)",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/369988",
+   "organizer": "케이시크릿",
+   "apply_start": null,
+   "deadline": "2027-01-07T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "인사/채용/노무",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 25,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "yonsei-notice-887695b6",
@@ -5475,258 +5021,33 @@
    "first_seen": "2026-12-01T18:47:08.001595"
   },
   {
-   "id": "linkareer-11f96223",
+   "id": "linkareer-3bff38f1",
    "category": "internship",
-   "title": "[크레디아그리콜CIB] (SECURITIES) Global Markets Division, Financial Institution Sales, Trainee 채용",
+   "title": "[지디케이화장품] 품질보증팀 - 인턴 채용",
    "source": "linkareer",
-   "url": "https://linkareer.com/activity/369175",
-   "organizer": "크레디아그리콜코퍼레이트앤인베스트먼트뱅크서울지점",
+   "url": "https://linkareer.com/activity/370054",
+   "organizer": "지디케이화장품",
    "apply_start": null,
-   "deadline": "2027-03-02T23:59:00",
+   "deadline": "2027-03-01T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
+    "품질관리(QC/QA)",
     "체험형 인턴"
    ],
    "eligibility": "",
-   "location": "오프라인(서울)",
+   "location": "오프라인(인천)",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 40,
+   "score": 0,
    "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-04T19:34:49.812026"
-  },
-  {
-   "id": "linkareer-67140817",
-   "category": "internship",
-   "title": "[엔닷라이트] [인턴] AI Researcher (Physical AI)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369245",
-   "organizer": "엔닷라이트",
-   "apply_start": null,
-   "deadline": "2027-03-03T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기계설계/CAD",
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(경기)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 40,
-   "score_reasons": [
-    "AI·데이터 직무 +25",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-05T11:49:09.628018"
-  },
-  {
-   "id": "linkareer-38e77ab5",
-   "category": "internship",
-   "title": "[엔닷라이트] [인턴] 마케팅 (전환형/6개월)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369247",
-   "organizer": "엔닷라이트",
-   "apply_start": null,
-   "deadline": "2027-03-03T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "SNS/콘텐츠마케팅",
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(경기)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 25,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
+    "제외: 허용 지역 아님"
    ],
    "status": "hidden",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-12-05T11:49:09.628018"
-  },
-  {
-   "id": "linkareer-4dfae62a",
-   "category": "internship",
-   "title": "[크런틴] MD 인턴 채용",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369232",
-   "organizer": "(주)유어유니콘",
-   "apply_start": null,
-   "deadline": "2027-03-04T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "사무/문서관리",
-    "마케팅기획/전략",
-    "고객상담/CS",
-    "MD/상품기획",
-    "채용연계형 인턴",
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 55,
-   "score_reasons": [
-    "AI·데이터 직무 +25",
-    "근무 기간 미상 +10",
-    "기타 주최 +5",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-05T11:49:09.628018"
-  },
-  {
-   "id": "linkareer-e7e7e3c0",
-   "category": "internship",
-   "title": "플랜핏 Product Owner 인턴 채용",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369225",
-   "organizer": "주식회사 플랜핏",
-   "apply_start": null,
-   "deadline": "2027-03-04T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "서비스기획/운영",
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 55,
-   "score_reasons": [
-    "PM·서비스 기획 직무 +40",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-04T19:34:49.812026"
-  },
-  {
-   "id": "linkareer-5cd569b9",
-   "category": "internship",
-   "title": "플랜핏 Product Engineer 인턴 채용",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369223",
-   "organizer": "주식회사 플랜핏",
-   "apply_start": null,
-   "deadline": "2027-03-04T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "백엔드/서버개발",
-    "iOS/Android앱개발",
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 40,
-   "score_reasons": [
-    "AI·데이터 직무 +25",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-04T19:34:49.812026"
-  },
-  {
-   "id": "linkareer-fee6db49",
-   "category": "internship",
-   "title": "[에이비티아시아] [파파레서피/잉가] 중남미 숏폼 인턴 (스페인어·포르투갈어 / 정규직 전환형)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369238",
-   "organizer": "에이비티아시아",
-   "apply_start": null,
-   "deadline": "2027-03-04T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "SNS/콘텐츠마케팅",
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 25,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-05T11:49:09.628018"
-  },
-  {
-   "id": "linkareer-4d68ff5e",
-   "category": "internship",
-   "title": "플랜핏 Content Marketer 인턴 채용",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369226",
-   "organizer": "주식회사 플랜핏",
-   "apply_start": null,
-   "deadline": "2027-03-04T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "SNS/콘텐츠마케팅",
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 25,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-04T19:34:49.812026"
+   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "linkareer-e057d29f",
@@ -6217,38 +5538,6 @@
    "first_seen": "2026-12-08T16:01:08.872555"
   },
   {
-   "id": "linkareer-e881a9d3",
-   "category": "internship",
-   "title": "그래픽 디자인 인턴",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369385",
-   "organizer": "주식회사 블루엘리펀트",
-   "apply_start": null,
-   "deadline": "2027-03-07T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "그래픽/시각디자인",
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 40,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-08T16:01:08.872555"
-  },
-  {
    "id": "linkareer-a8b90b29",
    "category": "internship",
    "title": "[전략기획실] AI 비즈니스 전략 인턴 (채용 연계형)",
@@ -6340,36 +5629,6 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-08T16:01:08.872555"
-  },
-  {
-   "id": "linkareer-fa7028f4",
-   "category": "internship",
-   "title": "[무신사스탠다드] 오프라인 리테일 마케팅 어시스턴트 (아르바이트)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/369402",
-   "organizer": "주식회사 무신사",
-   "apply_start": null,
-   "deadline": "2027-03-07T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기타"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 25,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-07T11:21:08.489189"
   },
   {
    "id": "linkareer-ccf2c6d5",
@@ -6581,35 +5840,37 @@
    "first_seen": "2026-12-07T11:21:08.489189"
   },
   {
-   "id": "linkareer-ce5007c0",
+   "id": "linkareer-e4ba2b11",
    "category": "internship",
-   "title": "[미국] 글로벌 시장에 자동차·모터사이클 애프터마켓 부품을 공급하는 전문 제조기업 Accounting(회계) 채용",
+   "title": "[Assistant] T주차시너지파트 업무 보조",
    "source": "linkareer",
-   "url": "https://linkareer.com/activity/369398",
-   "organizer": "DNA SPECIALTY, Inc.",
+   "url": "https://linkareer.com/activity/369949",
+   "organizer": "카카오모빌리티",
    "apply_start": null,
-   "deadline": "2027-03-07T23:59:00",
+   "deadline": "2027-03-08T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
-    "재무/회계/세무",
-    "기타",
-    "채용연계형 인턴",
+    "서비스기획/운영",
     "체험형 인턴"
    ],
    "eligibility": "",
-   "location": "오프라인(해외)",
+   "location": "오프라인(경기)",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 0,
+   "score": 70,
    "score_reasons": [
-    "제외: 허용 지역 아님"
+    "AI·데이터 직무 +25",
+    "근무 기간 미상 +10",
+    "대기업·공공·대학 주최 +20",
+    "재학생 지원 가능(체험형) +15",
+    "제목에 PM·기획 직무 없음 → 검토"
    ],
-   "status": "hidden",
+   "status": "maybe",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-12-07T11:21:08.489189"
+   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "linkareer-7992846e",
@@ -6643,6 +5904,109 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-08T16:01:08.872555"
+  },
+  {
+   "id": "linkareer-ce08b6d2",
+   "category": "internship",
+   "title": "[카카오스타일] [인턴] 정산 운영 매니저",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/369985",
+   "organizer": "카카오스타일",
+   "apply_start": null,
+   "deadline": "2027-03-08T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "재무/IR",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(경기)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 55,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "대기업·공공·대학 주최 +20",
+    "재학생 지원 가능(체험형) +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
+   "id": "linkareer-d4d7d47f",
+   "category": "internship",
+   "title": "[ANUA] 글로벌 인플루언서 마케팅 단기 인턴 (아랍어 가능자 우대)",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/369967",
+   "organizer": "주식회사 더파운더즈",
+   "apply_start": null,
+   "deadline": "2027-03-08T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "마케팅기획/전략",
+    "브랜드마케팅",
+    "디지털/퍼포먼스마케팅",
+    "SNS/콘텐츠마케팅",
+    "광고기획/AE",
+    "시장조사/리서치",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 55,
+   "score_reasons": [
+    "AI·데이터 직무 +25",
+    "근무 기간 미상 +10",
+    "기타 주최 +5",
+    "재학생 지원 가능(체험형) +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
+   "id": "linkareer-1b278ef0",
+   "category": "internship",
+   "title": "[Kearney Korea] RA(인턴) 모집 공고 (리서치 및 컨설팅 보조)",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/369924",
+   "organizer": "에이티커니코리아",
+   "apply_start": null,
+   "deadline": "2027-03-08T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "경영분석/컨설팅",
+    "무역영업/해외영업",
+    "무역사무/수출입/통관",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 55,
+   "score_reasons": [
+    "AI·데이터 직무 +25",
+    "근무 기간 미상 +10",
+    "기타 주최 +5",
+    "재학생 지원 가능(체험형) +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "linkareer-cd569589",
@@ -6680,6 +6044,105 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-08T16:01:08.872555"
+  },
+  {
+   "id": "linkareer-efa4cb43",
+   "category": "internship",
+   "title": "[삼일회계법인] [삼일피더블유씨엑셀러레이션센터] 삼일회계법인 자회사 회계·세무·급여·자금 BPO 지원 인턴 채용 (3개월)",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/369992",
+   "organizer": "삼일회계법인",
+   "apply_start": null,
+   "deadline": "2027-03-08T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "재무/회계/세무",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 40,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5",
+    "재학생 지원 가능(체험형) +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
+   "id": "linkareer-7aff4780",
+   "category": "internship",
+   "title": "[forma di kor] 글로벌 B2B 세일즈 / 사업개발 매니저 인턴 채용",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/369935",
+   "organizer": "Forma di Kor",
+   "apply_start": null,
+   "deadline": "2027-03-08T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "마케팅기획/전략",
+    "디지털/퍼포먼스마케팅",
+    "B2B영업",
+    "해외영업",
+    "무역영업/해외영업",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 40,
+   "score_reasons": [
+    "AI·데이터 직무 +25",
+    "근무 기간 미상 +10",
+    "기타 주최 +5"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
+   "id": "linkareer-92591c36",
+   "category": "internship",
+   "title": "[Kearney Korea] RA(인턴) 모집 공고 (중국어 fluent)",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/369931",
+   "organizer": "에이티커니코리아",
+   "apply_start": null,
+   "deadline": "2027-03-08T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "경영기획/전략",
+    "경영분석/컨설팅",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 40,
+   "score_reasons": [
+    "AI·데이터 직무 +25",
+    "근무 기간 미상 +10",
+    "기타 주최 +5"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "linkareer-80cf94d1",
@@ -6915,6 +6378,36 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-08T16:01:08.872555"
+  },
+  {
+   "id": "linkareer-dcf35c13",
+   "category": "internship",
+   "title": "[구다이글로벌] [인턴] 글로벌 경영관리",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/370062",
+   "organizer": "구다이글로벌",
+   "apply_start": null,
+   "deadline": "2027-03-08T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 25,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "linkareer-b527862f",
@@ -7153,6 +6646,314 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-08T16:01:08.872555"
+  },
+  {
+   "id": "linkareer-11a5b0f6",
+   "category": "internship",
+   "title": "[엔세이피아] AI 서비스 기획 인턴",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/370138",
+   "organizer": "엔세이피아",
+   "apply_start": null,
+   "deadline": "2027-03-09T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "서비스기획/운영",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 55,
+   "score_reasons": [
+    "PM·서비스 기획 직무 +40",
+    "근무 기간 미상 +10",
+    "기타 주최 +5"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
+   "id": "linkareer-036dbdc8",
+   "category": "internship",
+   "title": "[크레이버코퍼레이션] [SKIN1004] 커머스 디자이너 (체험형 인턴)",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/370121",
+   "organizer": "크레이버코퍼레이션",
+   "apply_start": null,
+   "deadline": "2027-03-09T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 40,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5",
+    "재학생 지원 가능(체험형) +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
+   "id": "linkareer-8272f5ba",
+   "category": "internship",
+   "title": "[케이스티파이] Marketing Intern",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/370116",
+   "organizer": "케이스티파이",
+   "apply_start": null,
+   "deadline": "2027-03-09T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 40,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5",
+    "재학생 지원 가능(체험형) +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
+   "id": "linkareer-a2a1973f",
+   "category": "internship",
+   "title": "상품 콘텐츠 운영 인턴",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/370095",
+   "organizer": "라포랩스",
+   "apply_start": null,
+   "deadline": "2027-03-09T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 40,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5",
+    "재학생 지원 가능(체험형) +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
+   "id": "linkareer-884a6d10",
+   "category": "internship",
+   "title": "신세계인터내셔날 ILAIL(일라일) 디자인실 업무보조 채용",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/370087",
+   "organizer": "(주)삼구아이앤씨",
+   "apply_start": null,
+   "deadline": "2027-03-09T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 40,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5",
+    "재학생 지원 가능(체험형) +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
+   "id": "linkareer-bc893e05",
+   "category": "internship",
+   "title": "[더퓨어랩] 닥터엘시아 인도네시아 인플루언서 마케팅 인턴(전환형)",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/370158",
+   "organizer": "주식회사 더퓨어랩",
+   "apply_start": null,
+   "deadline": "2027-03-09T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 25,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
+   "id": "linkareer-49e6186b",
+   "category": "internship",
+   "title": "[구다이글로벌] 글로벌 경영관리 인턴",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/370132",
+   "organizer": "구다이글로벌",
+   "apply_start": null,
+   "deadline": "2027-03-09T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 25,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
+   "id": "linkareer-0f090184",
+   "category": "internship",
+   "title": "[채널코퍼레이션] AX Consultant 전환형 인턴 채용",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/370104",
+   "organizer": "채널코퍼레이션",
+   "apply_start": null,
+   "deadline": "2027-03-09T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "고객상담/CS",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 25,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
+   "id": "linkareer-dab77d76",
+   "category": "internship",
+   "title": "[에이블리] 패션 MD 인턴 (셀러 발굴·운영)",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/370088",
+   "organizer": "(주)에이블리코퍼레이션",
+   "apply_start": null,
+   "deadline": "2027-03-09T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "MD/상품기획",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 25,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
+   "id": "linkareer-053242f8",
+   "category": "internship",
+   "title": "[미국] 여성 의류 제조/도매/이커머스 회사 그래픽 디자인팀 모집",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/370112",
+   "organizer": "Rae Mode (Flipped Apparel, Inc.)",
+   "apply_start": null,
+   "deadline": "2027-03-09T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "그래픽/시각디자인",
+    "기타",
+    "채용연계형 인턴",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(해외)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 허용 지역 아님"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "devevent-a0067cbe",
