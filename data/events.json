@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T19:48+09:00",
+ "generated_at": "2026-12-12T19:54+09:00",
  "repo": "jaebin06/yonsei-calendar",
  "health": {
   "dev-event": {
@@ -8,20 +8,19 @@
   },
   "wevity": {
    "ok": true,
-   "count": 37
+   "count": 35
   },
   "yonsei-notice": {
    "ok": true,
-   "count": 19
+   "count": 18
   },
   "linkareer": {
    "ok": true,
    "count": 104
   },
   "dorm": {
-   "ok": false,
-   "count": 0,
-   "error": "ConnectError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
+   "ok": true,
+   "count": 1
   }
  },
  "events": [
@@ -618,19 +617,52 @@
    "first_seen": "2026-11-27T12:33:15.685652"
   },
   {
-   "id": "linkareer-6ba39032",
-   "category": "internship",
-   "title": "[코리아에셋투자증권] 내부회계관리팀 인턴사원 모집",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/370575",
-   "organizer": "코리아에셋투자증권",
+   "id": "devevent-509cfad3",
+   "category": "event",
+   "title": "AI로 만든 내 서비스, 운영은 어떻게 해야할까?",
+   "source": "dev-event",
+   "url": "https://monithub.io/news/server-monitoring-webinar-2026-12-12",
+   "organizer": "Monithub(모닛허브)",
    "apply_start": null,
-   "deadline": "2026-12-11T23:55:00",
-   "event_start": null,
-   "event_end": null,
+   "deadline": null,
+   "event_start": "2026-12-12T14:00:00",
+   "event_end": "2026-12-12T15:30:00",
    "tags": [
-    "재무/회계/세무",
-    "체험형 인턴"
+    "온라인",
+    "무료",
+    "세미나",
+    "기술일반"
+   ],
+   "eligibility": "",
+   "location": "온라인",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
+   "id": "devevent-925741a2",
+   "category": "event",
+   "title": "Vibe Coders Jam Session: feat. Base44",
+   "source": "dev-event",
+   "url": "https://luma.com/Base44seoul1211",
+   "organizer": "AI Builders · Base44 · Global Startup Center",
+   "apply_start": null,
+   "deadline": null,
+   "event_start": "2026-12-12T14:00:00",
+   "event_end": "2026-12-12T17:00:00",
+   "tags": [
+    "오프라인(서울)",
+    "무료",
+    "모임",
+    "AI"
    ],
    "eligibility": "",
    "location": "오프라인(서울)",
@@ -644,24 +676,27 @@
    "status": "hidden",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-12-11T19:48:45.548640"
+   "first_seen": "2026-11-21T22:41:22.809219"
   },
   {
-   "id": "wevity-b609e53c",
-   "category": "contest",
-   "title": "2026년 서울교육 AI 활용 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112438",
-   "organizer": "서울특별시동부교육지원청",
-   "apply_start": null,
-   "deadline": "2026-12-11T23:59:00",
+   "id": "devevent-e0ca866f",
+   "category": "event",
+   "title": "DEVFEST INCHEON 2026",
+   "source": "dev-event",
+   "url": "https://ticketa.co/event/8dedugs6",
+   "organizer": "GDG Incheon",
+   "apply_start": "2026-10-09",
+   "deadline": "2026-12-12T02:10:00",
    "event_start": null,
    "event_end": null,
    "tags": [
-    "웹/모바일/IT"
+    "오프라인(인천)",
+    "유료",
+    "세미나",
+    "AI"
    ],
    "eligibility": "",
-   "location": "",
+   "location": "오프라인(인천)",
    "prize": "",
    "work_start": null,
    "work_end": null,
@@ -672,24 +707,27 @@
    "status": "hidden",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
+   "first_seen": "2026-11-21T22:41:22.809219"
   },
   {
-   "id": "wevity-cd63d829",
-   "category": "contest",
-   "title": "[울산항만공사] 울산항 해상 벙커링 솔루션 아이디어 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112567",
-   "organizer": "울산항만공사",
-   "apply_start": null,
-   "deadline": "2026-12-11T23:59:00",
+   "id": "devevent-46712e4d",
+   "category": "event",
+   "title": "2026 DevFest Golang Korea",
+   "source": "dev-event",
+   "url": "https://ticketa.co/event/60xmmfiu",
+   "organizer": "GDG Golang Korea",
+   "apply_start": "2026-11-10",
+   "deadline": "2026-12-12T20:38:00",
    "event_start": null,
    "event_end": null,
    "tags": [
-    "기획/아이디어"
+    "오프라인(서울 강남구)",
+    "유료",
+    "세미나",
+    "기술일반"
    ],
    "eligibility": "",
-   "location": "",
+   "location": "오프라인(서울 강남구)",
    "prize": "",
    "work_start": null,
    "work_end": null,
@@ -700,35 +738,7 @@
    "status": "hidden",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-11-29T10:55:18.272983"
-  },
-  {
-   "id": "wevity-3f97be54",
-   "category": "contest",
-   "title": "GSEA Korea 2027 학생 창업가 국제대회 참가자 모집",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112672",
-   "organizer": "EO Korea",
-   "apply_start": null,
-   "deadline": "2026-12-11T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "취업/창업"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-03T01:38:15.568345"
+   "first_seen": "2026-11-27T12:33:15.685652"
   },
   {
    "id": "yonsei-notice-a607933a",
@@ -901,159 +911,6 @@
    "first_seen": "2026-11-21T23:49:32.186546"
   },
   {
-   "id": "yonsei-notice-338b6ced",
-   "category": "scholarship",
-   "title": "2027년도 제35기 세아해암장학생 추가 모집(신촌캠퍼스, ~12/11까지)",
-   "source": "yonsei-notice",
-   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
-   "organizer": "학생지원팀",
-   "apply_start": null,
-   "deadline": "2026-12-11T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "연세대 공지",
-    "날짜:기간"
-   ],
-   "eligibility": "2. 지원 조건 / 가. 2027-1학기 기준 3학년 이과대학, 공과대학, 인공지능융합대학, 생명시스템대학 학부 재학생 / 다. 2026-2학기 기준 소득분위 8분위 이하인 학생 / 4. 진학 시 아래의 재단 동문 장학생 자격 우선 선정 혜택 / -교수 및 연구원: 연구프로젝트 연 5,000만원(3년 계속지원), 세아해암학술상 대상자 선정 시 3,000만원 상금 등 / 6. 학교 추천 대상자 선정:",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-25T14:24:21.989527"
-  },
-  {
-   "id": "devevent-509cfad3",
-   "category": "event",
-   "title": "AI로 만든 내 서비스, 운영은 어떻게 해야할까?",
-   "source": "dev-event",
-   "url": "https://monithub.io/news/server-monitoring-webinar-2026-12-12",
-   "organizer": "Monithub(모닛허브)",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": "2026-12-12T14:00:00",
-   "event_end": "2026-12-12T15:30:00",
-   "tags": [
-    "온라인",
-    "무료",
-    "세미나",
-    "기술일반"
-   ],
-   "eligibility": "",
-   "location": "온라인",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-09T14:24:07.831464"
-  },
-  {
-   "id": "devevent-925741a2",
-   "category": "event",
-   "title": "Vibe Coders Jam Session: feat. Base44",
-   "source": "dev-event",
-   "url": "https://luma.com/Base44seoul1211",
-   "organizer": "AI Builders · Base44 · Global Startup Center",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": "2026-12-12T14:00:00",
-   "event_end": "2026-12-12T17:00:00",
-   "tags": [
-    "오프라인(서울)",
-    "무료",
-    "모임",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T22:41:22.809219"
-  },
-  {
-   "id": "devevent-e0ca866f",
-   "category": "event",
-   "title": "DEVFEST INCHEON 2026",
-   "source": "dev-event",
-   "url": "https://ticketa.co/event/8dedugs6",
-   "organizer": "GDG Incheon",
-   "apply_start": "2026-10-09",
-   "deadline": "2026-12-12T02:10:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "오프라인(인천)",
-    "유료",
-    "세미나",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "오프라인(인천)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T22:41:22.809219"
-  },
-  {
-   "id": "devevent-46712e4d",
-   "category": "event",
-   "title": "2026 DevFest Golang Korea",
-   "source": "dev-event",
-   "url": "https://ticketa.co/event/60xmmfiu",
-   "organizer": "GDG Golang Korea",
-   "apply_start": "2026-11-10",
-   "deadline": "2026-12-12T20:38:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "오프라인(서울 강남구)",
-    "유료",
-    "세미나",
-    "기술일반"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울 강남구)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-27T12:33:15.685652"
-  },
-  {
    "id": "yonsei-notice-cc30e661",
    "category": "scholarship",
    "title": "2026년 하반기 하로바로본 사랑나눔 장학생 지원 사업 안내",
@@ -1083,109 +940,35 @@
    "first_seen": "2026-12-04T19:34:49.812026"
   },
   {
-   "id": "devevent-98f7a75a",
-   "category": "contest",
-   "title": "Starlight Arena: AI 에이전트 레드팀 대회 (총상금 $50,000)",
+   "id": "devevent-8230dc32",
+   "category": "event",
+   "title": "🌊 After Tech Club: vol 3. 꿈꾸는 메이커가 되었나요?",
    "source": "dev-event",
-   "url": "https://compete.parsewave.ai/starlight-arena/?ref=dev-event",
-   "organizer": "Parsewave",
-   "apply_start": "2026-11-24",
-   "deadline": "2026-12-13T23:59:00",
+   "url": "https://ticketa.co/event/78okq2o8",
+   "organizer": "After Tech Club",
+   "apply_start": "2026-12-07",
+   "deadline": "2026-12-13T12:00:00",
    "event_start": null,
    "event_end": null,
    "tags": [
-    "온라인",
-    "무료",
-    "대회",
-    "AI"
+    "오프라인(서울 강남구)",
+    "유료",
+    "모임",
+    "기술일반"
    ],
    "eligibility": "",
-   "location": "온라인",
+   "location": "오프라인(서울 강남구)",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 88,
+   "score": 0,
    "score_reasons": [
-    "제목에 'AI' +40",
-    "해커톤·개발 대회 +20",
-    "기타 주최 +3",
-    "상금·혜택 +10",
-    "시험기간과 안 겹침 +15"
+    "제외: 마감 임박·지남"
    ],
-   "status": "recommended",
+   "status": "hidden",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-12-08T16:01:08.872555"
-  },
-  {
-   "id": "wevity-91664114",
-   "category": "contest",
-   "title": "2026 사회연대경제 AI뮤직비디오(영상) 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112732",
-   "organizer": "경상북도",
-   "apply_start": null,
-   "deadline": "2026-12-13T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "광고/마케팅",
-    "영상/UCC/사진",
-    "웹/모바일/IT",
-    "예체능/미술/음악",
-    "대외활동/서포터즈"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 84,
-   "score_reasons": [
-    "제목에 'AI' +40",
-    "공모전 +14",
-    "대기업·공공·대학 주최 +15",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "recommended",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-04T19:34:49.812026"
-  },
-  {
-   "id": "wevity-5fc4ec72",
-   "category": "contest",
-   "title": "VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112343",
-   "organizer": "(주)아캐인",
-   "apply_start": null,
-   "deadline": "2026-12-13T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "광고/마케팅",
-    "영상/UCC/사진",
-    "웹/모바일/IT",
-    "예체능/미술/음악",
-    "기타"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 72,
-   "score_reasons": [
-    "제목에 'AI' +40",
-    "공모전 +14",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "recommended",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
+   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "devevent-fc4b798f",
@@ -1209,145 +992,45 @@
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 64,
+   "score": 0,
    "score_reasons": [
-    "제목에 'AI' +40",
-    "세미나·모임 +6",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
+    "제외: 마감 임박·지남"
    ],
-   "status": "maybe",
+   "status": "hidden",
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-21T22:41:22.809219"
   },
   {
-   "id": "wevity-6a949a07",
+   "id": "devevent-98f7a75a",
    "category": "contest",
-   "title": "무역투자연구센터 Post 수출 1조 달러 아이디어 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112703",
-   "organizer": "무역투자연구센터",
-   "apply_start": null,
-   "deadline": "2026-12-13T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 42,
-   "score_reasons": [
-    "주변 키워드 '아이디어' +10",
-    "공모전 +14",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-05T11:49:09.628018"
-  },
-  {
-   "id": "devevent-636f891f",
-   "category": "event",
-   "title": "Beaver Dam Community Day : Season Finale",
+   "title": "Starlight Arena: AI 에이전트 레드팀 대회 (총상금 $50,000)",
    "source": "dev-event",
-   "url": "https://event-us.kr/beaverdam/event/141294",
-   "organizer": "Beaver Dam",
-   "apply_start": "2026-11-30",
+   "url": "https://compete.parsewave.ai/starlight-arena/?ref=dev-event",
+   "organizer": "Parsewave",
+   "apply_start": "2026-11-24",
    "deadline": "2026-12-13T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
-    "오프라인(서울 강남구)",
+    "온라인",
     "무료",
-    "모임",
-    "클라우드"
+    "대회",
+    "AI"
    ],
    "eligibility": "",
-   "location": "오프라인(서울 강남구)",
+   "location": "온라인",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 34,
+   "score": 0,
    "score_reasons": [
-    "주변 키워드 '클라우드' +10",
-    "세미나·모임 +6",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
+    "제외: 마감 임박·지남"
    ],
    "status": "hidden",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-12-09T14:24:07.831464"
-  },
-  {
-   "id": "wevity-8920df48",
-   "category": "contest",
-   "title": "한국세라믹기술원 대국민 안전제안 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112451",
-   "organizer": "한국세라믹기술원",
-   "apply_start": null,
-   "deadline": "2026-12-13T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 32,
-   "score_reasons": [
-    "공모전 +14",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
-  },
-  {
-   "id": "devevent-8230dc32",
-   "category": "event",
-   "title": "🌊 After Tech Club: vol 3. 꿈꾸는 메이커가 되었나요?",
-   "source": "dev-event",
-   "url": "https://ticketa.co/event/78okq2o8",
-   "organizer": "After Tech Club",
-   "apply_start": "2026-12-07",
-   "deadline": "2026-12-13T12:00:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "오프라인(서울 강남구)",
-    "유료",
-    "모임",
-    "기술일반"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울 강남구)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 24,
-   "score_reasons": [
-    "세미나·모임 +6",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-09T14:24:07.831464"
+   "first_seen": "2026-12-08T16:01:08.872555"
   },
   {
    "id": "devevent-90d4ecfa",
@@ -1373,12 +1056,43 @@
    "work_end": null,
    "score": 0,
    "score_reasons": [
-    "제외: 허용 지역 아님"
+    "제외: 마감 임박·지남"
    ],
    "status": "hidden",
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-07T11:21:08.489189"
+  },
+  {
+   "id": "devevent-636f891f",
+   "category": "event",
+   "title": "Beaver Dam Community Day : Season Finale",
+   "source": "dev-event",
+   "url": "https://event-us.kr/beaverdam/event/141294",
+   "organizer": "Beaver Dam",
+   "apply_start": "2026-11-30",
+   "deadline": "2026-12-13T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "오프라인(서울 강남구)",
+    "무료",
+    "모임",
+    "클라우드"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울 강남구)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "linkareer-92f99b61",
@@ -1402,12 +1116,132 @@
    "work_end": null,
    "score": 0,
    "score_reasons": [
-    "제외: 허용 지역 아님"
+    "제외: 마감 임박·지남"
    ],
    "status": "hidden",
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
+   "id": "wevity-5fc4ec72",
+   "category": "contest",
+   "title": "VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112343",
+   "organizer": "(주)아캐인",
+   "apply_start": null,
+   "deadline": "2026-12-13T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "광고/마케팅",
+    "영상/UCC/사진",
+    "웹/모바일/IT",
+    "예체능/미술/음악",
+    "기타"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
+  },
+  {
+   "id": "wevity-91664114",
+   "category": "contest",
+   "title": "2026 사회연대경제 AI뮤직비디오(영상) 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112732",
+   "organizer": "경상북도",
+   "apply_start": null,
+   "deadline": "2026-12-13T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "광고/마케팅",
+    "영상/UCC/사진",
+    "웹/모바일/IT",
+    "예체능/미술/음악",
+    "대외활동/서포터즈"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-04T19:34:49.812026"
+  },
+  {
+   "id": "wevity-6a949a07",
+   "category": "contest",
+   "title": "무역투자연구센터 Post 수출 1조 달러 아이디어 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112703",
+   "organizer": "무역투자연구센터",
+   "apply_start": null,
+   "deadline": "2026-12-13T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-05T11:49:09.628018"
+  },
+  {
+   "id": "wevity-8920df48",
+   "category": "contest",
+   "title": "한국세라믹기술원 대국민 안전제안 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112451",
+   "organizer": "한국세라믹기술원",
+   "apply_start": null,
+   "deadline": "2026-12-13T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
   },
   {
    "id": "wevity-2c95a3d8",
@@ -2210,6 +2044,42 @@
    "first_seen": "2026-11-27T12:33:15.685652"
   },
   {
+   "id": "linkareer-e871903d",
+   "category": "internship",
+   "title": "[한국생산기술연구원] 2026년 제39차 직원(체험형인턴) 공개채용",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/370845",
+   "organizer": "한국생산기술연구원",
+   "apply_start": null,
+   "deadline": "2026-12-17T18:00:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "사무/문서관리",
+    "생산/공정관리",
+    "전기/전자/반도체",
+    "화학/에너지/환경",
+    "바이오/제약연구개발",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(경기), 오프라인(대구), 오프라인(서울), 오프라인(충남), 오프라인(충청)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 40,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5",
+    "재학생 지원 가능(체험형) +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-12T19:54:34.639784"
+  },
+  {
    "id": "linkareer-ea7fbc8f",
    "category": "internship",
    "title": "[비케이브] 리(Lee) 디자인실 소재정리 및 여성피팅 인턴채용 (12/17 마감)",
@@ -2879,6 +2749,39 @@
    "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
+   "id": "wevity-e7259484",
+   "category": "contest",
+   "title": "BAGELJAM : CAMPUS - 서울대학교 AI 게임잼",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112810",
+   "organizer": "베이글코드",
+   "apply_start": null,
+   "deadline": "2026-12-20T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "게임/소프트웨어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 57,
+   "score_reasons": [
+    "제목에 'AI' +40",
+    "공모전 +14",
+    "기타 주최 +3",
+    "학기말 시험과 겹침 +0"
+   ],
+   "status": "maybe",
+   "warnings": [
+    "학기말 시험 기간과 겹침"
+   ],
+   "ask": false,
+   "first_seen": "2026-12-12T19:54:34.639784"
+  },
+  {
    "id": "linkareer-a1c0caa4",
    "category": "internship",
    "title": "[인터브랜드] 2027 상반기 Strategy Consulting 인턴",
@@ -2977,6 +2880,39 @@
    ],
    "ask": false,
    "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
+   "id": "linkareer-369a80b7",
+   "category": "internship",
+   "title": "[셰플러코리아] 12월 수시 채용",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/370833",
+   "organizer": "셰플러코리아",
+   "apply_start": null,
+   "deadline": "2026-12-20T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "인사/채용/노무",
+    "생산/공정관리",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(경기)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 40,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5",
+    "재학생 지원 가능(체험형) +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-12T19:54:34.639784"
   },
   {
    "id": "linkareer-5edf493c",
@@ -3867,34 +3803,6 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-11T19:48:45.548640"
-  },
-  {
-   "id": "linkareer-7e89a4db",
-   "category": "internship",
-   "title": "[부산/코스닥 상장사] 광고 마케터 모집 (채용연계형)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/370059",
-   "organizer": "드림인사이트",
-   "apply_start": null,
-   "deadline": "2026-12-27T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(부산)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 허용 지역 아님"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "wevity-06514616",
@@ -5108,35 +5016,6 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-01T18:47:08.001595"
-  },
-  {
-   "id": "linkareer-3bff38f1",
-   "category": "internship",
-   "title": "[지디케이화장품] 품질보증팀 - 인턴 채용",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/370054",
-   "organizer": "지디케이화장품",
-   "apply_start": null,
-   "deadline": "2027-03-01T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "품질관리(QC/QA)",
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(인천)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 허용 지역 아님"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
    "id": "linkareer-452482cd",
@@ -6366,6 +6245,37 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-10T18:16:32.584212"
+  },
+  {
+   "id": "linkareer-08cdb6da",
+   "category": "internship",
+   "title": "[올거나이즈] [KR] Project Manager Internship (6개월 / 정규직 전환형)",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/370844",
+   "organizer": "올거나이즈",
+   "apply_start": null,
+   "deadline": "2027-03-11T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "IT기획/PM/PO",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 40,
+   "score_reasons": [
+    "AI·데이터 직무 +25",
+    "근무 기간 미상 +10",
+    "기타 주최 +5"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-12T19:54:34.639784"
   },
   {
    "id": "linkareer-c5e3cbb9",
