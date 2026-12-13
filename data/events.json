@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T19:54+09:00",
+ "generated_at": "2026-12-13T18:00+09:00",
  "repo": "jaebin06/yonsei-calendar",
  "health": {
   "dev-event": {
@@ -8,7 +8,7 @@
   },
   "wevity": {
    "ok": true,
-   "count": 35
+   "count": 37
   },
   "yonsei-notice": {
    "ok": true,
@@ -19,8 +19,9 @@
    "count": 104
   },
   "dorm": {
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "count": 0,
+   "error": "ConnectError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
   }
  },
  "events": [
@@ -741,176 +742,6 @@
    "first_seen": "2026-11-27T12:33:15.685652"
   },
   {
-   "id": "yonsei-notice-a607933a",
-   "category": "event",
-   "title": "[Recruitment] Incheon Citizen Volunteers for the Island Life Academy",
-   "source": "yonsei-notice",
-   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944767/artclView.do",
-   "organizer": "융합과학기술원 앵커사업단",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "연세대 공지"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 날짜 확인 필요"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-01T18:47:08.001595"
-  },
-  {
-   "id": "yonsei-notice-e0d529f7",
-   "category": "event",
-   "title": "[융합과학기술원 앵커사업단] 4-2. 보물섬 라이프 아카데미 참가자 모집(문갑도 2박 3일)",
-   "source": "yonsei-notice",
-   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944766/artclView.do",
-   "organizer": "융합과학기술원 앵커사업단",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "연세대 공지"
-   ],
-   "eligibility": "재학생",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 날짜 확인 필요"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-01T18:47:08.001595"
-  },
-  {
-   "id": "yonsei-notice-d43c1bd1",
-   "category": "event",
-   "title": "Treasure Island Ideathon & Demo Day Application",
-   "source": "yonsei-notice",
-   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944744/artclView.do",
-   "organizer": "ANCHOR PROGRAM OPERATIONS CENTER",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "연세대 공지"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 날짜 확인 필요"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-27T12:33:15.685652"
-  },
-  {
-   "id": "yonsei-notice-eeed370f",
-   "category": "contest",
-   "title": "국제캠퍼스 앵커사업단 2026 보물섬 아이디어톤 & 데모데이 참가 신청",
-   "source": "yonsei-notice",
-   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944743/artclView.do",
-   "organizer": "앵커사업단",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "연세대 공지"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 날짜 확인 필요"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-27T12:33:15.685652"
-  },
-  {
-   "id": "yonsei-notice-d9c15840",
-   "category": "event",
-   "title": "2026 연세노벨위크 문학 심포지엄",
-   "source": "yonsei-notice",
-   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944597/artclView.do",
-   "organizer": "인문예술발전기획사업단",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "연세대 공지"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 날짜 확인 필요"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
-  },
-  {
-   "id": "yonsei-notice-bbfce028",
-   "category": "contest",
-   "title": "[교수학습혁신센터] 「AI 리터러시」 학습 경험 공모전 참여 안내",
-   "source": "yonsei-notice",
-   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944596/artclView.do",
-   "organizer": "교수학습혁신센터",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "연세대 공지"
-   ],
-   "eligibility": "재학생",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제목에 'AI' 있음, 마감일을 못 찾음 → 원문 확인"
-   ],
-   "status": "maybe",
-   "warnings": [
-    "마감일 확인 필요"
-   ],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
-  },
-  {
    "id": "yonsei-notice-cc30e661",
    "category": "scholarship",
    "title": "2026년 하반기 하로바로본 사랑나눔 장학생 지원 사업 안내",
@@ -1095,6 +926,39 @@
    "first_seen": "2026-12-09T14:24:07.831464"
   },
   {
+   "id": "linkareer-4db25eb6",
+   "category": "internship",
+   "title": "[하나손해보험] 2027년 신입사원 공개채용",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/367821",
+   "organizer": "하나손해보험",
+   "apply_start": null,
+   "deadline": "2026-12-13T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "데이터분석",
+    "AI/ML엔지니어",
+    "영업관리/기획",
+    "재무/회계/세무",
+    "보험심사/손해사정",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-13T18:00:10.961140"
+  },
+  {
    "id": "linkareer-92f99b61",
    "category": "internship",
    "title": "[코오롱생명과학] 충주공장 의약생산(API) 직무 채용",
@@ -1244,171 +1108,174 @@
    "first_seen": "2026-11-21T23:49:32.186546"
   },
   {
-   "id": "wevity-2c95a3d8",
-   "category": "contest",
-   "title": "FLIP 48 충주 48시간 지역 문제해결 해커톤 참가자 모집",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112665",
-   "organizer": "국립한국교통대학교 앵커사업단",
+   "id": "yonsei-notice-a607933a",
+   "category": "event",
+   "title": "[Recruitment] Incheon Citizen Volunteers for the Island Life Academy",
+   "source": "yonsei-notice",
+   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944767/artclView.do",
+   "organizer": "융합과학기술원 앵커사업단",
    "apply_start": null,
-   "deadline": "2026-12-14T23:59:00",
+   "deadline": null,
    "event_start": null,
    "event_end": null,
    "tags": [
-    "기획/아이디어"
+    "연세대 공지"
    ],
    "eligibility": "",
    "location": "",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 90,
+   "score": 0,
    "score_reasons": [
-    "제목에 '해커톤' +40",
-    "해커톤·개발 대회 +20",
-    "대기업·공공·대학 주최 +15",
-    "시험기간과 안 겹침 +15"
+    "제외: 날짜 확인 필요"
    ],
-   "status": "recommended",
-   "warnings": [],
-   "ask": true,
-   "first_seen": "2026-12-01T18:47:08.001595"
-  },
-  {
-   "id": "devevent-23698c5a",
-   "category": "contest",
-   "title": "2026 국가시범도시 AI 아이디어·기술 공모전",
-   "source": "dev-event",
-   "url": "https://smartcity-ai.kr/",
-   "organizer": "국토교통부 · 스마트도시협회",
-   "apply_start": "2026-11-16",
-   "deadline": "2026-12-14T18:00:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "온라인",
-    "무료",
-    "대회",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "온라인",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 84,
-   "score_reasons": [
-    "제목에 'AI' +40",
-    "공모전 +14",
-    "대기업·공공·대학 주최 +15",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "recommended",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-24T13:10:01.012860"
-  },
-  {
-   "id": "devevent-83298450",
-   "category": "contest",
-   "title": "2027 서울대 ANCHOR 소형 자율드론 미션 챌린지",
-   "source": "dev-event",
-   "url": "https://forms.gle/vw5qxDLS2HKqjioB6",
-   "organizer": "서울대학교 ANCHOR 사업단",
-   "apply_start": "2026-11-30",
-   "deadline": "2026-12-14T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "오프라인(서울 관악구)",
-    "무료",
-    "대회",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울 관악구)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 75,
-   "score_reasons": [
-    "태그·주최에 'AI' +25",
-    "해커톤·개발 대회 +20",
-    "대기업·공공·대학 주최 +15",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "recommended",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-03T01:38:15.568345"
-  },
-  {
-   "id": "devevent-56a6a3a0",
-   "category": "event",
-   "title": "「The 우아한 게임 이야기 : Bridge to the Next」 — 글로벌게임허브센터 네트워킹데이",
-   "source": "dev-event",
-   "url": "https://event-us.kr/gghcs/event/141592",
-   "organizer": "한국콘텐츠진흥원 · 글로벌게임허브센터",
-   "apply_start": "2026-12-07",
-   "deadline": "2026-12-14T17:00:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "오프라인(경기 성남)",
-    "무료",
-    "세미나",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "오프라인(경기 성남)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 61,
-   "score_reasons": [
-    "태그·주최에 'AI' +25",
-    "세미나·모임 +6",
-    "대기업·공공·대학 주최 +15",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-09T14:24:07.831464"
-  },
-  {
-   "id": "devevent-699b6a03",
-   "category": "event",
-   "title": "잇츠 스터디 5기 프로젝트 발표회",
-   "source": "dev-event",
-   "url": "https://event-us.kr/spacesallim/event/141247",
-   "organizer": "서울시여성가족재단 · OpenAI",
-   "apply_start": "2026-11-26",
-   "deadline": "2026-12-14T23:30:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "오프라인(서울 동작구)",
-    "무료",
-    "모임",
-    "AI"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울 동작구)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 61,
-   "score_reasons": [
-    "태그·주최에 'AI' +25",
-    "세미나·모임 +6",
-    "대기업·공공·대학 주최 +15",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "maybe",
+   "status": "hidden",
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-01T18:47:08.001595"
+  },
+  {
+   "id": "yonsei-notice-e0d529f7",
+   "category": "event",
+   "title": "[융합과학기술원 앵커사업단] 4-2. 보물섬 라이프 아카데미 참가자 모집(문갑도 2박 3일)",
+   "source": "yonsei-notice",
+   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944766/artclView.do",
+   "organizer": "융합과학기술원 앵커사업단",
+   "apply_start": null,
+   "deadline": null,
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "연세대 공지"
+   ],
+   "eligibility": "재학생",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 날짜 확인 필요"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-01T18:47:08.001595"
+  },
+  {
+   "id": "yonsei-notice-d43c1bd1",
+   "category": "event",
+   "title": "Treasure Island Ideathon & Demo Day Application",
+   "source": "yonsei-notice",
+   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944744/artclView.do",
+   "organizer": "ANCHOR PROGRAM OPERATIONS CENTER",
+   "apply_start": null,
+   "deadline": null,
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "연세대 공지"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 날짜 확인 필요"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-27T12:33:15.685652"
+  },
+  {
+   "id": "yonsei-notice-eeed370f",
+   "category": "contest",
+   "title": "국제캠퍼스 앵커사업단 2026 보물섬 아이디어톤 & 데모데이 참가 신청",
+   "source": "yonsei-notice",
+   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944743/artclView.do",
+   "organizer": "앵커사업단",
+   "apply_start": null,
+   "deadline": null,
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "연세대 공지"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 날짜 확인 필요"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-27T12:33:15.685652"
+  },
+  {
+   "id": "yonsei-notice-d9c15840",
+   "category": "event",
+   "title": "2026 연세노벨위크 문학 심포지엄",
+   "source": "yonsei-notice",
+   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944597/artclView.do",
+   "organizer": "인문예술발전기획사업단",
+   "apply_start": null,
+   "deadline": null,
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "연세대 공지"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 날짜 확인 필요"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
+  },
+  {
+   "id": "yonsei-notice-bbfce028",
+   "category": "contest",
+   "title": "[교수학습혁신센터] 「AI 리터러시」 학습 경험 공모전 참여 안내",
+   "source": "yonsei-notice",
+   "url": "https://www.yonsei.ac.kr/bbs/sc/58/944596/artclView.do",
+   "organizer": "교수학습혁신센터",
+   "apply_start": null,
+   "deadline": null,
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "연세대 공지"
+   ],
+   "eligibility": "재학생",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제목에 'AI' 있음, 마감일을 못 찾음 → 원문 확인"
+   ],
+   "status": "maybe",
+   "warnings": [
+    "마감일 확인 필요"
+   ],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
   },
   {
    "id": "devevent-488a793e",
@@ -1432,48 +1299,14 @@
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 49,
+   "score": 0,
    "score_reasons": [
-    "태그·주최에 'AI' +25",
-    "세미나·모임 +6",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
+    "제외: 마감 임박·지남"
    ],
-   "status": "maybe",
+   "status": "hidden",
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-24T13:10:01.012860"
-  },
-  {
-   "id": "wevity-3682e618",
-   "category": "contest",
-   "title": "우리 동네 무명(無名) 공간 명칭 아이디어 공모",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112718",
-   "organizer": "가평군",
-   "apply_start": null,
-   "deadline": "2026-12-14T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 42,
-   "score_reasons": [
-    "주변 키워드 '아이디어' +10",
-    "공모전 +14",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-08T16:01:08.872555"
   },
   {
    "id": "devevent-108f5908",
@@ -1497,11 +1330,9 @@
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 29,
+   "score": 0,
    "score_reasons": [
-    "세미나·모임 +6",
-    "협회·커뮤니티 주최 +8",
-    "시험기간과 안 겹침 +15"
+    "제외: 마감 임박·지남"
    ],
    "status": "hidden",
    "warnings": [],
@@ -1509,34 +1340,184 @@
    "first_seen": "2026-12-07T11:21:08.489189"
   },
   {
-   "id": "linkareer-fd8485a0",
-   "category": "internship",
-   "title": "[롯데글로벌로지스] 2026년 12월 롯데글로벌로지스 신입사원 채용 인턴전형(채용전환형)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/368029",
-   "organizer": "롯데글로벌로지스",
+   "id": "devevent-56a6a3a0",
+   "category": "event",
+   "title": "「The 우아한 게임 이야기 : Bridge to the Next」 — 글로벌게임허브센터 네트워킹데이",
+   "source": "dev-event",
+   "url": "https://event-us.kr/gghcs/event/141592",
+   "organizer": "한국콘텐츠진흥원 · 글로벌게임허브센터",
+   "apply_start": "2026-12-07",
+   "deadline": "2026-12-14T17:00:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "오프라인(경기 성남)",
+    "무료",
+    "세미나",
+    "AI"
+   ],
+   "eligibility": "",
+   "location": "오프라인(경기 성남)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-09T14:24:07.831464"
+  },
+  {
+   "id": "devevent-23698c5a",
+   "category": "contest",
+   "title": "2026 국가시범도시 AI 아이디어·기술 공모전",
+   "source": "dev-event",
+   "url": "https://smartcity-ai.kr/",
+   "organizer": "국토교통부 · 스마트도시협회",
+   "apply_start": "2026-11-16",
+   "deadline": "2026-12-14T18:00:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "온라인",
+    "무료",
+    "대회",
+    "AI"
+   ],
+   "eligibility": "",
+   "location": "온라인",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-24T13:10:01.012860"
+  },
+  {
+   "id": "devevent-699b6a03",
+   "category": "event",
+   "title": "잇츠 스터디 5기 프로젝트 발표회",
+   "source": "dev-event",
+   "url": "https://event-us.kr/spacesallim/event/141247",
+   "organizer": "서울시여성가족재단 · OpenAI",
+   "apply_start": "2026-11-26",
+   "deadline": "2026-12-14T23:30:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "오프라인(서울 동작구)",
+    "무료",
+    "모임",
+    "AI"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울 동작구)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-01T18:47:08.001595"
+  },
+  {
+   "id": "devevent-83298450",
+   "category": "contest",
+   "title": "2027 서울대 ANCHOR 소형 자율드론 미션 챌린지",
+   "source": "dev-event",
+   "url": "https://forms.gle/vw5qxDLS2HKqjioB6",
+   "organizer": "서울대학교 ANCHOR 사업단",
+   "apply_start": "2026-11-30",
+   "deadline": "2026-12-14T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "오프라인(서울 관악구)",
+    "무료",
+    "대회",
+    "AI"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울 관악구)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-03T01:38:15.568345"
+  },
+  {
+   "id": "wevity-3682e618",
+   "category": "contest",
+   "title": "우리 동네 무명(無名) 공간 명칭 아이디어 공모",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112718",
+   "organizer": "가평군",
    "apply_start": null,
    "deadline": "2026-12-14T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
-    "채용연계형 인턴"
+    "기획/아이디어"
    ],
    "eligibility": "",
-   "location": "오프라인(서울)",
+   "location": "",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 25,
+   "score": 0,
    "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
+    "제외: 마감 임박·지남"
    ],
    "status": "hidden",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-12-11T19:48:45.548640"
+   "first_seen": "2026-12-08T16:01:08.872555"
+  },
+  {
+   "id": "wevity-2c95a3d8",
+   "category": "contest",
+   "title": "FLIP 48 충주 48시간 지역 문제해결 해커톤 참가자 모집",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112665",
+   "organizer": "국립한국교통대학교 앵커사업단",
+   "apply_start": null,
+   "deadline": "2026-12-14T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-01T18:47:08.001595"
   },
   {
    "id": "yonsei-notice-ba441eeb",
@@ -1558,11 +1539,9 @@
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 24,
+   "score": 0,
    "score_reasons": [
-    "세미나·모임 +6",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
+    "제외: 마감 임박·지남"
    ],
    "status": "hidden",
    "warnings": [],
@@ -3226,41 +3205,6 @@
    "first_seen": "2026-12-10T18:16:32.584212"
   },
   {
-   "id": "linkareer-70842282",
-   "category": "internship",
-   "title": "[유한양행] 2026년 인턴 사원 채용",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/368808",
-   "organizer": "유한양행",
-   "apply_start": null,
-   "deadline": "2026-12-21T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "인사/채용/노무",
-    "해외영업",
-    "영업관리/기획",
-    "환경/안전관리",
-    "바이오/제약연구개발",
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 25,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-11T19:48:45.548640"
-  },
-  {
    "id": "devevent-ec258f87",
    "category": "event",
    "title": "AWSKRUG #Busan지역 소모임 - LLM Gateway 결산 / AWS re:Invent 2026을 알면 트렌드가 보인다 (12월 21일)",
@@ -3999,6 +3943,37 @@
    "first_seen": "2026-11-25T13:00:04.384436"
   },
   {
+   "id": "wevity-e135cf5f",
+   "category": "contest",
+   "title": "AI 온이음 DREAM 챌린지 - AI 경진대회",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112818",
+   "organizer": "교육부, 한국장학재단",
+   "apply_start": null,
+   "deadline": "2026-12-31T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "게임/소프트웨어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 90,
+   "score_reasons": [
+    "제목에 'AI' +40",
+    "해커톤·개발 대회 +20",
+    "대기업·공공·대학 주최 +15",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "recommended",
+   "warnings": [],
+   "ask": true,
+   "first_seen": "2026-12-13T18:00:10.961140"
+  },
+  {
    "id": "wevity-dddfecbf",
    "category": "contest",
    "title": "2026 AI 플레이 콘텐츠 제작 공모전",
@@ -4129,6 +4104,39 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-11-21T22:41:22.809219"
+  },
+  {
+   "id": "linkareer-760c1650",
+   "category": "internship",
+   "title": "[PTKOREA] 2027년 상반기 대기업 신제품 글로벌 프로젝트 대규모 인턴 채용",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/356995",
+   "organizer": "PTKOREA",
+   "apply_start": null,
+   "deadline": "2026-12-31T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "IT기획/PM/PO",
+    "QA/기술지원",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 55,
+   "score_reasons": [
+    "AI·데이터 직무 +25",
+    "근무 기간 미상 +10",
+    "기타 주최 +5",
+    "재학생 지원 가능(체험형) +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-13T18:00:10.961140"
   },
   {
    "id": "linkareer-2ae2dded",
@@ -4544,6 +4552,37 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-03T01:38:15.568345"
+  },
+  {
+   "id": "wevity-fa163473",
+   "category": "contest",
+   "title": "제6회 전국 장애-비장애 대학(원)생 창업경진대회",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112862",
+   "organizer": "청년장애인 창업공유대학(12개 대학)",
+   "apply_start": null,
+   "deadline": "2027-01-10T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "취업/창업"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 80,
+   "score_reasons": [
+    "제목에 '창업' +30",
+    "해커톤·개발 대회 +20",
+    "대기업·공공·대학 주최 +15",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "recommended",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-13T18:00:10.961140"
   },
   {
    "id": "devevent-d2abc2b3",
