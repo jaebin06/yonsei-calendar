@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T10:14+09:00",
+ "generated_at": "2026-12-25T10:09+09:00",
  "repo": "jaebin06/yonsei-calendar",
  "health": {
   "dev-event": {
@@ -11,16 +11,18 @@
    "count": 34
   },
   "yonsei-notice": {
-   "ok": true,
-   "count": 23
+   "ok": false,
+   "count": 0,
+   "error": "ConnectTimeout: timed out"
   },
   "linkareer": {
    "ok": true,
    "count": 104
   },
   "dorm": {
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "count": 0,
+   "error": "ConnectTimeout: timed out"
   }
  },
  "events": [
@@ -637,35 +639,6 @@
    "first_seen": "2026-12-23T10:08:31.340165"
   },
   {
-   "id": "linkareer-8d13d198",
-   "category": "internship",
-   "title": "[리버티랩스] Research Assistant(인턴)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372903",
-   "organizer": "리버티랩스",
-   "apply_start": null,
-   "deadline": "2026-12-24T17:00:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "시장조사/리서치",
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
-  },
-  {
    "id": "yonsei-notice-7a30cc1a",
    "category": "event",
    "title": "[융합과학기술원 앵커사업단] 2026 보물섬 로컬 비즈 LAB 참가팀 모집 | 팀 당 최고 200만원 지원",
@@ -806,34 +779,6 @@
    "first_seen": "2026-11-27T12:33:15.685652"
   },
   {
-   "id": "wevity-f7acc1fa",
-   "category": "contest",
-   "title": "제 3회 스마트그리드 아이디어 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112445",
-   "organizer": "한국스마트그리드협회",
-   "apply_start": null,
-   "deadline": "2026-12-25T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
-  },
-  {
    "id": "devevent-474983e6",
    "category": "event",
    "title": "Yellow Korea Meetup #5: Web3 특강 & 피자 · 커피챗",
@@ -855,11 +800,9 @@
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 24,
+   "score": 0,
    "score_reasons": [
-    "세미나·모임 +6",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
+    "제외: 마감 임박·지남"
    ],
    "status": "hidden",
    "warnings": [],
@@ -1002,34 +945,6 @@
    "first_seen": "2026-12-21T09:16:58.130798"
   },
   {
-   "id": "linkareer-523d225b",
-   "category": "internship",
-   "title": "[효성중공업] 창원공장 기능직 채용연계형 인턴 채용",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372889",
-   "organizer": "효성중공업",
-   "apply_start": null,
-   "deadline": "2026-12-27T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(경남), 오프라인(경상)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 허용 지역 아님"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
-  },
-  {
    "id": "wevity-8ad88975",
    "category": "contest",
    "title": "2026 JST공유대학(원) 드림업(Dream Up) 기업분석 & 창업아이디어 경진대회",
@@ -1152,70 +1067,6 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-24T10:14:48.171926"
-  },
-  {
-   "id": "linkareer-cd931d89",
-   "category": "internship",
-   "title": "[비케이브] 리(Lee) 디자인실 소재정리 및 여성피팅 인턴채용 (12/28 마감)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372799",
-   "organizer": "비케이브",
-   "apply_start": null,
-   "deadline": "2026-12-28T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "제품/산업디자인",
-    "패션/의류디자인",
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 40,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
-  },
-  {
-   "id": "linkareer-4cfebac3",
-   "category": "internship",
-   "title": "[EY한영] 컨설팅부문 DX 컨설팅 인턴",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372674",
-   "organizer": "한영회계법인",
-   "apply_start": null,
-   "deadline": "2026-12-28T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "경영분석/컨설팅",
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 40,
-   "score_reasons": [
-    "AI·데이터 직무 +25",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-22T11:36:08.938663"
   },
   {
    "id": "linkareer-e2a31e67",
@@ -1477,6 +1328,38 @@
    "first_seen": "2026-12-03T01:38:15.568345"
   },
   {
+   "id": "linkareer-09f4a106",
+   "category": "internship",
+   "title": "[EY한영] 경영지원본부 인사실 채용팀 인턴",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373639",
+   "organizer": "EY한영",
+   "apply_start": null,
+   "deadline": "2026-12-29T12:00:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "인사/채용/노무",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 40,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5",
+    "재학생 지원 가능(체험형) +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
    "id": "wevity-dd554cb4",
    "category": "contest",
    "title": "2027 제주들불축제 전국 아이디어 공모",
@@ -1507,6 +1390,37 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-23T10:08:31.340165"
+  },
+  {
+   "id": "linkareer-07613f65",
+   "category": "internship",
+   "title": "[EY한영] 컨설팅부문 산업 리서치 인턴",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373385",
+   "organizer": "한영회계법인",
+   "apply_start": null,
+   "deadline": "2026-12-29T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "시장조사/리서치",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 25,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
   },
   {
    "id": "linkareer-c9077ce5",
@@ -1568,37 +1482,6 @@
    "first_seen": "2026-12-23T10:08:31.340165"
   },
   {
-   "id": "linkareer-145d5d1c",
-   "category": "internship",
-   "title": "[NAVER CLOUD] AI Factory(MLOps) 플랫폼 서비스 기획 (체험형 인턴)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372803",
-   "organizer": "네이버클라우드 주식회사",
-   "apply_start": null,
-   "deadline": "2026-12-30T18:00:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(경기)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 85,
-   "score_reasons": [
-    "PM·서비스 기획 직무 +40",
-    "근무 기간 미상 +10",
-    "대기업·공공·대학 주최 +20",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "recommended",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
-  },
-  {
    "id": "wevity-13ff8716",
    "category": "contest",
    "title": "한국벤처투자 스타트업에 날개를 대국민 AI 영상 공모전",
@@ -1634,118 +1517,22 @@
    "first_seen": "2026-12-04T05:56:11.178793"
   },
   {
-   "id": "linkareer-10fd2b88",
+   "id": "linkareer-5ba253ae",
    "category": "internship",
-   "title": "[NAVER CLOUD] 음성·언어처리 AI 기술 연구 (체험형 인턴)",
+   "title": "[대한무역투자진흥공사] 2027년 1기 체험형 청년인턴 모집",
    "source": "linkareer",
-   "url": "https://linkareer.com/activity/372919",
-   "organizer": "네이버클라우드 주식회사",
+   "url": "https://linkareer.com/activity/371749",
+   "organizer": "대한무역투자진흥공사",
    "apply_start": null,
-   "deadline": "2026-12-30T18:00:00",
+   "deadline": "2026-12-30T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
+    "사무/문서관리",
     "체험형 인턴"
    ],
    "eligibility": "",
-   "location": "오프라인(경기)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 70,
-   "score_reasons": [
-    "AI·데이터 직무 +25",
-    "근무 기간 미상 +10",
-    "대기업·공공·대학 주최 +20",
-    "재학생 지원 가능(체험형) +15",
-    "제목에 PM·기획 직무 없음 → 검토"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
-  },
-  {
-   "id": "linkareer-183b4922",
-   "category": "internship",
-   "title": "[NAVER CLOUD] 금융 클라우드 사업기획 및 B2B 마케팅 지원 (체험형 인턴)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372806",
-   "organizer": "네이버클라우드 주식회사",
-   "apply_start": null,
-   "deadline": "2026-12-30T18:00:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(경기)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 70,
-   "score_reasons": [
-    "AI·데이터 직무 +25",
-    "근무 기간 미상 +10",
-    "대기업·공공·대학 주최 +20",
-    "재학생 지원 가능(체험형) +15",
-    "제목에 PM·기획 직무 없음 → 검토"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
-  },
-  {
-   "id": "linkareer-a2afd3ea",
-   "category": "internship",
-   "title": "[NAVER CLOUD] 실시간 음성 대화 모델 기술 연구 (체험형 인턴)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372785",
-   "organizer": "네이버클라우드 주식회사",
-   "apply_start": null,
-   "deadline": "2026-12-30T18:00:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "AI/ML엔지니어",
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(경기)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 70,
-   "score_reasons": [
-    "AI·데이터 직무 +25",
-    "근무 기간 미상 +10",
-    "대기업·공공·대학 주최 +20",
-    "재학생 지원 가능(체험형) +15",
-    "제목에 PM·기획 직무 없음 → 검토"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
-  },
-  {
-   "id": "linkareer-985dedeb",
-   "category": "internship",
-   "title": "[NAVER CLOUD] AX·Cloud 프로젝트 운영 혁신 (체험형 인턴)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372646",
-   "organizer": "NAVER",
-   "apply_start": null,
-   "deadline": "2026-12-30T18:00:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(경기)",
+   "location": "오프라인(경기), 오프라인(경남), 오프라인(경상), 오프라인(서울), 오프라인(인천), 오프라인(전라), 오프라인(전북특별자치도)",
    "prize": "",
    "work_start": null,
    "work_end": null,
@@ -1759,7 +1546,39 @@
    "status": "maybe",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-12-22T11:36:08.938663"
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
+   "id": "linkareer-c41c9da2",
+   "category": "internship",
+   "title": "[EY한영] 감사부문 감사지원팀 CoE ADC_Audit 인턴 채용",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373467",
+   "organizer": "한영회계법인",
+   "apply_start": null,
+   "deadline": "2026-12-30T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "재무/회계/세무",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 40,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5",
+    "재학생 지원 가능(체험형) +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
   },
   {
    "id": "linkareer-9dab9682",
@@ -1820,73 +1639,6 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-24T10:14:48.171926"
-  },
-  {
-   "id": "linkareer-bb7e48e1",
-   "category": "internship",
-   "title": "[LS메탈플러스(주)] 경력사원 및 채용연계형 인턴 채용",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372770",
-   "organizer": "엘에스메탈",
-   "apply_start": null,
-   "deadline": "2026-12-30T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "인사/채용/노무",
-    "총무/법무/비서",
-    "해외영업",
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(경기), 오프라인(충남), 오프라인(충청)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 지원 자격 불일치"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-22T11:36:08.938663"
-  },
-  {
-   "id": "linkareer-6de7bf99",
-   "category": "internship",
-   "title": "[주택도시보증공사] 2027년 상반기 체험형 청년인턴",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372991",
-   "organizer": "주택도시보증공사",
-   "apply_start": null,
-   "deadline": "2026-12-31T14:00:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "경영기획/전략",
-    "사무/문서관리",
-    "AI/ML엔지니어",
-    "자산운용/펀드",
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(경기), 오프라인(대구), 오프라인(부산), 오프라인(서울), 오프라인(인천)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 70,
-   "score_reasons": [
-    "AI·데이터 직무 +25",
-    "근무 기간 미상 +10",
-    "대기업·공공·대학 주최 +20",
-    "재학생 지원 가능(체험형) +15",
-    "제목에 PM·기획 직무 없음 → 검토"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
   },
   {
    "id": "devevent-b45cd282",
@@ -1991,29 +1743,29 @@
    "first_seen": "2026-11-25T13:00:04.384436"
   },
   {
-   "id": "linkareer-760c1650",
+   "id": "linkareer-a06daf9c",
    "category": "internship",
-   "title": "[PTKOREA] 2027년 상반기 대기업 신제품 글로벌 프로젝트 대규모 인턴 채용",
+   "title": "[GC녹십자EM] 26-46차 HR팀(인턴)",
    "source": "linkareer",
-   "url": "https://linkareer.com/activity/356995",
-   "organizer": "PTKOREA",
+   "url": "https://linkareer.com/activity/373641",
+   "organizer": "GC녹십자EM",
    "apply_start": null,
    "deadline": "2026-12-31T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
-    "IT기획/PM/PO",
-    "QA/기술지원",
+    "인사/채용/노무",
+    "채용연계형 인턴",
     "체험형 인턴"
    ],
    "eligibility": "",
-   "location": "오프라인(서울)",
+   "location": "오프라인(경기)",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 55,
+   "score": 40,
    "score_reasons": [
-    "AI·데이터 직무 +25",
+    "기타 직무 +10",
     "근무 기간 미상 +10",
     "기타 주최 +5",
     "재학생 지원 가능(체험형) +15"
@@ -2021,7 +1773,38 @@
    "status": "maybe",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-12-24T10:14:48.171926"
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
+   "id": "linkareer-fa330252",
+   "category": "internship",
+   "title": "신세계 톰보이 10MONTH 팀 피팅 인턴 모집공고",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373433",
+   "organizer": "(주)삼구아이앤씨",
+   "apply_start": null,
+   "deadline": "2026-12-31T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 40,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5",
+    "재학생 지원 가능(체험형) +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
   },
   {
    "id": "linkareer-7681548e",
@@ -2180,6 +1963,93 @@
    "first_seen": "2026-12-24T10:14:48.171926"
   },
   {
+   "id": "linkareer-08d02177",
+   "category": "internship",
+   "title": "[주택관리공단] 경남지사 채용형인턴(행정직) 채용공고(긴급)",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373649",
+   "organizer": "주택관리공단",
+   "apply_start": null,
+   "deadline": "2026-12-31T18:00:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "사무/문서관리",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(경남), 오프라인(경상)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 허용 지역 아님"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
+   "id": "linkareer-0d7909df",
+   "category": "internship",
+   "title": "[주택관리공단] 경남지사 채용형인턴(기술직) 채용공고(긴급)",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373646",
+   "organizer": "주택관리공단",
+   "apply_start": null,
+   "deadline": "2026-12-31T18:00:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "전기/소방/설비",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(경남), 오프라인(경상)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 허용 지역 아님"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
+   "id": "linkareer-29ba92d4",
+   "category": "internship",
+   "title": "본사 구매팀 사무보조 모집 (신입·초보 가능)",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373401",
+   "organizer": "국토건설",
+   "apply_start": null,
+   "deadline": "2026-12-31T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "사무/문서관리",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(전남광주통합특별시)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 허용 지역 아님"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
    "id": "wevity-e135cf5f",
    "category": "contest",
    "title": "AI 온이음 DREAM 챌린지 - AI 경진대회",
@@ -2309,6 +2179,34 @@
    "first_seen": "2026-12-22T11:36:08.938663"
   },
   {
+   "id": "wevity-0304d209",
+   "category": "contest",
+   "title": "제3.5회 올해의 미술 수업 공모전",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112487",
+   "organizer": "(주)해냄에듀",
+   "apply_start": null,
+   "deadline": "2027-01-01T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 제외 키워드(미술)"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-11-21T23:49:32.186546"
+  },
+  {
    "id": "wevity-82cf74ef",
    "category": "contest",
    "title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
@@ -2335,34 +2233,6 @@
    "score": 0,
    "score_reasons": [
     "제외: 제외 키워드(준비 중이라면)"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-11-21T23:49:32.186546"
-  },
-  {
-   "id": "wevity-0304d209",
-   "category": "contest",
-   "title": "제3.5회 올해의 미술 수업 공모전",
-   "source": "wevity",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112487",
-   "organizer": "(주)해냄에듀",
-   "apply_start": null,
-   "deadline": "2027-01-01T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "기획/아이디어"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 제외 키워드(미술)"
    ],
    "status": "hidden",
    "warnings": [],
@@ -2437,6 +2307,72 @@
    "first_seen": "2026-12-21T09:16:58.130798"
   },
   {
+   "id": "linkareer-2642acda",
+   "category": "internship",
+   "title": "[현대엘리베이터] 해외경영관리 인턴 채용",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373489",
+   "organizer": "현대엘리베이터",
+   "apply_start": null,
+   "deadline": "2027-01-03T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "경영분석/컨설팅",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 70,
+   "score_reasons": [
+    "AI·데이터 직무 +25",
+    "근무 기간 미상 +10",
+    "대기업·공공·대학 주최 +20",
+    "재학생 지원 가능(체험형) +15",
+    "제목에 PM·기획 직무 없음 → 검토"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
+   "id": "linkareer-aa23ab6f",
+   "category": "internship",
+   "title": "온라인 음원 마케팅 어시스턴트",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373417",
+   "organizer": "카카오엔터테인먼트",
+   "apply_start": null,
+   "deadline": "2027-01-03T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "마케팅기획/전략",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(경기)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 70,
+   "score_reasons": [
+    "AI·데이터 직무 +25",
+    "근무 기간 미상 +10",
+    "대기업·공공·대학 주최 +20",
+    "재학생 지원 가능(체험형) +15",
+    "제목에 PM·기획 직무 없음 → 검토"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
    "id": "linkareer-6f40bd78",
    "category": "internship",
    "title": "[네이버웹툰] UGC 크리에이터 운영 (체험형 인턴)",
@@ -2471,38 +2407,35 @@
    "first_seen": "2026-12-24T10:14:48.171926"
   },
   {
-   "id": "linkareer-dc78ca48",
+   "id": "linkareer-87a32dc3",
    "category": "internship",
-   "title": "[알라미] Product Operation Intern",
+   "title": "[네이버웹툰] IP Branding & Marketing Design (체험형 인턴)",
    "source": "linkareer",
-   "url": "https://linkareer.com/activity/372676",
-   "organizer": "딜라이트룸",
+   "url": "https://linkareer.com/activity/373519",
+   "organizer": "네이버웹툰",
    "apply_start": null,
    "deadline": "2027-01-03T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
-    "서비스기획/운영",
-    "고객상담/CS",
-    "채용연계형 인턴",
     "체험형 인턴"
    ],
    "eligibility": "",
-   "location": "오프라인(서울)",
+   "location": "오프라인(경기), 재택",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 70,
+   "score": 55,
    "score_reasons": [
-    "PM·서비스 기획 직무 +40",
+    "기타 직무 +10",
     "근무 기간 미상 +10",
-    "기타 주최 +5",
+    "대기업·공공·대학 주최 +20",
     "재학생 지원 가능(체험형) +15"
    ],
-   "status": "recommended",
+   "status": "maybe",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-12-22T11:36:08.938663"
+   "first_seen": "2026-12-25T10:09:10.036126"
   },
   {
    "id": "linkareer-3af1e234",
@@ -2630,70 +2563,6 @@
    "first_seen": "2026-12-23T10:08:31.340165"
   },
   {
-   "id": "linkareer-c7718e2a",
-   "category": "internship",
-   "title": "[미쓰이스미토모해상] 체험형 인턴사원 채용",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372970",
-   "organizer": "미쓰이스미토모해상화재보험",
-   "apply_start": null,
-   "deadline": "2027-01-03T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "사무/문서관리",
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 40,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
-  },
-  {
-   "id": "linkareer-3e593b9f",
-   "category": "internship",
-   "title": "andar 상품기획팀 6개월 체험형 인턴 채용",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372866",
-   "organizer": "(주)안다르",
-   "apply_start": null,
-   "deadline": "2027-01-03T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "MD/상품기획",
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 40,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
-  },
-  {
    "id": "linkareer-ec92e99b",
    "category": "internship",
    "title": "[포컴퍼니] [Abib/NAMING.] 유럽 B2B 영업 담당자(채용연계형 인턴)",
@@ -2723,128 +2592,6 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-24T10:14:48.171926"
-  },
-  {
-   "id": "linkareer-fcaed4d1",
-   "category": "internship",
-   "title": "[포컴퍼니] [Abib] 러시아 온라인 AMD (채용연계형 인턴)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372933",
-   "organizer": "포컴퍼니",
-   "apply_start": null,
-   "deadline": "2027-01-03T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "MD/상품기획",
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 25,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
-  },
-  {
-   "id": "linkareer-7955060c",
-   "category": "internship",
-   "title": "키움캐피탈 신입사원 공개채용",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372643",
-   "organizer": "키움캐피탈 주식회사",
-   "apply_start": null,
-   "deadline": "2027-01-03T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 25,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
-  },
-  {
-   "id": "linkareer-f4f1d1ac",
-   "category": "internship",
-   "title": "[도쿄일렉트론코리아] 2026 하반기 채용연계형 인턴사원 추가채용 – Engineer Operation Analyst",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372640",
-   "organizer": "도쿄일렉트론코리아",
-   "apply_start": null,
-   "deadline": "2027-01-03T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "물류/SCM관리",
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(경기)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 25,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-22T11:36:08.938663"
-  },
-  {
-   "id": "linkareer-44604e0f",
-   "category": "internship",
-   "title": "[GC녹십자] 2027년 상반기 채용전제형 인턴 및 1Q 경력직 대규모 채용(~1/3)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/371695",
-   "organizer": "GC녹십자",
-   "apply_start": null,
-   "deadline": "2027-01-03T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "생산/공정관리",
-    "품질관리(QC/QA)",
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(경기), 오프라인(충북), 오프라인(충청)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 지원 자격 불일치"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-17T10:44:00.316175"
   },
   {
    "id": "linkareer-4921269a",
@@ -3005,72 +2752,66 @@
    "first_seen": "2026-12-23T10:08:31.340165"
   },
   {
-   "id": "linkareer-10219afb",
+   "id": "linkareer-c76c75ea",
    "category": "internship",
-   "title": "[스노우] EPIK 템플릿 콘텐츠 기획/운영 체험형 인턴",
+   "title": "[삼정KPMG] [Audit] ESG R&A본부 전환형 Intern 공채",
    "source": "linkareer",
-   "url": "https://linkareer.com/activity/372996",
-   "organizer": "스노우",
+   "url": "https://linkareer.com/activity/373532",
+   "organizer": "삼정회계법인",
    "apply_start": null,
    "deadline": "2027-01-04T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
-    "서비스기획/운영",
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(경기)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 55,
-   "score_reasons": [
-    "AI·데이터 직무 +25",
-    "근무 기간 미상 +10",
-    "기타 주최 +5",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
-  },
-  {
-   "id": "linkareer-dca0253f",
-   "category": "internship",
-   "title": "[JTI코리아] 2027년 상반기 Traineeship",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372988",
-   "organizer": "JTI코리아",
-   "apply_start": null,
-   "deadline": "2027-01-04T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "총무/법무/비서",
     "경영분석/컨설팅",
-    "SNS/콘텐츠마케팅",
-    "광고기획/AE",
-    "시장조사/리서치",
-    "체험형 인턴"
+    "채용연계형 인턴"
    ],
    "eligibility": "",
    "location": "오프라인(서울)",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 55,
+   "score": 40,
    "score_reasons": [
     "AI·데이터 직무 +25",
     "근무 기간 미상 +10",
-    "기타 주최 +5",
-    "재학생 지원 가능(체험형) +15"
+    "기타 주최 +5"
    ],
    "status": "maybe",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
+   "id": "linkareer-c947b631",
+   "category": "internship",
+   "title": "[삼정회계법인] [Audit] ESG R&A본부 전환형 Intern 공채",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373529",
+   "organizer": "삼정회계법인",
+   "apply_start": null,
+   "deadline": "2027-01-04T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "데이터분석",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 40,
+   "score_reasons": [
+    "AI·데이터 직무 +25",
+    "근무 기간 미상 +10",
+    "기타 주최 +5"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
   },
   {
    "id": "linkareer-cc6f5476",
@@ -3102,33 +2843,37 @@
    "first_seen": "2026-12-23T10:08:31.340165"
   },
   {
-   "id": "linkareer-d0c7c8c8",
+   "id": "linkareer-a40bc38e",
    "category": "internship",
-   "title": "[KDI] 2026년 4분기 2차 청년인턴 채용 공고",
+   "title": "전략법무 날인 담당 어시스턴트",
    "source": "linkareer",
-   "url": "https://linkareer.com/activity/372842",
-   "organizer": "한국개발연구원",
+   "url": "https://linkareer.com/activity/373414",
+   "organizer": "카카오엔터테인먼트",
    "apply_start": null,
-   "deadline": "2027-01-04T18:00:00",
+   "deadline": "2027-01-05T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
-    "PR/홍보",
+    "사무/문서관리",
     "체험형 인턴"
    ],
    "eligibility": "",
-   "location": "오프라인(세종), 오프라인(세종특별자치시)",
+   "location": "오프라인(경기)",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 0,
+   "score": 70,
    "score_reasons": [
-    "제외: 허용 지역 아님"
+    "AI·데이터 직무 +25",
+    "근무 기간 미상 +10",
+    "대기업·공공·대학 주최 +20",
+    "재학생 지원 가능(체험형) +15",
+    "제목에 PM·기획 직무 없음 → 검토"
    ],
-   "status": "hidden",
+   "status": "maybe",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
+   "first_seen": "2026-12-25T10:09:10.036126"
   },
   {
    "id": "linkareer-f8e00946",
@@ -3159,6 +2904,41 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-24T10:14:48.171926"
+  },
+  {
+   "id": "wevity-6d0e903f",
+   "category": "contest",
+   "title": "6주만에 책쓰기 프로젝트 60기 모집 (2027 신년 작가 모집)",
+   "source": "wevity",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=113089",
+   "organizer": "글ego",
+   "apply_start": null,
+   "deadline": "2027-01-05T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기획/아이디어",
+    "광고/마케팅",
+    "논문/리포트",
+    "문학/글/시나리오",
+    "예체능/미술/음악",
+    "기타"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 32,
+   "score_reasons": [
+    "공모전 +14",
+    "기타 주최 +3",
+    "시험기간과 안 겹침 +15"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
   },
   {
    "id": "wevity-8a6a52b4",
@@ -3296,6 +3076,64 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-24T10:14:48.171926"
+  },
+  {
+   "id": "linkareer-21eacf56",
+   "category": "internship",
+   "title": "[주택관리공단] 강원지사 채용형 인턴(기술직)채용공고_긴급(화천권)",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373650",
+   "organizer": "주택관리공단",
+   "apply_start": null,
+   "deadline": "2027-01-06T18:00:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "전기/소방/설비",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(강원), 오프라인(강원특별자치도)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 허용 지역 아님"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
+   "id": "linkareer-9466fce1",
+   "category": "internship",
+   "title": "[E1] 기지 인턴사원 채용",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373540",
+   "organizer": "E1",
+   "apply_start": null,
+   "deadline": "2027-01-06T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "사무/문서관리",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(전남광주통합특별시)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 허용 지역 아님"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
   },
   {
    "id": "devevent-695aca42",
@@ -3590,6 +3428,34 @@
    "first_seen": "2026-12-24T10:14:48.171926"
   },
   {
+   "id": "linkareer-054f7f68",
+   "category": "internship",
+   "title": "[부산대학교병원] 청년인턴(체험형_전산지원) 모집 공고",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373510",
+   "organizer": "부산대학교병원",
+   "apply_start": null,
+   "deadline": "2027-01-07T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(경남), 오프라인(경상)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 허용 지역 아님"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
    "id": "devevent-e99f0115",
    "category": "contest",
    "title": "DEEPX NPU Physical AI Challenge 2027 : Make It Real",
@@ -3624,35 +3490,69 @@
    "first_seen": "2026-12-19T09:10:39.320467"
   },
   {
-   "id": "linkareer-4f82d0eb",
+   "id": "linkareer-bb637197",
    "category": "internship",
-   "title": "[넥스트젠에이아이] 글로벌 뷰티 콘텐츠 마케터 (전환형 인턴)",
+   "title": "[한국주택금융공사] 2027년도 상반기 체험형 인턴 채용",
    "source": "linkareer",
-   "url": "https://linkareer.com/activity/372883",
-   "organizer": "넥스트젠에이아이",
+   "url": "https://linkareer.com/activity/373638",
+   "organizer": "한국주택금융공사",
    "apply_start": null,
-   "deadline": "2027-01-08T23:59:00",
+   "deadline": "2027-01-08T17:00:00",
    "event_start": null,
    "event_end": null,
    "tags": [
-    "SNS/콘텐츠마케팅",
-    "채용연계형 인턴"
+    "AI/ML엔지니어",
+    "체험형 인턴"
    ],
    "eligibility": "",
-   "location": "오프라인(서울)",
+   "location": "오프라인(강원), 오프라인(강원특별자치도), 오프라인(경기), 오프라인(부산), 오프라인(서울), 오프라인(인천)",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 25,
+   "score": 70,
+   "score_reasons": [
+    "AI·데이터 직무 +25",
+    "근무 기간 미상 +10",
+    "대기업·공공·대학 주최 +20",
+    "재학생 지원 가능(체험형) +15",
+    "제목에 PM·기획 직무 없음 → 검토"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
+   "id": "linkareer-613b5485",
+   "category": "internship",
+   "title": "[한국학중앙연구원] 2027년도 연구처 청년인턴 채용 공고",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373651",
+   "organizer": "한국학중앙연구원",
+   "apply_start": null,
+   "deadline": "2027-01-08T16:00:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "사무/문서관리",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(경기)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 40,
    "score_reasons": [
     "기타 직무 +10",
     "근무 기간 미상 +10",
-    "기타 주최 +5"
+    "기타 주최 +5",
+    "재학생 지원 가능(체험형) +15"
    ],
-   "status": "hidden",
+   "status": "maybe",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
+   "first_seen": "2026-12-25T10:09:10.036126"
   },
   {
    "id": "wevity-abf7df61",
@@ -3785,6 +3685,37 @@
    "first_seen": "2026-12-22T11:36:08.938663"
   },
   {
+   "id": "linkareer-03707d8f",
+   "category": "internship",
+   "title": "[크레비스파트너스] 고객경험팀 세일즈 신입/전환형 인턴",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373653",
+   "organizer": "크레비스파트너스",
+   "apply_start": null,
+   "deadline": "2027-01-10T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "영업관리/기획",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 25,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
    "id": "yonsei-notice-abb10055",
    "category": "scholarship",
    "title": "2027년도 이한열장학생 선발 안내",
@@ -3812,6 +3743,35 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-24T10:14:48.171926"
+  },
+  {
+   "id": "linkareer-de3783e8",
+   "category": "internship",
+   "title": "[유라] MES 개발 담당자 채용(신입/경력)",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373392",
+   "organizer": "유라",
+   "apply_start": null,
+   "deadline": "2027-01-10T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "시스템/ERP개발",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(경기)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 지원 자격 불일치"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
   },
   {
    "id": "yonsei-notice-f09ac6ee",
@@ -3909,6 +3869,37 @@
    "first_seen": "2026-12-19T09:10:39.320467"
   },
   {
+   "id": "linkareer-567a17fe",
+   "category": "internship",
+   "title": "[한국학중앙연구원] 2027년 장서각 보존처리 청년인턴 공개채용 공고",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373655",
+   "organizer": "한국학중앙연구원",
+   "apply_start": null,
+   "deadline": "2027-01-11T18:00:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(경기)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 40,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5",
+    "재학생 지원 가능(체험형) +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
    "id": "wevity-acc72b37",
    "category": "contest",
    "title": "VIVID RE:PLAY 2.5 AI 영상 창작 공모전",
@@ -3943,6 +3934,39 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-24T10:14:48.171926"
+  },
+  {
+   "id": "linkareer-ae028b52",
+   "category": "internship",
+   "title": "[NAVER] HCI Research Scientist (인턴)",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373642",
+   "organizer": "NAVER",
+   "apply_start": null,
+   "deadline": "2027-01-12T18:00:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "AI/ML엔지니어",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(경기)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 70,
+   "score_reasons": [
+    "AI·데이터 직무 +25",
+    "근무 기간 미상 +10",
+    "대기업·공공·대학 주최 +20",
+    "재학생 지원 가능(체험형) +15",
+    "제목에 PM·기획 직무 없음 → 검토"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
   },
   {
    "id": "devevent-b09eb4c9",
@@ -4009,6 +4033,69 @@
    "first_seen": "2026-12-21T09:16:58.130798"
   },
   {
+   "id": "linkareer-c834a538",
+   "category": "internship",
+   "title": "[카카오게임즈] [체험형 인턴] 영상팀 인턴 채용",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373501",
+   "organizer": "카카오게임즈",
+   "apply_start": null,
+   "deadline": "2027-01-13T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "영상/모션그래픽",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(경기)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 55,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "대기업·공공·대학 주최 +20",
+    "재학생 지원 가능(체험형) +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
+   "id": "linkareer-2afa2467",
+   "category": "internship",
+   "title": "[엔지니어링공제조합] 채용전환형 인턴 모집 (일반사무)",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373453",
+   "organizer": "엔지니어링공제조합",
+   "apply_start": null,
+   "deadline": "2027-01-13T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "사무/문서관리",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 25,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
    "id": "devevent-af53d53b",
    "category": "event",
    "title": "Apple 디벨로퍼 아카데미 - 세미나: 파운데이션 지원 시작하기",
@@ -4040,6 +4127,66 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-16T00:19:22.840888"
+  },
+  {
+   "id": "linkareer-4c6ecee3",
+   "category": "internship",
+   "title": "[대한항공] 2027년 항공우주인턴 모집",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373397",
+   "organizer": "대한항공",
+   "apply_start": null,
+   "deadline": "2027-01-13T17:00:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "생산직/조립/가공",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(부산)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 허용 지역 아님"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
+   "id": "linkareer-1a4e9dc1",
+   "category": "internship",
+   "title": "[카카오뱅크] 모의해킹 및 취약점분석 담당자(Red Team)",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373609",
+   "organizer": "카카오뱅크",
+   "apply_start": null,
+   "deadline": "2027-01-14T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "DevOps/클라우드/보안",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(경기)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 55,
+   "score_reasons": [
+    "AI·데이터 직무 +25",
+    "근무 기간 미상 +10",
+    "대기업·공공·대학 주최 +20"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
   },
   {
    "id": "devevent-c2651dd0",
@@ -4424,6 +4571,37 @@
    "first_seen": "2026-12-22T11:36:08.938663"
   },
   {
+   "id": "linkareer-82f40562",
+   "category": "internship",
+   "title": "[딜로이트 디지털앤파운드리] AI Strategy&Agent Development 전환형 인턴",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373380",
+   "organizer": "Deloitte 안진회계법인",
+   "apply_start": null,
+   "deadline": "2027-01-21T16:00:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "AI/ML엔지니어",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 40,
+   "score_reasons": [
+    "AI·데이터 직무 +25",
+    "근무 기간 미상 +10",
+    "기타 주최 +5"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
    "id": "wevity-51504f64",
    "category": "contest",
    "title": "외국어 자격증 취득하고 취업·진학 경쟁력 높이자! 대교랭귀지스퀘어 외국어 자격증 준비",
@@ -4521,6 +4699,71 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-16T00:19:22.840888"
+  },
+  {
+   "id": "linkareer-f4d87b25",
+   "category": "internship",
+   "title": "취업 전략 인턴",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373624",
+   "organizer": "주식회사 코드잇",
+   "apply_start": null,
+   "deadline": "2027-01-24T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "인사/채용/노무",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울), 재택",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 55,
+   "score_reasons": [
+    "AI·데이터 직무 +25",
+    "근무 기간 미상 +10",
+    "기타 주최 +5",
+    "재학생 지원 가능(체험형) +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
+   "id": "linkareer-47011287",
+   "category": "internship",
+   "title": "CX 인턴",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373622",
+   "organizer": "주식회사 코드잇",
+   "apply_start": null,
+   "deadline": "2027-01-24T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "고객상담/CS",
+    "학원운영/교육상담",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울), 재택",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 40,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5",
+    "재학생 지원 가능(체험형) +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
   },
   {
    "id": "wevity-e7acb872",
@@ -4934,233 +5177,14 @@
    "first_seen": "2026-12-19T09:10:39.320467"
   },
   {
-   "id": "linkareer-562586b4",
+   "id": "linkareer-8272f5ba",
    "category": "internship",
-   "title": "[메드넥스트] 글로벌 디지털 헬스케어 스타트업 CEO 직속 전략 인턴 모집 (한국/일본 근무)",
+   "title": "[케이스티파이] Marketing Intern",
    "source": "linkareer",
-   "url": "https://linkareer.com/activity/372688",
-   "organizer": "메드넥스트",
+   "url": "https://linkareer.com/activity/370116",
+   "organizer": "케이스티파이",
    "apply_start": null,
-   "deadline": "2027-03-21T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울), 오프라인(해외), 재택",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 55,
-   "score_reasons": [
-    "AI·데이터 직무 +25",
-    "근무 기간 미상 +10",
-    "기타 주최 +5",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
-  },
-  {
-   "id": "linkareer-b5e3cb7e",
-   "category": "internship",
-   "title": "뉴믹스 글로벌(대만) 인플루언서 마케팅 인턴 (6개월)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372663",
-   "organizer": "그란데클립 에프앤비 유한책임회사",
-   "apply_start": null,
-   "deadline": "2027-03-21T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "SNS/콘텐츠마케팅",
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 40,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
-  },
-  {
-   "id": "linkareer-00bb8b61",
-   "category": "internship",
-   "title": "[DESILO] HR Operation Intern",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372654",
-   "organizer": "DESILO",
-   "apply_start": null,
-   "deadline": "2027-03-21T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "인사/채용/노무",
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 40,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
-  },
-  {
-   "id": "linkareer-ffbcf19f",
-   "category": "internship",
-   "title": "[인티그레이션] [브랜드팀] [인턴] 어카운트 매니저 (정규직 전환형)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372733",
-   "organizer": "인티그레이션",
-   "apply_start": null,
-   "deadline": "2027-03-21T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 25,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-22T11:36:08.938663"
-  },
-  {
-   "id": "linkareer-5d02d4c5",
-   "category": "internship",
-   "title": "[CS] 국내 CX 운영/기획 채용연계형 인턴사원 모집",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372638",
-   "organizer": "주식회사 에이피알",
-   "apply_start": null,
-   "deadline": "2027-03-21T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "고객상담/CS",
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 25,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-22T11:36:08.938663"
-  },
-  {
-   "id": "linkareer-6b7e5f96",
-   "category": "internship",
-   "title": "[오늘의집] 이천물류센터 입출고 관리자 (전환형 인턴)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372627",
-   "organizer": "버킷플레이스",
-   "apply_start": null,
-   "deadline": "2027-03-21T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "물류/SCM관리",
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(경기)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 25,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-22T11:36:08.938663"
-  },
-  {
-   "id": "linkareer-ec352c32",
-   "category": "internship",
-   "title": "[크라시앙] 일본 SNS/영상 콘텐츠 마케터 (인턴)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372921",
-   "organizer": "메디쿼터스",
-   "apply_start": null,
-   "deadline": "2027-03-22T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "영상촬영/편집",
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 40,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5",
-    "재학생 지원 가능(체험형) +15"
-   ],
-   "status": "maybe",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
-  },
-  {
-   "id": "linkareer-872b7d57",
-   "category": "internship",
-   "title": "[더파운더즈] [ANUA] 글로벌 화장품 브랜드컴플라이언스 단기 인턴",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372802",
-   "organizer": "더파운더즈",
-   "apply_start": null,
-   "deadline": "2027-03-22T23:59:00",
+   "deadline": "2027-03-09T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
@@ -5181,7 +5205,7 @@
    "status": "maybe",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
+   "first_seen": "2026-12-25T10:09:10.036126"
   },
   {
    "id": "linkareer-6f269e06",
@@ -5208,251 +5232,6 @@
     "기타 직무 +10",
     "근무 기간 미상 +10",
     "기타 주최 +5"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
-  },
-  {
-   "id": "linkareer-058508a5",
-   "category": "internship",
-   "title": "[태피툰(Tappytoon)] [캐릭터챗] 영문 에디터 인턴 (전환형)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372956",
-   "organizer": "콘텐츠퍼스트",
-   "apply_start": null,
-   "deadline": "2027-03-22T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 25,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
-  },
-  {
-   "id": "linkareer-3906e466",
-   "category": "internship",
-   "title": "[라카코스메틱스] 베트남 인플루언서 마케팅 인턴",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372949",
-   "organizer": "라카코스메틱스",
-   "apply_start": null,
-   "deadline": "2027-03-22T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 25,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
-  },
-  {
-   "id": "linkareer-ed3b1898",
-   "category": "internship",
-   "title": "[실리콘투] RA 담당자",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372926",
-   "organizer": "실리콘투",
-   "apply_start": null,
-   "deadline": "2027-03-22T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "인허가/약사규제(RA)",
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(경기)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 25,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
-  },
-  {
-   "id": "linkareer-7b1cb9ac",
-   "category": "internship",
-   "title": "[실리콘투] 리테일 영업담당자 인턴 (러시아)",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372920",
-   "organizer": "실리콘투",
-   "apply_start": null,
-   "deadline": "2027-03-22T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "해외영업",
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(경기)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 25,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
-  },
-  {
-   "id": "linkareer-325f2959",
-   "category": "internship",
-   "title": "[마케팅] 홍콩 뷰티 온라인 MD 채용연계형 인턴사원 모집",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372878",
-   "organizer": "주식회사 에이피알",
-   "apply_start": null,
-   "deadline": "2027-03-22T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 25,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
-  },
-  {
-   "id": "linkareer-eb9134c8",
-   "category": "internship",
-   "title": "[디웨일] [인턴/채용형] B2B 세일즈컨설턴트 및 사업개발",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372739",
-   "organizer": "디웨일",
-   "apply_start": null,
-   "deadline": "2027-03-22T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "B2B영업",
-    "채용연계형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 25,
-   "score_reasons": [
-    "기타 직무 +10",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-22T11:36:08.938663"
-  },
-  {
-   "id": "linkareer-c373e19a",
-   "category": "internship",
-   "title": "[미국] LA 위치한 여성 캐쥬얼 패션 기업 Import Production Team / 디자인팀 모집",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372892",
-   "organizer": "Promesa USA",
-   "apply_start": null,
-   "deadline": "2027-03-22T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "패션/의류디자인",
-    "기타",
-    "채용연계형 인턴",
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(해외)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 허용 지역 아님"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
-  },
-  {
-   "id": "linkareer-aaffca76",
-   "category": "internship",
-   "title": "[미국] 직원수 45명 규모의 패션회사 패션 디자이너 / 프로덕션팀 채용",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372849",
-   "organizer": "Entro USA, Inc.",
-   "apply_start": null,
-   "deadline": "2027-03-22T23:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "패션/의류디자인",
-    "기타",
-    "채용연계형 인턴",
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(해외)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 허용 지역 아님"
    ],
    "status": "hidden",
    "warnings": [],
@@ -5552,6 +5331,38 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-24T10:14:48.171926"
+  },
+  {
+   "id": "linkareer-dba2d9cd",
+   "category": "internship",
+   "title": "[지멘스] Enterprise Computing Intern: Strategic Student Program",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373640",
+   "organizer": "지멘스",
+   "apply_start": null,
+   "deadline": "2027-03-23T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "DevOps/클라우드/보안",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 40,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5",
+    "재학생 지원 가능(체험형) +15"
+   ],
+   "status": "maybe",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
   },
   {
    "id": "linkareer-c5e5d647",
@@ -6302,62 +6113,37 @@
    "first_seen": "2026-12-24T10:14:48.171926"
   },
   {
-   "id": "linkareer-7fc899b8",
+   "id": "linkareer-9972e257",
    "category": "internship",
-   "title": "[미국인턴/워싱턴] Bridge Law & Associates, PLLC 린우드 법률사무 보조 인턴 채용",
+   "title": "[Assistant] 자율주행개발팀 데이터 라벨링 업무 보조",
    "source": "linkareer",
-   "url": "https://linkareer.com/activity/372941",
-   "organizer": "Bridge Law & Associates, PLLC",
+   "url": "https://linkareer.com/activity/373436",
+   "organizer": "카카오모빌리티",
    "apply_start": null,
-   "deadline": "2027-03-23T08:59:00",
+   "deadline": "2027-03-24T23:59:00",
    "event_start": null,
    "event_end": null,
    "tags": [
-    "총무/법무/비서",
+    "데이터분석",
     "체험형 인턴"
    ],
    "eligibility": "",
-   "location": "오프라인(해외)",
+   "location": "오프라인(경기)",
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 0,
+   "score": 70,
    "score_reasons": [
-    "제외: 허용 지역 아님"
+    "AI·데이터 직무 +25",
+    "근무 기간 미상 +10",
+    "대기업·공공·대학 주최 +20",
+    "재학생 지원 가능(체험형) +15",
+    "제목에 PM·기획 직무 없음 → 검토"
    ],
-   "status": "hidden",
+   "status": "maybe",
    "warnings": [],
    "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
-  },
-  {
-   "id": "linkareer-29eaf70d",
-   "category": "internship",
-   "title": "[미국인턴/캘리포니아] Entro USA, Inc. 커머스 패션디자인·의류 생산관리 보조 인턴 채용",
-   "source": "linkareer",
-   "url": "https://linkareer.com/activity/372940",
-   "organizer": "Entro USA, Inc.",
-   "apply_start": null,
-   "deadline": "2027-03-23T08:59:00",
-   "event_start": null,
-   "event_end": null,
-   "tags": [
-    "패션/의류디자인",
-    "체험형 인턴"
-   ],
-   "eligibility": "",
-   "location": "오프라인(해외)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 허용 지역 아님"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-23T10:08:31.340165"
+   "first_seen": "2026-12-25T10:09:10.036126"
   },
   {
    "id": "linkareer-1b191835",
@@ -6389,6 +6175,217 @@
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-24T10:14:48.171926"
+  },
+  {
+   "id": "linkareer-1d8aac8a",
+   "category": "internship",
+   "title": "JP Growth Marketer 인턴",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373534",
+   "organizer": "뤼튼테크놀로지스",
+   "apply_start": null,
+   "deadline": "2027-03-24T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "브랜드마케팅",
+    "디지털/퍼포먼스마케팅",
+    "SNS/콘텐츠마케팅",
+    "기타"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 25,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
+   "id": "linkareer-b8cbdc81",
+   "category": "internship",
+   "title": "[에코마케팅] 웹툰 광고 ​영상 ​크리에이터",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373493",
+   "organizer": "에코마케팅",
+   "apply_start": null,
+   "deadline": "2027-03-24T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 25,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
+   "id": "linkareer-c5f491ee",
+   "category": "internship",
+   "title": "[무신사스탠다드] 소싱팀 어시스턴트 (아르바이트)",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373463",
+   "organizer": "주식회사 무신사",
+   "apply_start": null,
+   "deadline": "2027-03-24T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기타"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 25,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
+   "id": "linkareer-db8b5d66",
+   "category": "internship",
+   "title": "[밀크터치] 국내 인플루언서 마케팅 인턴 (채용연계형)",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373570",
+   "organizer": "올리브인터내셔널",
+   "apply_start": null,
+   "deadline": "2027-03-24T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "SNS/콘텐츠마케팅",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 25,
+   "score_reasons": [
+    "기타 직무 +10",
+    "근무 기간 미상 +10",
+    "기타 주최 +5"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
+   "id": "linkareer-45dd254d",
+   "category": "internship",
+   "title": "[미국인턴/캘리포니아] KCC Transport System 캘리포니아 법인 물류/포워딩 부문 채용",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373508",
+   "organizer": "KCC Transport System Inc.",
+   "apply_start": null,
+   "deadline": "2027-03-24T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기타",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(해외)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 허용 지역 아님"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
+   "id": "linkareer-05b0c892",
+   "category": "internship",
+   "title": "[미국인턴/조지아] KCC Transport System 애틀랜타 법인 물류/포워딩 부문 채용",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373505",
+   "organizer": "KCC Transport System Inc.",
+   "apply_start": null,
+   "deadline": "2027-03-24T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "기타",
+    "체험형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(해외)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 허용 지역 아님"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
+  },
+  {
+   "id": "linkareer-7b2c319a",
+   "category": "internship",
+   "title": "[ohora] 생산설비 보전 인턴(공고 졸업생 우대)",
+   "source": "linkareer",
+   "url": "https://linkareer.com/activity/373430",
+   "organizer": "주식회사 글루가",
+   "apply_start": null,
+   "deadline": "2027-03-24T23:59:00",
+   "event_start": null,
+   "event_end": null,
+   "tags": [
+    "설비/기계유지보수",
+    "채용연계형 인턴"
+   ],
+   "eligibility": "",
+   "location": "오프라인(충남), 오프라인(충청)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 허용 지역 아님"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-25T10:09:10.036126"
   },
   {
    "id": "linkareer-7ab3605d",
