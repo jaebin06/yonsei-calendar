@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T10:09+09:00",
+ "generated_at": "2026-12-26T09:59+09:00",
  "repo": "jaebin06/yonsei-calendar",
  "health": {
   "dev-event": {
@@ -639,6 +639,63 @@
    "first_seen": "2026-12-23T10:08:31.340165"
   },
   {
+   "id": "devevent-474983e6",
+   "category": "event",
+   "title": "Yellow Korea Meetup #5: Web3 특강 & 피자 · 커피챗",
+   "source": "dev-event",
+   "url": "https://luma.com/yellowkr5",
+   "organizer": "Yellow Korea · 코인이지(CoinEasy)",
+   "apply_start": null,
+   "deadline": null,
+   "event_start": "2026-12-26T12:00:00",
+   "event_end": "2026-12-26T14:00:00",
+   "tags": [
+    "오프라인(서울 강남구)",
+    "무료",
+    "모임",
+    "블록체인"
+   ],
+   "eligibility": "",
+   "location": "오프라인(서울 강남구)",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [
+    "제외: 마감 임박·지남"
+   ],
+   "status": "hidden",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-16T00:19:22.840888"
+  },
+  {
+   "id": "dorm-ad4e38bd",
+   "category": "dorm",
+   "title": "2026학년도 겨울학기 생활관 입사 안내 (무악학사, 우정원, 법현학사) (2026 Winter Semester Dormitory Move-in Notice) — 입사 가능 일시 : 2026. 12. 26.( 토 ) 13:00 부터",
+   "source": "dorm",
+   "url": "https://dorm.yonsei.ac.kr/board/?id=notice&mode=V&idx=9194",
+   "organizer": "생활관 · 공통",
+   "apply_start": null,
+   "deadline": null,
+   "event_start": "2026-12-26T00:00:00",
+   "event_end": "2026-12-26T23:59:00",
+   "tags": [
+    "공통"
+   ],
+   "eligibility": "",
+   "location": "",
+   "prize": "",
+   "work_start": null,
+   "work_end": null,
+   "score": 0,
+   "score_reasons": [],
+   "status": "always",
+   "warnings": [],
+   "ask": false,
+   "first_seen": "2026-12-16T18:27:54.582085"
+  },
+  {
    "id": "yonsei-notice-7a30cc1a",
    "category": "event",
    "title": "[융합과학기술원 앵커사업단] 2026 보물섬 로컬 비즈 LAB 참가팀 모집 | 팀 당 최고 200만원 지원",
@@ -779,63 +836,6 @@
    "first_seen": "2026-11-27T12:33:15.685652"
   },
   {
-   "id": "devevent-474983e6",
-   "category": "event",
-   "title": "Yellow Korea Meetup #5: Web3 특강 & 피자 · 커피챗",
-   "source": "dev-event",
-   "url": "https://luma.com/yellowkr5",
-   "organizer": "Yellow Korea · 코인이지(CoinEasy)",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": "2026-12-26T12:00:00",
-   "event_end": "2026-12-26T14:00:00",
-   "tags": [
-    "오프라인(서울 강남구)",
-    "무료",
-    "모임",
-    "블록체인"
-   ],
-   "eligibility": "",
-   "location": "오프라인(서울 강남구)",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [
-    "제외: 마감 임박·지남"
-   ],
-   "status": "hidden",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-16T00:19:22.840888"
-  },
-  {
-   "id": "dorm-ad4e38bd",
-   "category": "dorm",
-   "title": "2026학년도 겨울학기 생활관 입사 안내 (무악학사, 우정원, 법현학사) (2026 Winter Semester Dormitory Move-in Notice) — 입사 가능 일시 : 2026. 12. 26.( 토 ) 13:00 부터",
-   "source": "dorm",
-   "url": "https://dorm.yonsei.ac.kr/board/?id=notice&mode=V&idx=9194",
-   "organizer": "생활관 · 공통",
-   "apply_start": null,
-   "deadline": null,
-   "event_start": "2026-12-26T00:00:00",
-   "event_end": "2026-12-26T23:59:00",
-   "tags": [
-    "공통"
-   ],
-   "eligibility": "",
-   "location": "",
-   "prize": "",
-   "work_start": null,
-   "work_end": null,
-   "score": 0,
-   "score_reasons": [],
-   "status": "always",
-   "warnings": [],
-   "ask": false,
-   "first_seen": "2026-12-16T18:27:54.582085"
-  },
-  {
    "id": "devevent-50c774d6",
    "category": "event",
    "title": "2027 KRAFTON AI FELLOWSHIP PROGRAM",
@@ -858,14 +858,11 @@
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 64,
+   "score": 0,
    "score_reasons": [
-    "제목에 'AI' +40",
-    "세미나·모임 +6",
-    "기타 주최 +3",
-    "시험기간과 안 겹침 +15"
+    "제외: 마감 임박·지남"
    ],
-   "status": "maybe",
+   "status": "hidden",
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-03T01:38:15.568345"
@@ -896,13 +893,11 @@
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 40,
+   "score": 0,
    "score_reasons": [
-    "AI·데이터 직무 +25",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
+    "제외: 마감 임박·지남"
    ],
-   "status": "maybe",
+   "status": "hidden",
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-14T18:25:17.839916"
@@ -933,13 +928,11 @@
    "prize": "",
    "work_start": null,
    "work_end": null,
-   "score": 40,
+   "score": 0,
    "score_reasons": [
-    "AI·데이터 직무 +25",
-    "근무 기간 미상 +10",
-    "기타 주최 +5"
+    "제외: 마감 임박·지남"
    ],
-   "status": "maybe",
+   "status": "hidden",
    "warnings": [],
    "ask": false,
    "first_seen": "2026-12-21T09:16:58.130798"
